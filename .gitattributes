@@ -1,0 +1,7 @@
+* text=auto eol=lf
+# Source bytes are part of the laboratory contract, never translate their lines.
+lab1_report/fixtures/initial/** -text
+lab1_report/fixtures/arrivals/** -text
+lab1_report/demo-final/workspace/data/** -text
+lab1_report/demo-final/workspace/input/** -text
+*.svg text eol=lf

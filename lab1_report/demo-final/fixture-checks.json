@@ -1,0 +1,218 @@
+{
+  "checked_at": "2026-12-07T17:38:21.056176+00:00",
+  "ok": true,
+  "arrivals_added": true,
+  "expected_documents": 14,
+  "catalog_documents": 14,
+  "indexed_documents": 3,
+  "excerpt_count": 8,
+  "errors": [],
+  "documents": [
+    {
+      "document_id": "3f17a60a-eb4e-4668-96a9-b9de4eee0119",
+      "original_path": "input/ambiguous.md",
+      "current_path": "data/review/ambiguous.md",
+      "title": "Семинар и прототип",
+      "category": "review",
+      "content_hash": "3aacf54fc29fd6fccecc1f34a54a2ef243820ba23dca7ad221d51d170f3328b7",
+      "indexing_status": "not_indexed",
+      "note": ""
+    },
+    {
+      "document_id": "54fc47c3-912b-49fe-8a63-e4019dd03fae",
+      "original_path": "input/empty.txt",
+      "current_path": "data/review/empty.txt",
+      "title": "empty.txt",
+      "category": "review",
+      "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "indexing_status": "not_indexed",
+      "note": "Пустой файл: непустых выдержек для индексации нет."
+    },
+    {
+      "document_id": "93164d6a-1eaa-4fe2-a78f-f80e7dfc722d",
+      "original_path": "input/courses/note.md",
+      "current_path": "data/courses/note.md",
+      "title": "Конспект занятия по графам",
+      "category": "courses",
+      "content_hash": "7a0d158b262b3f50f883f9d6f7512ef2f79eaf4744410d3335474324b1ecef4e",
+      "indexing_status": "not_indexed",
+      "note": ""
+    },
+    {
+      "document_id": "a5f7ebdc-4eaf-4309-98d8-530bd58d3409",
+      "original_path": "input/courses/python.txt",
+      "current_path": "data/courses/python.txt",
+      "title": "Курс Python: работа с файлами",
+      "category": "courses",
+      "content_hash": "f9e72cea660ab1a06f65631c1efbb1f975bde7c40e4934b84f05623f24cdcc94",
+      "indexing_status": "not_indexed",
+      "note": ""
+    },
+    {
+      "document_id": "07d79192-9807-42aa-8c63-6020668f54cc",
+      "original_path": "input/courses/search.md",
+      "current_path": "data/reference/search.md",
+      "title": "Курс: информационный поиск",
+      "category": "courses",
+      "content_hash": "5591fa61a4bd9283b6020c539aa2b2e924b30f93f261082ffa0dbd7b11ea5abe",
+      "indexing_status": "indexed",
+      "note": ""
+    },
+    {
+      "document_id": "c152b164-fcd7-4446-be14-5316bd52d5a1",
+      "original_path": "input/recipe.txt",
+      "current_path": "data/courses/recipe.txt",
+      "title": "Заметка к курсу по поиску, несмотря на имя файла recipe.txt",
+      "category": "courses",
+      "content_hash": "7f282750fd3020db83b93c3449fd1def9e11db96b99fd5c24f60f4398ab6770e",
+      "indexing_status": "not_indexed",
+      "note": ""
+    },
+    {
+      "document_id": "d83f66a6-2c39-4932-8849-d4d3fdba2d9d",
+      "original_path": "input/instructions/backups.md",
+      "current_path": "data/instructions/backups.md",
+      "title": "Инструкция: резервные копии учебных данных",
+      "category": "instructions",
+      "content_hash": "686e0d558909839ace5472c3f176fe1812f888cea008134b9858eef57bfe627c",
+      "indexing_status": "indexed",
+      "note": ""
+    },
+    {
+      "document_id": "fd36f79b-4902-46c1-8181-1eb293bbf439",
+      "original_path": "input/instructions/onboarding.txt",
+      "current_path": "data/instructions/onboarding.txt",
+      "title": "Инструкция: подключение нового участника",
+      "category": "instructions",
+      "content_hash": "337b6972bf25f02548cb5c26a543ad31afa399402aa2bd47097bccaf64cd068e",
+      "indexing_status": "not_indexed",
+      "note": ""
+    },
+    {
+      "document_id": "8b703a33-a4d1-405a-845b-031ded5d2130",
+      "original_path": "input/projects/note.md",
+      "current_path": "data/projects/note.md",
+      "title": "Встреча команды проекта",
+      "category": "projects",
+      "content_hash": "b566078d152468bcc1a69eaeff994f78cc513d898d4eae670cabaa509b652d9e",
+      "indexing_status": "not_indexed",
+      "note": ""
+    },
+    {
+      "document_id": "41ede00d-b5b3-479c-9927-259d35068d12",
+      "original_path": "input/projects/release_plan.txt",
+      "current_path": "data/projects/release_plan.txt",
+      "title": "Проект: выпуск учебного CLI",
+      "category": "projects",
+      "content_hash": "b47f351e1786bd5ad770ca5a0962aeb18746abd12cf8c841cf38a18404d08fb0",
+      "indexing_status": "not_indexed",
+      "note": ""
+    },
+    {
+      "document_id": "12386235-895c-42c3-b30e-efa05873ff9a",
+      "original_path": "input/projects/search_project.md",
+      "current_path": "data/courses/search_project.md",
+      "title": "Проект: поиск по локальным заметкам",
+      "category": "projects",
+      "content_hash": "8e5eab4035d299b98915f9fdd99214309f9c4791790b2e019a72ff3b207d9dae",
+      "indexing_status": "indexed",
+      "note": ""
+    },
+    {
+      "document_id": "0b1e4ae4-ba01-45cf-a776-39cde537fa17",
+      "original_path": "input/team_meeting.md",
+      "current_path": "data/team/team_meeting.md",
+      "title": "Встреча по процессам команды",
+      "category": "team",
+      "content_hash": "677501e6de9bb5be4efb17e0769162f27da2b51b90f25c1fa056b93f0e83a1a3",
+      "indexing_status": "not_indexed",
+      "note": ""
+    },
+    {
+      "document_id": "b12adfc6-65d6-403a-9c5b-cbf5239f46cd",
+      "original_path": "input/search_evaluation.md",
+      "current_path": "data/courses/search_evaluation.md",
+      "title": "Новое поступление: оценка поиска",
+      "category": "courses",
+      "content_hash": "de4ea98d600e483bffdda02eab0df3d7cce3700df2a8a324a1c4833c4b27253a",
+      "indexing_status": "not_indexed",
+      "note": ""
+    },
+    {
+      "document_id": "74056984-9071-4d0d-b759-2012d4118c70",
+      "original_path": "input/team_followup.txt",
+      "current_path": "data/team/team_followup.txt",
+      "title": "Новое поступление: итоги следующей встречи",
+      "category": "team",
+      "content_hash": "08cee6c2e5a3bd6515107fdf7683d84222514843f232bf611e94351049e1a4d9",
+      "indexing_status": "not_indexed",
+      "note": ""
+    }
+  ],
+  "excerpts": [
+    {
+      "excerpt_id": "18a9d0e5a34f0044e26be77d6061150903acf474f8bdf35f84c5361c6a491fa1",
+      "document_id": "07d79192-9807-42aa-8c63-6020668f54cc",
+      "content_hash": "5591fa61a4bd9283b6020c539aa2b2e924b30f93f261082ffa0dbd7b11ea5abe",
+      "current_path": "data/reference/search.md",
+      "start_line": 13,
+      "end_line": 13
+    },
+    {
+      "excerpt_id": "7a38e1a14bc654de9432c3ae3dc93db9fb387006567283e407ee60c0318bb64b",
+      "document_id": "12386235-895c-42c3-b30e-efa05873ff9a",
+      "content_hash": "8e5eab4035d299b98915f9fdd99214309f9c4791790b2e019a72ff3b207d9dae",
+      "current_path": "data/courses/search_project.md",
+      "start_line": 12,
+      "end_line": 13
+    },
+    {
+      "excerpt_id": "9a63d000d77b6d68f8a5005cc55dbcc51982d542186cbe26a50c5932be0b9eb6",
+      "document_id": "07d79192-9807-42aa-8c63-6020668f54cc",
+      "content_hash": "5591fa61a4bd9283b6020c539aa2b2e924b30f93f261082ffa0dbd7b11ea5abe",
+      "current_path": "data/reference/search.md",
+      "start_line": 8,
+      "end_line": 12
+    },
+    {
+      "excerpt_id": "9ce1bc8b276fcffabd8ed76855be349d995064124007217a0ad1a7e8519d9fb8",
+      "document_id": "07d79192-9807-42aa-8c63-6020668f54cc",
+      "content_hash": "5591fa61a4bd9283b6020c539aa2b2e924b30f93f261082ffa0dbd7b11ea5abe",
+      "current_path": "data/reference/search.md",
+      "start_line": 2,
+      "end_line": 7
+    },
+    {
+      "excerpt_id": "a0f983982d269dd33a5721d1f16aa0d0227e9b8fa92d8fafcfdcab804c47fa75",
+      "document_id": "12386235-895c-42c3-b30e-efa05873ff9a",
+      "content_hash": "8e5eab4035d299b98915f9fdd99214309f9c4791790b2e019a72ff3b207d9dae",
+      "current_path": "data/courses/search_project.md",
+      "start_line": 7,
+      "end_line": 11
+    },
+    {
+      "excerpt_id": "a3296e1f45d6c70fab84adecc2675879f2a42c96b2f8c327f3ac5b439ba1d42a",
+      "document_id": "d83f66a6-2c39-4932-8849-d4d3fdba2d9d",
+      "content_hash": "686e0d558909839ace5472c3f176fe1812f888cea008134b9858eef57bfe627c",
+      "current_path": "data/instructions/backups.md",
+      "start_line": 7,
+      "end_line": 9
+    },
+    {
+      "excerpt_id": "b417500bc28d461a2dff91aea776d9651fe4cb0ca3b5dc38563da19d447386f7",
+      "document_id": "12386235-895c-42c3-b30e-efa05873ff9a",
+      "content_hash": "8e5eab4035d299b98915f9fdd99214309f9c4791790b2e019a72ff3b207d9dae",
+      "current_path": "data/courses/search_project.md",
+      "start_line": 2,
+      "end_line": 6
+    },
+    {
+      "excerpt_id": "e42d6a88a2c86eb961308e2e03449bd48900eed02d4811c48d6e4f2ad76d6a96",
+      "document_id": "d83f66a6-2c39-4932-8849-d4d3fdba2d9d",
+      "content_hash": "686e0d558909839ace5472c3f176fe1812f888cea008134b9858eef57bfe627c",
+      "current_path": "data/instructions/backups.md",
+      "start_line": 2,
+      "end_line": 6
+    }
+  ]
+}

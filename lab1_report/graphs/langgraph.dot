@@ -1,0 +1,12 @@
+digraph Agent {
+rankdir=LR;
+node [shape=box,fontname="Arial"];
+"__start__" [label="START"];
+"model" [label="model / LLM"];
+"tools" [label="tools / ToolNode"];
+"__end__" [label="END"];
+"__start__" -> "model";
+"model" -> "__end__" [style=dashed,label="conditional"];
+"model" -> "tools" [style=dashed,label="conditional"];
+"tools" -> "model" [style=dashed,label="conditional"];
+}

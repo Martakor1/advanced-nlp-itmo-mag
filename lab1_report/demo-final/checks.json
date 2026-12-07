@@ -1,0 +1,14 @@
+{
+  "cli_completed_9_turns": true,
+  "one_session": true,
+  "one_user_message_per_turn": true,
+  "message_ids_unique": true,
+  "tool_calls_and_results_complete_unique_ordered": true,
+  "history_preserved_without_readding": true,
+  "at_least_3_indexed_documents": true,
+  "repeat_same_excerpt_keys_count": true,
+  "move_preserves_excerpt_keys": true,
+  "move_updates_an_indexed_path": true,
+  "only_2_new_files_moved": true,
+  "fresh_input_listing_after_arrival": true
+}

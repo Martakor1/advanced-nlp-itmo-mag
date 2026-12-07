@@ -1,0 +1,312 @@
+{
+  "kind": "Deterministic production-tool integration check; no LLM calls",
+  "run_id": "1f9a65643de14642b6dd4bb6ebbb3c64",
+  "checked_at": "2026-12-07T17:37:19.821065+00:00",
+  "index": "lab1-report-recovery-1f9a65643de14642b6dd4bb6ebbb3c64",
+  "workspace": ".tmp-report-failure/1f9a65643de14642b6dd4bb6ebbb3c64",
+  "passed": true,
+  "checks": {
+    "move_auto_registers_native_uuid_without_catalog_write": true,
+    "indexed_move_auto_saves_path_and_pending_before_sync": true,
+    "initial_upsert_auto_marks_indexed": true,
+    "move_removes_old_path_preserves_bytes_and_document_id": true,
+    "unavailable_elasticsearch_returns_error_observation": true,
+    "sync_auto_saves_new_path_and_pending_before_failed_mcp": true,
+    "old_index_path_remains_until_success": true,
+    "local_file_tools_work_after_backend_failure": true,
+    "retry_confirms_matched_and_auto_marks_catalog_indexed": true,
+    "retry_preserves_excerpt_ids_text_ranges_and_hash": true,
+    "search_returns_new_path": true
+  },
+  "before_excerpt": {
+    "start_line": 1,
+    "end_line": 2,
+    "text": "Recovery exercise: inverted index and retry.\nStable IDs survive a move.\n",
+    "summary": "",
+    "excerpt_id": "54dcfdc333bb79261919b1f1400c887c220c767c2ac4d53cc09830c60bb01ddb",
+    "document_id": "db52a3a3-6743-4a8b-ab27-489e05b04357",
+    "current_path": "data/courses/recovery.md",
+    "title": "Recovery exercise: inverted index and retry.",
+    "category": "courses",
+    "content_hash": "6d8b232ebcd17d9017b939036784c1ba431707672a49a5f5e6ec573a8660baa9",
+    "indexed_at": "2026-12-07T17:37:14.264808Z"
+  },
+  "after_excerpt": {
+    "summary": "",
+    "current_path": "data/courses/archive/recovery.md",
+    "indexed_at": "2026-12-07T17:37:14.264808Z",
+    "start_line": 1,
+    "excerpt_id": "54dcfdc333bb79261919b1f1400c887c220c767c2ac4d53cc09830c60bb01ddb",
+    "text": "Recovery exercise: inverted index and retry.\nStable IDs survive a move.\n",
+    "content_hash": "6d8b232ebcd17d9017b939036784c1ba431707672a49a5f5e6ec573a8660baa9",
+    "document_id": "db52a3a3-6743-4a8b-ab27-489e05b04357",
+    "title": "Recovery exercise: inverted index and retry.",
+    "category": "courses",
+    "end_line": 2
+  },
+  "catalog_after_move": [
+    {
+      "document_id": "db52a3a3-6743-4a8b-ab27-489e05b04357",
+      "original_path": "input/recovery.md",
+      "current_path": "data/courses/archive/recovery.md",
+      "title": "Recovery exercise: inverted index and retry.",
+      "category": "courses",
+      "content_hash": "6d8b232ebcd17d9017b939036784c1ba431707672a49a5f5e6ec573a8660baa9",
+      "indexing_status": "pending_sync",
+      "note": "Path synchronization with Elasticsearch is pending."
+    }
+  ],
+  "catalog_after_failure": [
+    {
+      "document_id": "db52a3a3-6743-4a8b-ab27-489e05b04357",
+      "original_path": "input/recovery.md",
+      "current_path": "data/courses/archive/recovery.md",
+      "title": "Recovery exercise: inverted index and retry.",
+      "category": "courses",
+      "content_hash": "6d8b232ebcd17d9017b939036784c1ba431707672a49a5f5e6ec573a8660baa9",
+      "indexing_status": "pending_sync",
+      "note": "{'code': 'mcp_tool_error', 'message': 'Elasticsearch MCP tool failed (_MCPToolExecutionError).'}"
+    }
+  ],
+  "final_catalog": [
+    {
+      "document_id": "db52a3a3-6743-4a8b-ab27-489e05b04357",
+      "original_path": "input/recovery.md",
+      "current_path": "data/courses/archive/recovery.md",
+      "title": "Recovery exercise: inverted index and retry.",
+      "category": "courses",
+      "content_hash": "6d8b232ebcd17d9017b939036784c1ba431707672a49a5f5e6ec573a8660baa9",
+      "indexing_status": "indexed",
+      "note": ""
+    }
+  ],
+  "observations": [
+    {
+      "sequence": 1,
+      "at": "2026-12-07T17:37:13.005145+00:00",
+      "tool": "move",
+      "arguments": {
+        "source": "input/recovery.md",
+        "destination": "data/courses/recovery.md"
+      },
+      "result": {
+        "ok": true,
+        "data": {
+          "source": "input/recovery.md",
+          "destination": "data/courses/recovery.md",
+          "catalog_updated": true,
+          "document": {
+            "document_id": "db52a3a3-6743-4a8b-ab27-489e05b04357",
+            "original_path": "input/recovery.md",
+            "current_path": "data/courses/recovery.md",
+            "title": "Recovery exercise: inverted index and retry.",
+            "category": "courses",
+            "content_hash": "6d8b232ebcd17d9017b939036784c1ba431707672a49a5f5e6ec573a8660baa9",
+            "indexing_status": "not_indexed",
+            "note": ""
+          }
+        },
+        "error": null
+      }
+    },
+    {
+      "sequence": 2,
+      "at": "2026-12-07T17:37:13.008156+00:00",
+      "tool": "make_excerpt",
+      "arguments": {
+        "path": "data/courses/recovery.md",
+        "start_line": 1,
+        "end_line": 2
+      },
+      "result": {
+        "ok": true,
+        "data": {
+          "path": "data/courses/recovery.md",
+          "start_line": 1,
+          "end_line": 2,
+          "text": "Recovery exercise: inverted index and retry.\nStable IDs survive a move.\n",
+          "content_hash": "6d8b232ebcd17d9017b939036784c1ba431707672a49a5f5e6ec573a8660baa9",
+          "char_count": 72
+        },
+        "error": null
+      }
+    },
+    {
+      "sequence": 3,
+      "at": "2026-12-07T17:37:15.070448+00:00",
+      "tool": "elastic_upsert_excerpts",
+      "arguments": {
+        "document": {
+          "document_id": "db52a3a3-6743-4a8b-ab27-489e05b04357",
+          "current_path": "data/courses/recovery.md",
+          "title": "Recovery exercise: inverted index and retry.",
+          "category": "courses",
+          "excerpts": [
+            {
+              "start_line": 1,
+              "end_line": 2
+            }
+          ]
+        }
+      },
+      "result": {
+        "ok": true,
+        "data": {
+          "tool": "upsert_excerpts",
+          "result": [
+            {
+              "type": "text",
+              "text": "{\n  \"document_id\": \"db52a3a3-6743-4a8b-ab27-489e05b04357\",\n  \"excerpt_ids\": [\n    \"54dcfdc333bb79261919b1f1400c887c220c767c2ac4d53cc09830c60bb01ddb\"\n  ],\n  \"count\": 1,\n  \"current_path\": \"data/courses/recovery.md\"\n}",
+              "id": "lc_6bb6d69b-4de7-4d80-afa2-f7570ed51f34"
+            }
+          ],
+          "truncated": false,
+          "catalog_updated": true,
+          "catalog_status": "indexed"
+        },
+        "error": null
+      }
+    },
+    {
+      "sequence": 4,
+      "at": "2026-12-07T17:37:15.093811+00:00",
+      "tool": "move",
+      "arguments": {
+        "source": "data/courses/recovery.md",
+        "destination": "data/courses/archive/recovery.md"
+      },
+      "result": {
+        "ok": true,
+        "data": {
+          "source": "data/courses/recovery.md",
+          "destination": "data/courses/archive/recovery.md",
+          "catalog_updated": true,
+          "document": {
+            "document_id": "db52a3a3-6743-4a8b-ab27-489e05b04357",
+            "original_path": "input/recovery.md",
+            "current_path": "data/courses/archive/recovery.md",
+            "title": "Recovery exercise: inverted index and retry.",
+            "category": "courses",
+            "content_hash": "6d8b232ebcd17d9017b939036784c1ba431707672a49a5f5e6ec573a8660baa9",
+            "indexing_status": "pending_sync",
+            "note": "Path synchronization with Elasticsearch is pending."
+          }
+        },
+        "error": null
+      }
+    },
+    {
+      "sequence": 5,
+      "at": "2026-12-07T17:37:16.967627+00:00",
+      "tool": "elastic_sync_document_path",
+      "arguments": {
+        "document_id": "db52a3a3-6743-4a8b-ab27-489e05b04357",
+        "current_path": "data/courses/archive/recovery.md"
+      },
+      "result": {
+        "ok": false,
+        "data": {
+          "index_updated": false,
+          "catalog_updated": true,
+          "catalog_status": "pending_sync"
+        },
+        "error": {
+          "code": "mcp_tool_error",
+          "message": "Elasticsearch MCP tool failed (_MCPToolExecutionError)."
+        }
+      }
+    },
+    {
+      "sequence": 6,
+      "at": "2026-12-07T17:37:16.987151+00:00",
+      "tool": "write",
+      "arguments": {
+        "path": "recovery-note.md",
+        "content": "Local work continues.\n",
+        "mode": "overwrite"
+      },
+      "result": {
+        "ok": true,
+        "data": {
+          "path": "recovery-note.md",
+          "mode": "overwrite",
+          "bytes_written": 22
+        },
+        "error": null
+      }
+    },
+    {
+      "sequence": 7,
+      "at": "2026-12-07T17:37:16.990019+00:00",
+      "tool": "ls",
+      "arguments": {
+        "path": "data/courses/archive"
+      },
+      "result": {
+        "ok": true,
+        "data": {
+          "path": "data/courses/archive",
+          "entries": [
+            {
+              "name": "recovery.md",
+              "type": "file",
+              "size": 72
+            }
+          ],
+          "truncated": false
+        },
+        "error": null
+      }
+    },
+    {
+      "sequence": 8,
+      "at": "2026-12-07T17:37:18.329208+00:00",
+      "tool": "elastic_sync_document_path",
+      "arguments": {
+        "document_id": "db52a3a3-6743-4a8b-ab27-489e05b04357",
+        "current_path": "data/courses/archive/recovery.md"
+      },
+      "result": {
+        "ok": true,
+        "data": {
+          "tool": "sync_document_path",
+          "result": [
+            {
+              "type": "text",
+              "text": "{\n  \"document_id\": \"db52a3a3-6743-4a8b-ab27-489e05b04357\",\n  \"current_path\": \"data/courses/archive/recovery.md\",\n  \"updated\": 1,\n  \"matched\": 1\n}",
+              "id": "lc_94d3787f-2860-4aa2-941e-a72e44982b46"
+            }
+          ],
+          "truncated": false,
+          "index_updated": true,
+          "catalog_updated": true,
+          "catalog_status": "indexed"
+        },
+        "error": null
+      }
+    },
+    {
+      "sequence": 9,
+      "at": "2026-12-07T17:37:19.814015+00:00",
+      "tool": "elastic_search_excerpts",
+      "arguments": {
+        "query": "inverted index"
+      },
+      "result": {
+        "ok": true,
+        "data": {
+          "tool": "search_excerpts",
+          "result": [
+            {
+              "type": "text",
+              "text": "{\n  \"hits\": [\n    {\n      \"excerpt_id\": \"54dcfdc333bb79261919b1f1400c887c220c767c2ac4d53cc09830c60bb01ddb\",\n      \"score\": 0.72928625,\n      \"summary\": \"\",\n      \"current_path\": \"data/courses/archive/recovery.md\",\n      \"indexed_at\": \"2026-12-07T17:37:14.264808Z\",\n      \"start_line\": 1,\n      \"text\": \"Recovery exercise: inverted index and retry.\\nStable IDs survive a move.\\n\",\n      \"content_hash\": \"6d8b232ebcd17d9017b939036784c1ba431707672a49a5f5e6ec573a8660baa9\",\n      \"document_id\": \"db52a3a3-6743-4a8b-ab27-489e05b04357\",\n      \"title\": \"Recovery exercise: inverted index and retry.\",\n      \"category\": \"courses\",\n      \"end_line\": 2\n    }\n  ],\n  \"truncated\": false\n}",
+              "id": "lc_4d2a79f7-0e91-4baf-899e-968a30559a89"
+            }
+          ],
+          "truncated": false
+        },
+        "error": null
+      }
+    }
+  ]
+}

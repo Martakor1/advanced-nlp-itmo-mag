@@ -1,0 +1,5 @@
+{
+  "command": "uv run --frozen python lab1_report/scripts/run_demo.py",
+  "exit_code": 0,
+  "observed_at": "2026-12-07T17:38:21.872232+00:00"
+}

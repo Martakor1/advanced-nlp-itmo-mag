@@ -1,0 +1,14 @@
+{
+  "started_at": "2026-12-07T17:35:47.146257+00:00",
+  "model": "gpt-4.1-mini",
+  "index": "lab1-report-2c80e336e1a4",
+  "mcp_transport": "stdio",
+  "recursion_limit": 300,
+  "turn_timeout_seconds": 600.0,
+  "llm_max_tokens": 8192,
+  "llm_timeout_seconds": 180,
+  "real_llm": true,
+  "real_mcp": true,
+  "scripted_console_input": true,
+  "langfuse_enabled": true
+}

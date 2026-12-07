@@ -1,0 +1,12 @@
+{
+  "kind": "Real MCP restore of a validated excerpt export; no LLM calls",
+  "restored_at": "2026-12-07T17:39:07.990319+00:00",
+  "destination_index": "lab1-report-restore-f9d190385e324a34b942f4ad5c70d1e5",
+  "source_file": "excerpts.json",
+  "documents": 3,
+  "excerpts": 8,
+  "stable_ids_verified": true,
+  "source_fields_verified": true,
+  "indexed_at_reassigned_by_server": true,
+  "passed": true
+}

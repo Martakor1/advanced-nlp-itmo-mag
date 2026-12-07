@@ -1,0 +1,6 @@
+{
+  "command": "docker compose run --rm --no-deps agent --check",
+  "exit_code": 0,
+  "stdout": "Workspace: /workspace\nTools: cat, head, tail, grep, ls, write, move, web_fetch, generate_document_id_tool, make_excerpt, load_skill, elastic_upsert_excerpts, elastic_search_excerpts, elastic_sync_document_path\nКонфигурация и обнаружение tools проверены. Запросов к LLM не было.\n",
+  "stderr": ""
+}

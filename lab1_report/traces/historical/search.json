@@ -1,0 +1,150 @@
+{
+  "provenance": "Local Langfuse public API; existing persisted observations, not reconstructed runs",
+  "exported_at": "2026-12-07T16:50:24.910825+00:00",
+  "trace_id": "f577fb19a34201231d8f117eb926a041",
+  "session_id": null,
+  "io_included": false,
+  "observation_count": 8,
+  "counts_by_name": {
+    "ChatOpenAI": 2,
+    "elastic_search_excerpts": 1,
+    "file-organizer": 1,
+    "model": 2,
+    "search_excerpts": 1,
+    "tools": 1
+  },
+  "observations": [
+    {
+      "id": "839b50ca5009afa5",
+      "traceId": "f577fb19a34201231d8f117eb926a041",
+      "sessionId": "a325e3f3c6704ad4a9a0186fad691318",
+      "parentObservationId": null,
+      "name": "file-organizer",
+      "type": "CHAIN",
+      "startTime": "2026-12-07T16:09:09.570Z",
+      "endTime": "2026-12-07T16:09:16.446Z",
+      "level": "DEFAULT",
+      "model": "",
+      "usageDetails": {},
+      "costDetails": {}
+    },
+    {
+      "id": "cf5c2ec6f4afde56",
+      "traceId": "f577fb19a34201231d8f117eb926a041",
+      "sessionId": "a325e3f3c6704ad4a9a0186fad691318",
+      "parentObservationId": "839b50ca5009afa5",
+      "name": "model",
+      "type": "CHAIN",
+      "startTime": "2026-12-07T16:09:09.573Z",
+      "endTime": "2026-12-07T16:09:11.321Z",
+      "level": "DEFAULT",
+      "model": "",
+      "usageDetails": {},
+      "costDetails": {}
+    },
+    {
+      "id": "0f4af3b57d42e757",
+      "traceId": "f577fb19a34201231d8f117eb926a041",
+      "sessionId": "a325e3f3c6704ad4a9a0186fad691318",
+      "parentObservationId": "cf5c2ec6f4afde56",
+      "name": "ChatOpenAI",
+      "type": "GENERATION",
+      "startTime": "2026-12-07T16:09:09.577Z",
+      "endTime": "2026-12-07T16:09:11.320Z",
+      "level": "DEFAULT",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "usageDetails": {
+        "input": 178,
+        "output": 31,
+        "total": 28369,
+        "input_audio": 0,
+        "input_cache_read": 28160,
+        "output_audio": 0,
+        "output_reasoning": 0
+      },
+      "costDetails": {}
+    },
+    {
+      "id": "d810b7f3f41a1f2f",
+      "traceId": "f577fb19a34201231d8f117eb926a041",
+      "sessionId": "a325e3f3c6704ad4a9a0186fad691318",
+      "parentObservationId": "839b50ca5009afa5",
+      "name": "tools",
+      "type": "CHAIN",
+      "startTime": "2026-12-07T16:09:11.322Z",
+      "endTime": "2026-12-07T16:09:11.439Z",
+      "level": "DEFAULT",
+      "model": "",
+      "usageDetails": {},
+      "costDetails": {}
+    },
+    {
+      "id": "c27afebafc9a2eb4",
+      "traceId": "f577fb19a34201231d8f117eb926a041",
+      "sessionId": "a325e3f3c6704ad4a9a0186fad691318",
+      "parentObservationId": "d810b7f3f41a1f2f",
+      "name": "elastic_search_excerpts",
+      "type": "TOOL",
+      "startTime": "2026-12-07T16:09:11.323Z",
+      "endTime": "2026-12-07T16:09:11.438Z",
+      "level": "DEFAULT",
+      "model": "",
+      "usageDetails": {},
+      "costDetails": {},
+      "tool_result_status": {
+        "ok": true,
+        "error_code": null
+      }
+    },
+    {
+      "id": "3806f00656169552",
+      "traceId": "f577fb19a34201231d8f117eb926a041",
+      "sessionId": "a325e3f3c6704ad4a9a0186fad691318",
+      "parentObservationId": "c27afebafc9a2eb4",
+      "name": "search_excerpts",
+      "type": "TOOL",
+      "startTime": "2026-12-07T16:09:11.324Z",
+      "endTime": "2026-12-07T16:09:11.437Z",
+      "level": "DEFAULT",
+      "model": "",
+      "usageDetails": {},
+      "costDetails": {}
+    },
+    {
+      "id": "b1ea8c01c406d14c",
+      "traceId": "f577fb19a34201231d8f117eb926a041",
+      "sessionId": "a325e3f3c6704ad4a9a0186fad691318",
+      "parentObservationId": "839b50ca5009afa5",
+      "name": "model",
+      "type": "CHAIN",
+      "startTime": "2026-12-07T16:09:11.442Z",
+      "endTime": "2026-12-07T16:09:16.442Z",
+      "level": "DEFAULT",
+      "model": "",
+      "usageDetails": {},
+      "costDetails": {}
+    },
+    {
+      "id": "3c6fe706d2f70f59",
+      "traceId": "f577fb19a34201231d8f117eb926a041",
+      "sessionId": "a325e3f3c6704ad4a9a0186fad691318",
+      "parentObservationId": "b1ea8c01c406d14c",
+      "name": "ChatOpenAI",
+      "type": "GENERATION",
+      "startTime": "2026-12-07T16:09:11.450Z",
+      "endTime": "2026-12-07T16:09:16.442Z",
+      "level": "DEFAULT",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "usageDetails": {
+        "input": 2390,
+        "output": 269,
+        "total": 30819,
+        "input_audio": 0,
+        "input_cache_read": 28160,
+        "output_audio": 0,
+        "output_reasoning": 0
+      },
+      "costDetails": {}
+    }
+  ]
+}

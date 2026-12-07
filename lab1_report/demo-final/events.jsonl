@@ -1,0 +1,569 @@
+{"time": "2026-12-07T17:35:49.349756+00:00", "event": "chain_start", "run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff", "parent_run_id": null, "name": "file-organizer", "node": null, "step": null}
+{"time": "2026-12-07T17:35:49.355909+00:00", "event": "chain_start", "run_id": "01a25193-7a6b-72e4-8197-95d27b5f97ad", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff", "name": "model", "node": "model", "step": 1}
+{"time": "2026-12-07T17:35:49.378533+00:00", "event": "model_start", "run_id": "01a25193-7a80-7129-a782-92b5615cd45f", "parent_run_id": "01a25193-7a6b-72e4-8197-95d27b5f97ad"}
+{"time": "2026-12-07T17:35:51.488506+00:00", "event": "model_end", "run_id": "01a25193-7a80-7129-a782-92b5615cd45f", "parent_run_id": "01a25193-7a6b-72e4-8197-95d27b5f97ad"}
+{"time": "2026-12-07T17:35:51.493742+00:00", "event": "chain_end", "run_id": "01a25193-7a6b-72e4-8197-95d27b5f97ad", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff"}
+{"time": "2026-12-07T17:35:51.496450+00:00", "event": "chain_start", "run_id": "01a25193-82c8-758c-a182-e3bf76509dcd", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff", "name": "tools", "node": "tools", "step": 2}
+{"time": "2026-12-07T17:35:51.498003+00:00", "event": "tool_start", "run_id": "01a25193-82ca-73a7-b45c-768eda64ce6e", "parent_run_id": "01a25193-82c8-758c-a182-e3bf76509dcd", "name": "ls"}
+{"time": "2026-12-07T17:35:51.502695+00:00", "event": "tool_end", "run_id": "01a25193-82ca-73a7-b45c-768eda64ce6e", "parent_run_id": "01a25193-82c8-758c-a182-e3bf76509dcd"}
+{"time": "2026-12-07T17:35:51.505210+00:00", "event": "chain_end", "run_id": "01a25193-82c8-758c-a182-e3bf76509dcd", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff"}
+{"time": "2026-12-07T17:35:51.507211+00:00", "event": "chain_start", "run_id": "01a25193-82d2-76d1-8dd3-43a86a207512", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff", "name": "model", "node": "model", "step": 3}
+{"time": "2026-12-07T17:35:51.511372+00:00", "event": "model_start", "run_id": "01a25193-82d6-7191-9d2b-aea472038316", "parent_run_id": "01a25193-82d2-76d1-8dd3-43a86a207512"}
+{"time": "2026-12-07T17:35:53.001308+00:00", "event": "model_end", "run_id": "01a25193-82d6-7191-9d2b-aea472038316", "parent_run_id": "01a25193-82d2-76d1-8dd3-43a86a207512"}
+{"time": "2026-12-07T17:35:53.003393+00:00", "event": "chain_end", "run_id": "01a25193-82d2-76d1-8dd3-43a86a207512", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff"}
+{"time": "2026-12-07T17:35:53.005502+00:00", "event": "chain_start", "run_id": "01a25193-88ad-7405-9a0c-28504c7e4bf4", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff", "name": "tools", "node": "tools", "step": 4}
+{"time": "2026-12-07T17:35:53.007591+00:00", "event": "tool_start", "run_id": "01a25193-88af-7758-9ac4-ecb5d895242e", "parent_run_id": "01a25193-88ad-7405-9a0c-28504c7e4bf4", "name": "cat"}
+{"time": "2026-12-07T17:35:53.011854+00:00", "event": "tool_end", "run_id": "01a25193-88af-7758-9ac4-ecb5d895242e", "parent_run_id": "01a25193-88ad-7405-9a0c-28504c7e4bf4"}
+{"time": "2026-12-07T17:35:53.013358+00:00", "event": "chain_end", "run_id": "01a25193-88ad-7405-9a0c-28504c7e4bf4", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff"}
+{"time": "2026-12-07T17:35:53.015368+00:00", "event": "chain_start", "run_id": "01a25193-88b7-76d8-95e2-57f52e8a60e0", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff", "name": "model", "node": "model", "step": 5}
+{"time": "2026-12-07T17:35:53.019368+00:00", "event": "model_start", "run_id": "01a25193-88ba-7498-86cb-7546c5d28375", "parent_run_id": "01a25193-88b7-76d8-95e2-57f52e8a60e0"}
+{"time": "2026-12-07T17:35:54.141055+00:00", "event": "model_end", "run_id": "01a25193-88ba-7498-86cb-7546c5d28375", "parent_run_id": "01a25193-88b7-76d8-95e2-57f52e8a60e0"}
+{"time": "2026-12-07T17:35:54.143559+00:00", "event": "chain_end", "run_id": "01a25193-88b7-76d8-95e2-57f52e8a60e0", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff"}
+{"time": "2026-12-07T17:35:54.145570+00:00", "event": "chain_start", "run_id": "01a25193-8d21-764e-84b2-1cfc4a5d7a5e", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff", "name": "tools", "node": "tools", "step": 6}
+{"time": "2026-12-07T17:35:54.147570+00:00", "event": "tool_start", "run_id": "01a25193-8d23-7790-b257-b0413089bd58", "parent_run_id": "01a25193-8d21-764e-84b2-1cfc4a5d7a5e", "name": "cat"}
+{"time": "2026-12-07T17:35:54.148570+00:00", "event": "tool_end", "run_id": "01a25193-8d23-7790-b257-b0413089bd58", "parent_run_id": "01a25193-8d21-764e-84b2-1cfc4a5d7a5e"}
+{"time": "2026-12-07T17:35:54.150570+00:00", "event": "chain_end", "run_id": "01a25193-8d21-764e-84b2-1cfc4a5d7a5e", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff"}
+{"time": "2026-12-07T17:35:54.153074+00:00", "event": "chain_start", "run_id": "01a25193-8d28-73ca-b187-8e8378b8f448", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff", "name": "model", "node": "model", "step": 7}
+{"time": "2026-12-07T17:35:54.155081+00:00", "event": "model_start", "run_id": "01a25193-8d2b-7272-96b9-114a4db9c436", "parent_run_id": "01a25193-8d28-73ca-b187-8e8378b8f448"}
+{"time": "2026-12-07T17:35:55.213078+00:00", "event": "model_end", "run_id": "01a25193-8d2b-7272-96b9-114a4db9c436", "parent_run_id": "01a25193-8d28-73ca-b187-8e8378b8f448"}
+{"time": "2026-12-07T17:35:55.216088+00:00", "event": "chain_end", "run_id": "01a25193-8d28-73ca-b187-8e8378b8f448", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff"}
+{"time": "2026-12-07T17:35:55.219085+00:00", "event": "chain_start", "run_id": "01a25193-9152-768b-b5b5-759a11868e09", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff", "name": "tools", "node": "tools", "step": 8}
+{"time": "2026-12-07T17:35:55.221085+00:00", "event": "tool_start", "run_id": "01a25193-9154-72dd-942b-26ec462cfa53", "parent_run_id": "01a25193-9152-768b-b5b5-759a11868e09", "name": "ls"}
+{"time": "2026-12-07T17:35:55.228065+00:00", "event": "tool_end", "run_id": "01a25193-9154-72dd-942b-26ec462cfa53", "parent_run_id": "01a25193-9152-768b-b5b5-759a11868e09"}
+{"time": "2026-12-07T17:35:55.230443+00:00", "event": "chain_end", "run_id": "01a25193-9152-768b-b5b5-759a11868e09", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff"}
+{"time": "2026-12-07T17:35:55.234722+00:00", "event": "chain_start", "run_id": "01a25193-9161-71e9-b38f-ec889c6dd624", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff", "name": "model", "node": "model", "step": 9}
+{"time": "2026-12-07T17:35:55.238964+00:00", "event": "model_start", "run_id": "01a25193-9165-771c-9c0d-ccf418255b92", "parent_run_id": "01a25193-9161-71e9-b38f-ec889c6dd624"}
+{"time": "2026-12-07T17:35:57.114322+00:00", "event": "model_end", "run_id": "01a25193-9165-771c-9c0d-ccf418255b92", "parent_run_id": "01a25193-9161-71e9-b38f-ec889c6dd624"}
+{"time": "2026-12-07T17:35:57.116838+00:00", "event": "chain_end", "run_id": "01a25193-9161-71e9-b38f-ec889c6dd624", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff"}
+{"time": "2026-12-07T17:35:57.119837+00:00", "event": "chain_start", "run_id": "01a25193-98bf-7057-8b0e-b5b5ce621dd2", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff", "name": "tools", "node": "tools", "step": 10}
+{"time": "2026-12-07T17:35:57.121839+00:00", "event": "tool_start", "run_id": "01a25193-98c1-75da-9593-509de9d48286", "parent_run_id": "01a25193-98bf-7057-8b0e-b5b5ce621dd2", "name": "cat"}
+{"time": "2026-12-07T17:35:57.125350+00:00", "event": "tool_end", "run_id": "01a25193-98c1-75da-9593-509de9d48286", "parent_run_id": "01a25193-98bf-7057-8b0e-b5b5ce621dd2"}
+{"time": "2026-12-07T17:35:57.127350+00:00", "event": "chain_end", "run_id": "01a25193-98bf-7057-8b0e-b5b5ce621dd2", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff"}
+{"time": "2026-12-07T17:35:57.130354+00:00", "event": "chain_start", "run_id": "01a25193-98c9-73a1-840e-b038c9d8bc61", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff", "name": "model", "node": "model", "step": 11}
+{"time": "2026-12-07T17:35:57.134866+00:00", "event": "model_start", "run_id": "01a25193-98cc-7612-add9-34370eb883c6", "parent_run_id": "01a25193-98c9-73a1-840e-b038c9d8bc61"}
+{"time": "2026-12-07T17:35:58.578615+00:00", "event": "model_end", "run_id": "01a25193-98cc-7612-add9-34370eb883c6", "parent_run_id": "01a25193-98c9-73a1-840e-b038c9d8bc61"}
+{"time": "2026-12-07T17:35:58.580919+00:00", "event": "chain_end", "run_id": "01a25193-98c9-73a1-840e-b038c9d8bc61", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff"}
+{"time": "2026-12-07T17:35:58.583572+00:00", "event": "chain_start", "run_id": "01a25193-9e77-772c-9590-6df5f19fd608", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff", "name": "tools", "node": "tools", "step": 12}
+{"time": "2026-12-07T17:35:58.585698+00:00", "event": "tool_start", "run_id": "01a25193-9e79-7594-860c-aebe946ceda0", "parent_run_id": "01a25193-9e77-772c-9590-6df5f19fd608", "name": "cat"}
+{"time": "2026-12-07T17:35:58.589818+00:00", "event": "tool_end", "run_id": "01a25193-9e79-7594-860c-aebe946ceda0", "parent_run_id": "01a25193-9e77-772c-9590-6df5f19fd608"}
+{"time": "2026-12-07T17:35:58.590972+00:00", "event": "chain_end", "run_id": "01a25193-9e77-772c-9590-6df5f19fd608", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff"}
+{"time": "2026-12-07T17:35:58.594382+00:00", "event": "chain_start", "run_id": "01a25193-9e81-764a-879b-106a8273360d", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff", "name": "model", "node": "model", "step": 13}
+{"time": "2026-12-07T17:35:58.599383+00:00", "event": "model_start", "run_id": "01a25193-9e85-76b1-b659-80089b8fc332", "parent_run_id": "01a25193-9e81-764a-879b-106a8273360d"}
+{"time": "2026-12-07T17:35:59.377975+00:00", "event": "model_end", "run_id": "01a25193-9e85-76b1-b659-80089b8fc332", "parent_run_id": "01a25193-9e81-764a-879b-106a8273360d"}
+{"time": "2026-12-07T17:35:59.380069+00:00", "event": "chain_end", "run_id": "01a25193-9e81-764a-879b-106a8273360d", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff"}
+{"time": "2026-12-07T17:35:59.382812+00:00", "event": "chain_start", "run_id": "01a25193-a196-73ea-a8a8-ed83b3edf115", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff", "name": "tools", "node": "tools", "step": 14}
+{"time": "2026-12-07T17:35:59.384397+00:00", "event": "tool_start", "run_id": "01a25193-a198-761f-a456-db752c3551ac", "parent_run_id": "01a25193-a196-73ea-a8a8-ed83b3edf115", "name": "cat"}
+{"time": "2026-12-07T17:35:59.388404+00:00", "event": "tool_end", "run_id": "01a25193-a198-761f-a456-db752c3551ac", "parent_run_id": "01a25193-a196-73ea-a8a8-ed83b3edf115"}
+{"time": "2026-12-07T17:35:59.390406+00:00", "event": "chain_end", "run_id": "01a25193-a196-73ea-a8a8-ed83b3edf115", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff"}
+{"time": "2026-12-07T17:35:59.393909+00:00", "event": "chain_start", "run_id": "01a25193-a1a0-70f2-a8b1-97c4fb79dd5a", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff", "name": "model", "node": "model", "step": 15}
+{"time": "2026-12-07T17:35:59.398461+00:00", "event": "model_start", "run_id": "01a25193-a1a4-76f1-b613-1ad118128495", "parent_run_id": "01a25193-a1a0-70f2-a8b1-97c4fb79dd5a"}
+{"time": "2026-12-07T17:36:00.431023+00:00", "event": "model_end", "run_id": "01a25193-a1a4-76f1-b613-1ad118128495", "parent_run_id": "01a25193-a1a0-70f2-a8b1-97c4fb79dd5a"}
+{"time": "2026-12-07T17:36:00.433035+00:00", "event": "chain_end", "run_id": "01a25193-a1a0-70f2-a8b1-97c4fb79dd5a", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff"}
+{"time": "2026-12-07T17:36:00.436042+00:00", "event": "chain_start", "run_id": "01a25193-a5b3-75c3-abc9-4314da00bcfe", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff", "name": "tools", "node": "tools", "step": 16}
+{"time": "2026-12-07T17:36:00.438043+00:00", "event": "tool_start", "run_id": "01a25193-a5b5-777a-b281-58abb6c24e19", "parent_run_id": "01a25193-a5b3-75c3-abc9-4314da00bcfe", "name": "ls"}
+{"time": "2026-12-07T17:36:00.441042+00:00", "event": "tool_end", "run_id": "01a25193-a5b5-777a-b281-58abb6c24e19", "parent_run_id": "01a25193-a5b3-75c3-abc9-4314da00bcfe"}
+{"time": "2026-12-07T17:36:00.443057+00:00", "event": "chain_end", "run_id": "01a25193-a5b3-75c3-abc9-4314da00bcfe", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff"}
+{"time": "2026-12-07T17:36:00.446575+00:00", "event": "chain_start", "run_id": "01a25193-a5bd-71d3-9d05-0257bd5d14cd", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff", "name": "model", "node": "model", "step": 17}
+{"time": "2026-12-07T17:36:00.451097+00:00", "event": "model_start", "run_id": "01a25193-a5c1-7285-9dd1-75bfc46e3a8a", "parent_run_id": "01a25193-a5bd-71d3-9d05-0257bd5d14cd"}
+{"time": "2026-12-07T17:36:01.475002+00:00", "event": "model_end", "run_id": "01a25193-a5c1-7285-9dd1-75bfc46e3a8a", "parent_run_id": "01a25193-a5bd-71d3-9d05-0257bd5d14cd"}
+{"time": "2026-12-07T17:36:01.477559+00:00", "event": "chain_end", "run_id": "01a25193-a5bd-71d3-9d05-0257bd5d14cd", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff"}
+{"time": "2026-12-07T17:36:01.480685+00:00", "event": "chain_start", "run_id": "01a25193-a9c8-704f-b885-167c581cb95f", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff", "name": "tools", "node": "tools", "step": 18}
+{"time": "2026-12-07T17:36:01.482246+00:00", "event": "tool_start", "run_id": "01a25193-a9ca-73f6-8b52-108ce92beb25", "parent_run_id": "01a25193-a9c8-704f-b885-167c581cb95f", "name": "cat"}
+{"time": "2026-12-07T17:36:01.486401+00:00", "event": "tool_end", "run_id": "01a25193-a9ca-73f6-8b52-108ce92beb25", "parent_run_id": "01a25193-a9c8-704f-b885-167c581cb95f"}
+{"time": "2026-12-07T17:36:01.487909+00:00", "event": "chain_end", "run_id": "01a25193-a9c8-704f-b885-167c581cb95f", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff"}
+{"time": "2026-12-07T17:36:01.491909+00:00", "event": "chain_start", "run_id": "01a25193-a9d2-73dd-be3c-ddd1ae94c70f", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff", "name": "model", "node": "model", "step": 19}
+{"time": "2026-12-07T17:36:01.496425+00:00", "event": "model_start", "run_id": "01a25193-a9d6-76b3-8f92-b073011aec45", "parent_run_id": "01a25193-a9d2-73dd-be3c-ddd1ae94c70f"}
+{"time": "2026-12-07T17:36:02.540930+00:00", "event": "model_end", "run_id": "01a25193-a9d6-76b3-8f92-b073011aec45", "parent_run_id": "01a25193-a9d2-73dd-be3c-ddd1ae94c70f"}
+{"time": "2026-12-07T17:36:02.543434+00:00", "event": "chain_end", "run_id": "01a25193-a9d2-73dd-be3c-ddd1ae94c70f", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff"}
+{"time": "2026-12-07T17:36:02.546441+00:00", "event": "chain_start", "run_id": "01a25193-adf1-7230-b182-9916845e5dc8", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff", "name": "tools", "node": "tools", "step": 20}
+{"time": "2026-12-07T17:36:02.547441+00:00", "event": "tool_start", "run_id": "01a25193-adf3-70db-80ec-4061ea6797ec", "parent_run_id": "01a25193-adf1-7230-b182-9916845e5dc8", "name": "cat"}
+{"time": "2026-12-07T17:36:02.551442+00:00", "event": "tool_end", "run_id": "01a25193-adf3-70db-80ec-4061ea6797ec", "parent_run_id": "01a25193-adf1-7230-b182-9916845e5dc8"}
+{"time": "2026-12-07T17:36:02.553440+00:00", "event": "chain_end", "run_id": "01a25193-adf1-7230-b182-9916845e5dc8", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff"}
+{"time": "2026-12-07T17:36:02.557514+00:00", "event": "chain_start", "run_id": "01a25193-adfc-71ce-94a8-b313a884c395", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff", "name": "model", "node": "model", "step": 21}
+{"time": "2026-12-07T17:36:02.561513+00:00", "event": "model_start", "run_id": "01a25193-ae00-74f4-8d38-bf85e9cebc36", "parent_run_id": "01a25193-adfc-71ce-94a8-b313a884c395"}
+{"time": "2026-12-07T17:36:03.554215+00:00", "event": "model_end", "run_id": "01a25193-ae00-74f4-8d38-bf85e9cebc36", "parent_run_id": "01a25193-adfc-71ce-94a8-b313a884c395"}
+{"time": "2026-12-07T17:36:03.557220+00:00", "event": "chain_end", "run_id": "01a25193-adfc-71ce-94a8-b313a884c395", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff"}
+{"time": "2026-12-07T17:36:03.559220+00:00", "event": "chain_start", "run_id": "01a25193-b1e7-7508-a15e-b999f674319d", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff", "name": "tools", "node": "tools", "step": 22}
+{"time": "2026-12-07T17:36:03.561220+00:00", "event": "tool_start", "run_id": "01a25193-b1e9-71a6-b184-a08f7dac2903", "parent_run_id": "01a25193-b1e7-7508-a15e-b999f674319d", "name": "ls"}
+{"time": "2026-12-07T17:36:03.564733+00:00", "event": "tool_end", "run_id": "01a25193-b1e9-71a6-b184-a08f7dac2903", "parent_run_id": "01a25193-b1e7-7508-a15e-b999f674319d"}
+{"time": "2026-12-07T17:36:03.567242+00:00", "event": "chain_end", "run_id": "01a25193-b1e7-7508-a15e-b999f674319d", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff"}
+{"time": "2026-12-07T17:36:03.570747+00:00", "event": "chain_start", "run_id": "01a25193-b1f1-7136-9f54-a751ef8bb5ee", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff", "name": "model", "node": "model", "step": 23}
+{"time": "2026-12-07T17:36:03.576270+00:00", "event": "model_start", "run_id": "01a25193-b1f5-76ff-8511-fd915256bd48", "parent_run_id": "01a25193-b1f1-7136-9f54-a751ef8bb5ee"}
+{"time": "2026-12-07T17:36:04.754026+00:00", "event": "model_end", "run_id": "01a25193-b1f5-76ff-8511-fd915256bd48", "parent_run_id": "01a25193-b1f1-7136-9f54-a751ef8bb5ee"}
+{"time": "2026-12-07T17:36:04.756036+00:00", "event": "chain_end", "run_id": "01a25193-b1f1-7136-9f54-a751ef8bb5ee", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff"}
+{"time": "2026-12-07T17:36:04.758036+00:00", "event": "chain_start", "run_id": "01a25193-b696-7326-8639-b996a3566ef0", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff", "name": "tools", "node": "tools", "step": 24}
+{"time": "2026-12-07T17:36:04.760548+00:00", "event": "tool_start", "run_id": "01a25193-b698-73d4-be60-f9ec2d3de026", "parent_run_id": "01a25193-b696-7326-8639-b996a3566ef0", "name": "cat"}
+{"time": "2026-12-07T17:36:04.764051+00:00", "event": "tool_end", "run_id": "01a25193-b698-73d4-be60-f9ec2d3de026", "parent_run_id": "01a25193-b696-7326-8639-b996a3566ef0"}
+{"time": "2026-12-07T17:36:04.765061+00:00", "event": "chain_end", "run_id": "01a25193-b696-7326-8639-b996a3566ef0", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff"}
+{"time": "2026-12-07T17:36:04.769056+00:00", "event": "chain_start", "run_id": "01a25193-b69f-772f-b0b4-5641bdadd3f7", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff", "name": "model", "node": "model", "step": 25}
+{"time": "2026-12-07T17:36:04.773184+00:00", "event": "model_start", "run_id": "01a25193-b6a3-7123-9fde-8c4c1de20eb8", "parent_run_id": "01a25193-b69f-772f-b0b4-5641bdadd3f7"}
+{"time": "2026-12-07T17:36:06.431538+00:00", "event": "model_end", "run_id": "01a25193-b6a3-7123-9fde-8c4c1de20eb8", "parent_run_id": "01a25193-b69f-772f-b0b4-5641bdadd3f7"}
+{"time": "2026-12-07T17:36:06.433644+00:00", "event": "chain_end", "run_id": "01a25193-b69f-772f-b0b4-5641bdadd3f7", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff"}
+{"time": "2026-12-07T17:36:06.435651+00:00", "event": "chain_start", "run_id": "01a25193-bd23-7492-ae96-b7d26e18dfac", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff", "name": "tools", "node": "tools", "step": 26}
+{"time": "2026-12-07T17:36:06.437654+00:00", "event": "tool_start", "run_id": "01a25193-bd25-759b-9a8e-0badac14dd94", "parent_run_id": "01a25193-bd23-7492-ae96-b7d26e18dfac", "name": "cat"}
+{"time": "2026-12-07T17:36:06.450254+00:00", "event": "tool_end", "run_id": "01a25193-bd25-759b-9a8e-0badac14dd94", "parent_run_id": "01a25193-bd23-7492-ae96-b7d26e18dfac"}
+{"time": "2026-12-07T17:36:06.451918+00:00", "event": "chain_end", "run_id": "01a25193-bd23-7492-ae96-b7d26e18dfac", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff"}
+{"time": "2026-12-07T17:36:06.457438+00:00", "event": "chain_start", "run_id": "01a25193-bd36-76ae-b491-ffed275463ce", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff", "name": "model", "node": "model", "step": 27}
+{"time": "2026-12-07T17:36:06.461439+00:00", "event": "model_start", "run_id": "01a25193-bd3b-75bc-b7d0-85cc25f55832", "parent_run_id": "01a25193-bd36-76ae-b491-ffed275463ce"}
+{"time": "2026-12-07T17:36:07.674196+00:00", "event": "model_end", "run_id": "01a25193-bd3b-75bc-b7d0-85cc25f55832", "parent_run_id": "01a25193-bd36-76ae-b491-ffed275463ce"}
+{"time": "2026-12-07T17:36:07.676875+00:00", "event": "chain_end", "run_id": "01a25193-bd36-76ae-b491-ffed275463ce", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff"}
+{"time": "2026-12-07T17:36:07.679386+00:00", "event": "chain_start", "run_id": "01a25193-c1ff-7368-b94b-dcd3ce929c5e", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff", "name": "tools", "node": "tools", "step": 28}
+{"time": "2026-12-07T17:36:07.681393+00:00", "event": "tool_start", "run_id": "01a25193-c201-718f-8e5c-782f76251336", "parent_run_id": "01a25193-c1ff-7368-b94b-dcd3ce929c5e", "name": "cat"}
+{"time": "2026-12-07T17:36:07.685401+00:00", "event": "tool_end", "run_id": "01a25193-c201-718f-8e5c-782f76251336", "parent_run_id": "01a25193-c1ff-7368-b94b-dcd3ce929c5e"}
+{"time": "2026-12-07T17:36:07.687408+00:00", "event": "chain_end", "run_id": "01a25193-c1ff-7368-b94b-dcd3ce929c5e", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff"}
+{"time": "2026-12-07T17:36:07.691918+00:00", "event": "chain_start", "run_id": "01a25193-c209-755f-9633-09bfd6e6db82", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff", "name": "model", "node": "model", "step": 29}
+{"time": "2026-12-07T17:36:07.696434+00:00", "event": "model_start", "run_id": "01a25193-c20e-766c-bd0d-7092500ec6e8", "parent_run_id": "01a25193-c209-755f-9633-09bfd6e6db82"}
+{"time": "2026-12-07T17:36:08.793391+00:00", "event": "model_end", "run_id": "01a25193-c20e-766c-bd0d-7092500ec6e8", "parent_run_id": "01a25193-c209-755f-9633-09bfd6e6db82"}
+{"time": "2026-12-07T17:36:08.795396+00:00", "event": "chain_end", "run_id": "01a25193-c209-755f-9633-09bfd6e6db82", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff"}
+{"time": "2026-12-07T17:36:08.797990+00:00", "event": "chain_start", "run_id": "01a25193-c65d-7310-a762-ed536c443afd", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff", "name": "tools", "node": "tools", "step": 30}
+{"time": "2026-12-07T17:36:08.799985+00:00", "event": "tool_start", "run_id": "01a25193-c65f-75ae-bfa0-55102815b375", "parent_run_id": "01a25193-c65d-7310-a762-ed536c443afd", "name": "cat"}
+{"time": "2026-12-07T17:36:08.803493+00:00", "event": "tool_end", "run_id": "01a25193-c65f-75ae-bfa0-55102815b375", "parent_run_id": "01a25193-c65d-7310-a762-ed536c443afd"}
+{"time": "2026-12-07T17:36:08.805499+00:00", "event": "chain_end", "run_id": "01a25193-c65d-7310-a762-ed536c443afd", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff"}
+{"time": "2026-12-07T17:36:08.810499+00:00", "event": "chain_start", "run_id": "01a25193-c667-7485-93fa-167b672d0e47", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff", "name": "model", "node": "model", "step": 31}
+{"time": "2026-12-07T17:36:08.815586+00:00", "event": "model_start", "run_id": "01a25193-c66d-7508-b3e5-42f0ebd81ee8", "parent_run_id": "01a25193-c667-7485-93fa-167b672d0e47"}
+{"time": "2026-12-07T17:36:09.967403+00:00", "event": "model_end", "run_id": "01a25193-c66d-7508-b3e5-42f0ebd81ee8", "parent_run_id": "01a25193-c667-7485-93fa-167b672d0e47"}
+{"time": "2026-12-07T17:36:09.969448+00:00", "event": "chain_end", "run_id": "01a25193-c667-7485-93fa-167b672d0e47", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff"}
+{"time": "2026-12-07T17:36:09.972463+00:00", "event": "chain_start", "run_id": "01a25193-caf4-7557-8683-af19307c26db", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff", "name": "tools", "node": "tools", "step": 32}
+{"time": "2026-12-07T17:36:09.974474+00:00", "event": "tool_start", "run_id": "01a25193-caf6-7394-8676-e923702fb9fd", "parent_run_id": "01a25193-caf4-7557-8683-af19307c26db", "name": "cat"}
+{"time": "2026-12-07T17:36:09.978479+00:00", "event": "tool_end", "run_id": "01a25193-caf6-7394-8676-e923702fb9fd", "parent_run_id": "01a25193-caf4-7557-8683-af19307c26db"}
+{"time": "2026-12-07T17:36:09.979479+00:00", "event": "chain_end", "run_id": "01a25193-caf4-7557-8683-af19307c26db", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff"}
+{"time": "2026-12-07T17:36:09.984988+00:00", "event": "chain_start", "run_id": "01a25193-cafd-71df-9aad-69aca6cb74f3", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff", "name": "model", "node": "model", "step": 33}
+{"time": "2026-12-07T17:36:09.988498+00:00", "event": "model_start", "run_id": "01a25193-cb03-759f-9202-8aaaf0adb1ce", "parent_run_id": "01a25193-cafd-71df-9aad-69aca6cb74f3"}
+{"time": "2026-12-07T17:36:16.525254+00:00", "event": "model_end", "run_id": "01a25193-cb03-759f-9202-8aaaf0adb1ce", "parent_run_id": "01a25193-cafd-71df-9aad-69aca6cb74f3"}
+{"time": "2026-12-07T17:36:16.527255+00:00", "event": "chain_end", "run_id": "01a25193-cafd-71df-9aad-69aca6cb74f3", "parent_run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff"}
+{"time": "2026-12-07T17:36:16.530252+00:00", "event": "chain_end", "run_id": "01a25193-7a61-73bf-b617-572b5d1d27ff", "parent_run_id": null}
+{"time": "2026-12-07T17:36:16.554057+00:00", "event": "chain_start", "run_id": "01a25193-e4a9-74e0-9346-a5678255ca19", "parent_run_id": null, "name": "file-organizer", "node": null, "step": null}
+{"time": "2026-12-07T17:36:16.561807+00:00", "event": "chain_start", "run_id": "01a25193-e4af-71bf-9028-318a880c2101", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19", "name": "model", "node": "model", "step": 36}
+{"time": "2026-12-07T17:36:16.567830+00:00", "event": "model_start", "run_id": "01a25193-e4b5-7514-8bd7-03aec82abaec", "parent_run_id": "01a25193-e4af-71bf-9028-318a880c2101"}
+{"time": "2026-12-07T17:36:17.535013+00:00", "event": "model_end", "run_id": "01a25193-e4b5-7514-8bd7-03aec82abaec", "parent_run_id": "01a25193-e4af-71bf-9028-318a880c2101"}
+{"time": "2026-12-07T17:36:17.538094+00:00", "event": "chain_end", "run_id": "01a25193-e4af-71bf-9028-318a880c2101", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19"}
+{"time": "2026-12-07T17:36:17.540601+00:00", "event": "chain_start", "run_id": "01a25193-e884-76ca-87e8-6198b03fd2dd", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19", "name": "tools", "node": "tools", "step": 37}
+{"time": "2026-12-07T17:36:17.541608+00:00", "event": "tool_start", "run_id": "01a25193-e886-77d5-95ea-a02cddae378f", "parent_run_id": "01a25193-e884-76ca-87e8-6198b03fd2dd", "name": "load_skill"}
+{"time": "2026-12-07T17:36:17.544114+00:00", "event": "tool_end", "run_id": "01a25193-e886-77d5-95ea-a02cddae378f", "parent_run_id": "01a25193-e884-76ca-87e8-6198b03fd2dd"}
+{"time": "2026-12-07T17:36:17.546123+00:00", "event": "chain_end", "run_id": "01a25193-e884-76ca-87e8-6198b03fd2dd", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19"}
+{"time": "2026-12-07T17:36:17.551786+00:00", "event": "chain_start", "run_id": "01a25193-e88c-75c2-9875-549fa0ac9479", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19", "name": "model", "node": "model", "step": 38}
+{"time": "2026-12-07T17:36:17.557295+00:00", "event": "model_start", "run_id": "01a25193-e892-7631-a0ff-4cc42b528b44", "parent_run_id": "01a25193-e88c-75c2-9875-549fa0ac9479"}
+{"time": "2026-12-07T17:36:18.775444+00:00", "event": "model_end", "run_id": "01a25193-e892-7631-a0ff-4cc42b528b44", "parent_run_id": "01a25193-e88c-75c2-9875-549fa0ac9479"}
+{"time": "2026-12-07T17:36:18.777088+00:00", "event": "chain_end", "run_id": "01a25193-e88c-75c2-9875-549fa0ac9479", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19"}
+{"time": "2026-12-07T17:36:18.779740+00:00", "event": "chain_start", "run_id": "01a25193-ed5b-75b0-ab96-aac7f2fda906", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19", "name": "tools", "node": "tools", "step": 39}
+{"time": "2026-12-07T17:36:18.781333+00:00", "event": "tool_start", "run_id": "01a25193-ed5d-76d1-8e2c-db8ac875244a", "parent_run_id": "01a25193-ed5b-75b0-ab96-aac7f2fda906", "name": "move"}
+{"time": "2026-12-07T17:36:18.791594+00:00", "event": "tool_end", "run_id": "01a25193-ed5d-76d1-8e2c-db8ac875244a", "parent_run_id": "01a25193-ed5b-75b0-ab96-aac7f2fda906"}
+{"time": "2026-12-07T17:36:18.793717+00:00", "event": "chain_end", "run_id": "01a25193-ed5b-75b0-ab96-aac7f2fda906", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19"}
+{"time": "2026-12-07T17:36:18.797728+00:00", "event": "chain_start", "run_id": "01a25193-ed6b-77b0-a50a-0d502d0b5744", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19", "name": "model", "node": "model", "step": 40}
+{"time": "2026-12-07T17:36:18.802759+00:00", "event": "model_start", "run_id": "01a25193-ed6f-721a-85ac-843863a0f0cb", "parent_run_id": "01a25193-ed6b-77b0-a50a-0d502d0b5744"}
+{"time": "2026-12-07T17:36:20.834808+00:00", "event": "model_end", "run_id": "01a25193-ed6f-721a-85ac-843863a0f0cb", "parent_run_id": "01a25193-ed6b-77b0-a50a-0d502d0b5744"}
+{"time": "2026-12-07T17:36:20.836806+00:00", "event": "chain_end", "run_id": "01a25193-ed6b-77b0-a50a-0d502d0b5744", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19"}
+{"time": "2026-12-07T17:36:20.839844+00:00", "event": "chain_start", "run_id": "01a25193-f567-7604-a45c-e7888f37b16a", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19", "name": "tools", "node": "tools", "step": 41}
+{"time": "2026-12-07T17:36:20.841843+00:00", "event": "tool_start", "run_id": "01a25193-f569-7786-9f23-dc900f723edd", "parent_run_id": "01a25193-f567-7604-a45c-e7888f37b16a", "name": "move"}
+{"time": "2026-12-07T17:36:20.857382+00:00", "event": "tool_end", "run_id": "01a25193-f569-7786-9f23-dc900f723edd", "parent_run_id": "01a25193-f567-7604-a45c-e7888f37b16a"}
+{"time": "2026-12-07T17:36:20.858390+00:00", "event": "chain_end", "run_id": "01a25193-f567-7604-a45c-e7888f37b16a", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19"}
+{"time": "2026-12-07T17:36:20.862092+00:00", "event": "chain_start", "run_id": "01a25193-f57d-722c-9887-8c58f91b89f2", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19", "name": "model", "node": "model", "step": 42}
+{"time": "2026-12-07T17:36:20.866601+00:00", "event": "model_start", "run_id": "01a25193-f581-7759-8106-8bae3c49b971", "parent_run_id": "01a25193-f57d-722c-9887-8c58f91b89f2"}
+{"time": "2026-12-07T17:36:21.981384+00:00", "event": "model_end", "run_id": "01a25193-f581-7759-8106-8bae3c49b971", "parent_run_id": "01a25193-f57d-722c-9887-8c58f91b89f2"}
+{"time": "2026-12-07T17:36:21.982381+00:00", "event": "chain_end", "run_id": "01a25193-f57d-722c-9887-8c58f91b89f2", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19"}
+{"time": "2026-12-07T17:36:21.986899+00:00", "event": "chain_start", "run_id": "01a25193-f9e2-7164-8314-a2f40fb63657", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19", "name": "tools", "node": "tools", "step": 43}
+{"time": "2026-12-07T17:36:21.988895+00:00", "event": "tool_start", "run_id": "01a25193-f9e4-702d-b6ef-1616a82baa43", "parent_run_id": "01a25193-f9e2-7164-8314-a2f40fb63657", "name": "move"}
+{"time": "2026-12-07T17:36:22.009071+00:00", "event": "tool_end", "run_id": "01a25193-f9e4-702d-b6ef-1616a82baa43", "parent_run_id": "01a25193-f9e2-7164-8314-a2f40fb63657"}
+{"time": "2026-12-07T17:36:22.011070+00:00", "event": "chain_end", "run_id": "01a25193-f9e2-7164-8314-a2f40fb63657", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19"}
+{"time": "2026-12-07T17:36:22.015581+00:00", "event": "chain_start", "run_id": "01a25193-f9fd-723f-8e4a-fc597e160c2e", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19", "name": "model", "node": "model", "step": 44}
+{"time": "2026-12-07T17:36:22.020090+00:00", "event": "model_start", "run_id": "01a25193-fa02-7494-8ab6-51b8571b3bbe", "parent_run_id": "01a25193-f9fd-723f-8e4a-fc597e160c2e"}
+{"time": "2026-12-07T17:36:23.066356+00:00", "event": "model_end", "run_id": "01a25193-fa02-7494-8ab6-51b8571b3bbe", "parent_run_id": "01a25193-f9fd-723f-8e4a-fc597e160c2e"}
+{"time": "2026-12-07T17:36:23.068358+00:00", "event": "chain_end", "run_id": "01a25193-f9fd-723f-8e4a-fc597e160c2e", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19"}
+{"time": "2026-12-07T17:36:23.071357+00:00", "event": "chain_start", "run_id": "01a25193-fe1f-75c3-ac56-5d6872504335", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19", "name": "tools", "node": "tools", "step": 45}
+{"time": "2026-12-07T17:36:23.072356+00:00", "event": "tool_start", "run_id": "01a25193-fe21-7249-b6de-454d5b269e08", "parent_run_id": "01a25193-fe1f-75c3-ac56-5d6872504335", "name": "move"}
+{"time": "2026-12-07T17:36:23.094888+00:00", "event": "tool_end", "run_id": "01a25193-fe21-7249-b6de-454d5b269e08", "parent_run_id": "01a25193-fe1f-75c3-ac56-5d6872504335"}
+{"time": "2026-12-07T17:36:23.096882+00:00", "event": "chain_end", "run_id": "01a25193-fe1f-75c3-ac56-5d6872504335", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19"}
+{"time": "2026-12-07T17:36:23.099391+00:00", "event": "chain_start", "run_id": "01a25193-fe3a-75e6-8b3e-4ea85b863fd1", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19", "name": "model", "node": "model", "step": 46}
+{"time": "2026-12-07T17:36:23.102391+00:00", "event": "model_start", "run_id": "01a25193-fe3d-7231-b7d0-c5ddd9c6e674", "parent_run_id": "01a25193-fe3a-75e6-8b3e-4ea85b863fd1"}
+{"time": "2026-12-07T17:36:24.531209+00:00", "event": "model_end", "run_id": "01a25193-fe3d-7231-b7d0-c5ddd9c6e674", "parent_run_id": "01a25193-fe3a-75e6-8b3e-4ea85b863fd1"}
+{"time": "2026-12-07T17:36:24.533718+00:00", "event": "chain_end", "run_id": "01a25193-fe3a-75e6-8b3e-4ea85b863fd1", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19"}
+{"time": "2026-12-07T17:36:24.535724+00:00", "event": "chain_start", "run_id": "01a25194-03d7-773f-ba99-29e1c45510a0", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19", "name": "tools", "node": "tools", "step": 47}
+{"time": "2026-12-07T17:36:24.537771+00:00", "event": "tool_start", "run_id": "01a25194-03d9-7011-b032-fe8e4a50cd12", "parent_run_id": "01a25194-03d7-773f-ba99-29e1c45510a0", "name": "move"}
+{"time": "2026-12-07T17:36:24.558447+00:00", "event": "tool_end", "run_id": "01a25194-03d9-7011-b032-fe8e4a50cd12", "parent_run_id": "01a25194-03d7-773f-ba99-29e1c45510a0"}
+{"time": "2026-12-07T17:36:24.560004+00:00", "event": "chain_end", "run_id": "01a25194-03d7-773f-ba99-29e1c45510a0", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19"}
+{"time": "2026-12-07T17:36:24.565021+00:00", "event": "chain_start", "run_id": "01a25194-03f2-74ad-9c3b-721d8c343275", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19", "name": "model", "node": "model", "step": 48}
+{"time": "2026-12-07T17:36:24.571021+00:00", "event": "model_start", "run_id": "01a25194-03f8-7359-8b1a-98b8ddea9ae5", "parent_run_id": "01a25194-03f2-74ad-9c3b-721d8c343275"}
+{"time": "2026-12-07T17:36:26.395837+00:00", "event": "model_end", "run_id": "01a25194-03f8-7359-8b1a-98b8ddea9ae5", "parent_run_id": "01a25194-03f2-74ad-9c3b-721d8c343275"}
+{"time": "2026-12-07T17:36:26.397837+00:00", "event": "chain_end", "run_id": "01a25194-03f2-74ad-9c3b-721d8c343275", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19"}
+{"time": "2026-12-07T17:36:26.400837+00:00", "event": "chain_start", "run_id": "01a25194-0b20-77c4-ba14-7908f13700d7", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19", "name": "tools", "node": "tools", "step": 49}
+{"time": "2026-12-07T17:36:26.401837+00:00", "event": "tool_start", "run_id": "01a25194-0b22-74c2-bbff-a0314f4c0bdf", "parent_run_id": "01a25194-0b20-77c4-ba14-7908f13700d7", "name": "move"}
+{"time": "2026-12-07T17:36:26.418853+00:00", "event": "tool_end", "run_id": "01a25194-0b22-74c2-bbff-a0314f4c0bdf", "parent_run_id": "01a25194-0b20-77c4-ba14-7908f13700d7"}
+{"time": "2026-12-07T17:36:26.420853+00:00", "event": "chain_end", "run_id": "01a25194-0b20-77c4-ba14-7908f13700d7", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19"}
+{"time": "2026-12-07T17:36:26.426361+00:00", "event": "chain_start", "run_id": "01a25194-0b37-77d0-b047-3e5a53d5926e", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19", "name": "model", "node": "model", "step": 50}
+{"time": "2026-12-07T17:36:26.429864+00:00", "event": "model_start", "run_id": "01a25194-0b3c-7036-b8ce-d10401741761", "parent_run_id": "01a25194-0b37-77d0-b047-3e5a53d5926e"}
+{"time": "2026-12-07T17:36:27.820894+00:00", "event": "model_end", "run_id": "01a25194-0b3c-7036-b8ce-d10401741761", "parent_run_id": "01a25194-0b37-77d0-b047-3e5a53d5926e"}
+{"time": "2026-12-07T17:36:27.822977+00:00", "event": "chain_end", "run_id": "01a25194-0b37-77d0-b047-3e5a53d5926e", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19"}
+{"time": "2026-12-07T17:36:27.825616+00:00", "event": "chain_start", "run_id": "01a25194-10b1-7541-be43-f8a92dfd805a", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19", "name": "tools", "node": "tools", "step": 51}
+{"time": "2026-12-07T17:36:27.827628+00:00", "event": "tool_start", "run_id": "01a25194-10b3-7584-bad6-2779bea3bc91", "parent_run_id": "01a25194-10b1-7541-be43-f8a92dfd805a", "name": "move"}
+{"time": "2026-12-07T17:36:27.855258+00:00", "event": "tool_end", "run_id": "01a25194-10b3-7584-bad6-2779bea3bc91", "parent_run_id": "01a25194-10b1-7541-be43-f8a92dfd805a"}
+{"time": "2026-12-07T17:36:27.857390+00:00", "event": "chain_end", "run_id": "01a25194-10b1-7541-be43-f8a92dfd805a", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19"}
+{"time": "2026-12-07T17:36:27.862330+00:00", "event": "chain_start", "run_id": "01a25194-10d3-7730-aa0a-9be56e38ac5d", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19", "name": "model", "node": "model", "step": 52}
+{"time": "2026-12-07T17:36:27.866420+00:00", "event": "model_start", "run_id": "01a25194-10d8-70bb-945c-833202a17296", "parent_run_id": "01a25194-10d3-7730-aa0a-9be56e38ac5d"}
+{"time": "2026-12-07T17:36:29.134071+00:00", "event": "model_end", "run_id": "01a25194-10d8-70bb-945c-833202a17296", "parent_run_id": "01a25194-10d3-7730-aa0a-9be56e38ac5d"}
+{"time": "2026-12-07T17:36:29.136292+00:00", "event": "chain_end", "run_id": "01a25194-10d3-7730-aa0a-9be56e38ac5d", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19"}
+{"time": "2026-12-07T17:36:29.138897+00:00", "event": "chain_start", "run_id": "01a25194-15d2-7020-b238-a1549eca70e6", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19", "name": "tools", "node": "tools", "step": 53}
+{"time": "2026-12-07T17:36:29.140896+00:00", "event": "tool_start", "run_id": "01a25194-15d4-7472-b5f1-099f566cc307", "parent_run_id": "01a25194-15d2-7020-b238-a1549eca70e6", "name": "move"}
+{"time": "2026-12-07T17:36:29.157526+00:00", "event": "tool_end", "run_id": "01a25194-15d4-7472-b5f1-099f566cc307", "parent_run_id": "01a25194-15d2-7020-b238-a1549eca70e6"}
+{"time": "2026-12-07T17:36:29.159774+00:00", "event": "chain_end", "run_id": "01a25194-15d2-7020-b238-a1549eca70e6", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19"}
+{"time": "2026-12-07T17:36:29.165442+00:00", "event": "chain_start", "run_id": "01a25194-15ea-728e-97ff-9fb131d9ebd9", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19", "name": "model", "node": "model", "step": 54}
+{"time": "2026-12-07T17:36:29.170136+00:00", "event": "model_start", "run_id": "01a25194-15f0-7113-8cd1-9f5e7fc2d34d", "parent_run_id": "01a25194-15ea-728e-97ff-9fb131d9ebd9"}
+{"time": "2026-12-07T17:36:30.215281+00:00", "event": "model_end", "run_id": "01a25194-15f0-7113-8cd1-9f5e7fc2d34d", "parent_run_id": "01a25194-15ea-728e-97ff-9fb131d9ebd9"}
+{"time": "2026-12-07T17:36:30.217284+00:00", "event": "chain_end", "run_id": "01a25194-15ea-728e-97ff-9fb131d9ebd9", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19"}
+{"time": "2026-12-07T17:36:30.221315+00:00", "event": "chain_start", "run_id": "01a25194-1a0c-7107-b480-e711c54ed462", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19", "name": "tools", "node": "tools", "step": 55}
+{"time": "2026-12-07T17:36:30.224781+00:00", "event": "tool_start", "run_id": "01a25194-1a10-75d6-b9b8-82f53c47f8f1", "parent_run_id": "01a25194-1a0c-7107-b480-e711c54ed462", "name": "move"}
+{"time": "2026-12-07T17:36:30.244702+00:00", "event": "tool_end", "run_id": "01a25194-1a10-75d6-b9b8-82f53c47f8f1", "parent_run_id": "01a25194-1a0c-7107-b480-e711c54ed462"}
+{"time": "2026-12-07T17:36:30.245704+00:00", "event": "chain_end", "run_id": "01a25194-1a0c-7107-b480-e711c54ed462", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19"}
+{"time": "2026-12-07T17:36:30.251751+00:00", "event": "chain_start", "run_id": "01a25194-1a28-7058-a520-c9490fdcb01c", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19", "name": "model", "node": "model", "step": 56}
+{"time": "2026-12-07T17:36:30.257488+00:00", "event": "model_start", "run_id": "01a25194-1a2f-73ac-85ae-aa09b03752ec", "parent_run_id": "01a25194-1a28-7058-a520-c9490fdcb01c"}
+{"time": "2026-12-07T17:36:31.277308+00:00", "event": "model_end", "run_id": "01a25194-1a2f-73ac-85ae-aa09b03752ec", "parent_run_id": "01a25194-1a28-7058-a520-c9490fdcb01c"}
+{"time": "2026-12-07T17:36:31.279308+00:00", "event": "chain_end", "run_id": "01a25194-1a28-7058-a520-c9490fdcb01c", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19"}
+{"time": "2026-12-07T17:36:31.282308+00:00", "event": "chain_start", "run_id": "01a25194-1e31-7141-b796-90e96d57f381", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19", "name": "tools", "node": "tools", "step": 57}
+{"time": "2026-12-07T17:36:31.283812+00:00", "event": "tool_start", "run_id": "01a25194-1e33-7273-8a70-91a7b76ad1d0", "parent_run_id": "01a25194-1e31-7141-b796-90e96d57f381", "name": "move"}
+{"time": "2026-12-07T17:36:31.303858+00:00", "event": "tool_end", "run_id": "01a25194-1e33-7273-8a70-91a7b76ad1d0", "parent_run_id": "01a25194-1e31-7141-b796-90e96d57f381"}
+{"time": "2026-12-07T17:36:31.305369+00:00", "event": "chain_end", "run_id": "01a25194-1e31-7141-b796-90e96d57f381", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19"}
+{"time": "2026-12-07T17:36:31.312382+00:00", "event": "chain_start", "run_id": "01a25194-1e4c-7773-9544-716325a0bf3a", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19", "name": "model", "node": "model", "step": 58}
+{"time": "2026-12-07T17:36:31.319149+00:00", "event": "model_start", "run_id": "01a25194-1e54-75d1-9ee2-58c91ebe70f5", "parent_run_id": "01a25194-1e4c-7773-9544-716325a0bf3a"}
+{"time": "2026-12-07T17:36:32.510669+00:00", "event": "model_end", "run_id": "01a25194-1e54-75d1-9ee2-58c91ebe70f5", "parent_run_id": "01a25194-1e4c-7773-9544-716325a0bf3a"}
+{"time": "2026-12-07T17:36:32.512669+00:00", "event": "chain_end", "run_id": "01a25194-1e4c-7773-9544-716325a0bf3a", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19"}
+{"time": "2026-12-07T17:36:32.516181+00:00", "event": "chain_start", "run_id": "01a25194-2303-7002-b877-02c54ee0f236", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19", "name": "tools", "node": "tools", "step": 59}
+{"time": "2026-12-07T17:36:32.517686+00:00", "event": "tool_start", "run_id": "01a25194-2305-7185-bc1e-c33a7de13a1f", "parent_run_id": "01a25194-2303-7002-b877-02c54ee0f236", "name": "move"}
+{"time": "2026-12-07T17:36:32.536041+00:00", "event": "tool_end", "run_id": "01a25194-2305-7185-bc1e-c33a7de13a1f", "parent_run_id": "01a25194-2303-7002-b877-02c54ee0f236"}
+{"time": "2026-12-07T17:36:32.538041+00:00", "event": "chain_end", "run_id": "01a25194-2303-7002-b877-02c54ee0f236", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19"}
+{"time": "2026-12-07T17:36:32.544087+00:00", "event": "chain_start", "run_id": "01a25194-231c-778d-b989-660fba4e0e48", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19", "name": "model", "node": "model", "step": 60}
+{"time": "2026-12-07T17:36:32.549199+00:00", "event": "model_start", "run_id": "01a25194-2323-74af-a28c-b174a498c4fb", "parent_run_id": "01a25194-231c-778d-b989-660fba4e0e48"}
+{"time": "2026-12-07T17:36:33.804190+00:00", "event": "model_end", "run_id": "01a25194-2323-74af-a28c-b174a498c4fb", "parent_run_id": "01a25194-231c-778d-b989-660fba4e0e48"}
+{"time": "2026-12-07T17:36:33.805945+00:00", "event": "chain_end", "run_id": "01a25194-231c-778d-b989-660fba4e0e48", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19"}
+{"time": "2026-12-07T17:36:33.808831+00:00", "event": "chain_start", "run_id": "01a25194-2810-75f8-8a8f-7a3dc89fc1c4", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19", "name": "tools", "node": "tools", "step": 61}
+{"time": "2026-12-07T17:36:33.810831+00:00", "event": "tool_start", "run_id": "01a25194-2813-747b-bb20-9082d9b77753", "parent_run_id": "01a25194-2810-75f8-8a8f-7a3dc89fc1c4", "name": "move"}
+{"time": "2026-12-07T17:36:33.830554+00:00", "event": "tool_end", "run_id": "01a25194-2813-747b-bb20-9082d9b77753", "parent_run_id": "01a25194-2810-75f8-8a8f-7a3dc89fc1c4"}
+{"time": "2026-12-07T17:36:33.832060+00:00", "event": "chain_end", "run_id": "01a25194-2810-75f8-8a8f-7a3dc89fc1c4", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19"}
+{"time": "2026-12-07T17:36:33.840087+00:00", "event": "chain_start", "run_id": "01a25194-282b-7179-ab6a-da1352fdf66a", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19", "name": "model", "node": "model", "step": 62}
+{"time": "2026-12-07T17:36:33.847634+00:00", "event": "model_start", "run_id": "01a25194-2834-772d-9334-4adc60d1d73f", "parent_run_id": "01a25194-282b-7179-ab6a-da1352fdf66a"}
+{"time": "2026-12-07T17:36:36.901951+00:00", "event": "model_end", "run_id": "01a25194-2834-772d-9334-4adc60d1d73f", "parent_run_id": "01a25194-282b-7179-ab6a-da1352fdf66a"}
+{"time": "2026-12-07T17:36:36.903957+00:00", "event": "chain_end", "run_id": "01a25194-282b-7179-ab6a-da1352fdf66a", "parent_run_id": "01a25193-e4a9-74e0-9346-a5678255ca19"}
+{"time": "2026-12-07T17:36:36.910466+00:00", "event": "chain_end", "run_id": "01a25193-e4a9-74e0-9346-a5678255ca19", "parent_run_id": null}
+{"time": "2026-12-07T17:36:36.948705+00:00", "event": "chain_start", "run_id": "01a25194-3453-73d8-81b9-66368740da00", "parent_run_id": null, "name": "file-organizer", "node": null, "step": null}
+{"time": "2026-12-07T17:36:36.959237+00:00", "event": "chain_start", "run_id": "01a25194-345a-72fa-9e13-a8e63bd6bf86", "parent_run_id": "01a25194-3453-73d8-81b9-66368740da00", "name": "model", "node": "model", "step": 65}
+{"time": "2026-12-07T17:36:36.964742+00:00", "event": "model_start", "run_id": "01a25194-3461-736d-9348-4fe1b590316a", "parent_run_id": "01a25194-345a-72fa-9e13-a8e63bd6bf86"}
+{"time": "2026-12-07T17:36:38.018578+00:00", "event": "model_end", "run_id": "01a25194-3461-736d-9348-4fe1b590316a", "parent_run_id": "01a25194-345a-72fa-9e13-a8e63bd6bf86"}
+{"time": "2026-12-07T17:36:38.020580+00:00", "event": "chain_end", "run_id": "01a25194-345a-72fa-9e13-a8e63bd6bf86", "parent_run_id": "01a25194-3453-73d8-81b9-66368740da00"}
+{"time": "2026-12-07T17:36:38.024086+00:00", "event": "chain_start", "run_id": "01a25194-3887-74bb-9554-b193ad0b4083", "parent_run_id": "01a25194-3453-73d8-81b9-66368740da00", "name": "tools", "node": "tools", "step": 66}
+{"time": "2026-12-07T17:36:38.026091+00:00", "event": "tool_start", "run_id": "01a25194-3889-72c8-a28d-3ce8c373c852", "parent_run_id": "01a25194-3887-74bb-9554-b193ad0b4083", "name": "ls"}
+{"time": "2026-12-07T17:36:38.029091+00:00", "event": "tool_end", "run_id": "01a25194-3889-72c8-a28d-3ce8c373c852", "parent_run_id": "01a25194-3887-74bb-9554-b193ad0b4083"}
+{"time": "2026-12-07T17:36:38.030595+00:00", "event": "chain_end", "run_id": "01a25194-3887-74bb-9554-b193ad0b4083", "parent_run_id": "01a25194-3453-73d8-81b9-66368740da00"}
+{"time": "2026-12-07T17:36:38.039109+00:00", "event": "chain_start", "run_id": "01a25194-3891-714e-8ab9-90103dbd880e", "parent_run_id": "01a25194-3453-73d8-81b9-66368740da00", "name": "model", "node": "model", "step": 67}
+{"time": "2026-12-07T17:36:38.044615+00:00", "event": "model_start", "run_id": "01a25194-3899-7070-ab19-d7ebe9ca2025", "parent_run_id": "01a25194-3891-714e-8ab9-90103dbd880e"}
+{"time": "2026-12-07T17:36:39.238125+00:00", "event": "model_end", "run_id": "01a25194-3899-7070-ab19-d7ebe9ca2025", "parent_run_id": "01a25194-3891-714e-8ab9-90103dbd880e"}
+{"time": "2026-12-07T17:36:39.239703+00:00", "event": "chain_end", "run_id": "01a25194-3891-714e-8ab9-90103dbd880e", "parent_run_id": "01a25194-3453-73d8-81b9-66368740da00"}
+{"time": "2026-12-07T17:36:39.241818+00:00", "event": "chain_start", "run_id": "01a25194-3d49-7130-bdf2-289efc87d759", "parent_run_id": "01a25194-3453-73d8-81b9-66368740da00", "name": "tools", "node": "tools", "step": 68}
+{"time": "2026-12-07T17:36:39.243875+00:00", "event": "tool_start", "run_id": "01a25194-3d4b-7107-a2c9-c0fb09540fc2", "parent_run_id": "01a25194-3d49-7130-bdf2-289efc87d759", "name": "cat"}
+{"time": "2026-12-07T17:36:39.247060+00:00", "event": "tool_end", "run_id": "01a25194-3d4b-7107-a2c9-c0fb09540fc2", "parent_run_id": "01a25194-3d49-7130-bdf2-289efc87d759"}
+{"time": "2026-12-07T17:36:39.248672+00:00", "event": "chain_end", "run_id": "01a25194-3d49-7130-bdf2-289efc87d759", "parent_run_id": "01a25194-3453-73d8-81b9-66368740da00"}
+{"time": "2026-12-07T17:36:39.256705+00:00", "event": "chain_start", "run_id": "01a25194-3d53-7385-ba4c-e22c739eaebb", "parent_run_id": "01a25194-3453-73d8-81b9-66368740da00", "name": "model", "node": "model", "step": 69}
+{"time": "2026-12-07T17:36:39.261814+00:00", "event": "model_start", "run_id": "01a25194-3d5a-7288-a7be-b83fda79d43c", "parent_run_id": "01a25194-3d53-7385-ba4c-e22c739eaebb"}
+{"time": "2026-12-07T17:36:43.511297+00:00", "event": "model_end", "run_id": "01a25194-3d5a-7288-a7be-b83fda79d43c", "parent_run_id": "01a25194-3d53-7385-ba4c-e22c739eaebb"}
+{"time": "2026-12-07T17:36:43.514402+00:00", "event": "chain_end", "run_id": "01a25194-3d53-7385-ba4c-e22c739eaebb", "parent_run_id": "01a25194-3453-73d8-81b9-66368740da00"}
+{"time": "2026-12-07T17:36:43.523877+00:00", "event": "chain_end", "run_id": "01a25194-3453-73d8-81b9-66368740da00", "parent_run_id": null}
+{"time": "2026-12-07T17:36:43.555276+00:00", "event": "chain_start", "run_id": "01a25194-4e22-70ea-9dc9-6448aff0accb", "parent_run_id": null, "name": "file-organizer", "node": null, "step": null}
+{"time": "2026-12-07T17:36:43.563127+00:00", "event": "chain_start", "run_id": "01a25194-4e28-7687-8a76-4c8d9340d8e7", "parent_run_id": "01a25194-4e22-70ea-9dc9-6448aff0accb", "name": "model", "node": "model", "step": 72}
+{"time": "2026-12-07T17:36:43.568140+00:00", "event": "model_start", "run_id": "01a25194-4e2d-7683-996f-659382d79c53", "parent_run_id": "01a25194-4e28-7687-8a76-4c8d9340d8e7"}
+{"time": "2026-12-07T17:36:44.655274+00:00", "event": "model_end", "run_id": "01a25194-4e2d-7683-996f-659382d79c53", "parent_run_id": "01a25194-4e28-7687-8a76-4c8d9340d8e7"}
+{"time": "2026-12-07T17:36:44.657810+00:00", "event": "chain_end", "run_id": "01a25194-4e28-7687-8a76-4c8d9340d8e7", "parent_run_id": "01a25194-4e22-70ea-9dc9-6448aff0accb"}
+{"time": "2026-12-07T17:36:44.661583+00:00", "event": "chain_start", "run_id": "01a25194-5275-7511-8206-264a524996f0", "parent_run_id": "01a25194-4e22-70ea-9dc9-6448aff0accb", "name": "tools", "node": "tools", "step": 73}
+{"time": "2026-12-07T17:36:44.663744+00:00", "event": "tool_start", "run_id": "01a25194-5277-77af-917d-d1e46604069a", "parent_run_id": "01a25194-5275-7511-8206-264a524996f0", "name": "move"}
+{"time": "2026-12-07T17:36:44.673936+00:00", "event": "tool_end", "run_id": "01a25194-5277-77af-917d-d1e46604069a", "parent_run_id": "01a25194-5275-7511-8206-264a524996f0"}
+{"time": "2026-12-07T17:36:44.675507+00:00", "event": "chain_end", "run_id": "01a25194-5275-7511-8206-264a524996f0", "parent_run_id": "01a25194-4e22-70ea-9dc9-6448aff0accb"}
+{"time": "2026-12-07T17:36:44.681896+00:00", "event": "chain_start", "run_id": "01a25194-5285-74d8-a98f-c0cfbe7472cb", "parent_run_id": "01a25194-4e22-70ea-9dc9-6448aff0accb", "name": "model", "node": "model", "step": 74}
+{"time": "2026-12-07T17:36:44.685754+00:00", "event": "model_start", "run_id": "01a25194-528c-7614-97a5-c1b903593608", "parent_run_id": "01a25194-5285-74d8-a98f-c0cfbe7472cb"}
+{"time": "2026-12-07T17:36:46.242659+00:00", "event": "model_end", "run_id": "01a25194-528c-7614-97a5-c1b903593608", "parent_run_id": "01a25194-5285-74d8-a98f-c0cfbe7472cb"}
+{"time": "2026-12-07T17:36:46.245176+00:00", "event": "chain_end", "run_id": "01a25194-5285-74d8-a98f-c0cfbe7472cb", "parent_run_id": "01a25194-4e22-70ea-9dc9-6448aff0accb"}
+{"time": "2026-12-07T17:36:46.252174+00:00", "event": "chain_end", "run_id": "01a25194-4e22-70ea-9dc9-6448aff0accb", "parent_run_id": null}
+{"time": "2026-12-07T17:36:46.285852+00:00", "event": "chain_start", "run_id": "01a25194-58cd-720b-937c-894f2ad1a424", "parent_run_id": null, "name": "file-organizer", "node": null, "step": null}
+{"time": "2026-12-07T17:36:46.297437+00:00", "event": "chain_start", "run_id": "01a25194-58d3-70ab-9984-1de5f796d9ae", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424", "name": "model", "node": "model", "step": 77}
+{"time": "2026-12-07T17:36:46.303829+00:00", "event": "model_start", "run_id": "01a25194-58dc-72d3-8d06-ec62d8bcb280", "parent_run_id": "01a25194-58d3-70ab-9984-1de5f796d9ae"}
+{"time": "2026-12-07T17:36:47.197533+00:00", "event": "model_end", "run_id": "01a25194-58dc-72d3-8d06-ec62d8bcb280", "parent_run_id": "01a25194-58d3-70ab-9984-1de5f796d9ae"}
+{"time": "2026-12-07T17:36:47.200160+00:00", "event": "chain_end", "run_id": "01a25194-58d3-70ab-9984-1de5f796d9ae", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424"}
+{"time": "2026-12-07T17:36:47.203165+00:00", "event": "chain_start", "run_id": "01a25194-5c63-7494-9e83-d1f418903d5a", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424", "name": "tools", "node": "tools", "step": 78}
+{"time": "2026-12-07T17:36:47.205672+00:00", "event": "tool_start", "run_id": "01a25194-5c65-7567-ad6f-8e1c6000267e", "parent_run_id": "01a25194-5c63-7494-9e83-d1f418903d5a", "name": "load_skill"}
+{"time": "2026-12-07T17:36:47.207672+00:00", "event": "tool_end", "run_id": "01a25194-5c65-7567-ad6f-8e1c6000267e", "parent_run_id": "01a25194-5c63-7494-9e83-d1f418903d5a"}
+{"time": "2026-12-07T17:36:47.208672+00:00", "event": "chain_end", "run_id": "01a25194-5c63-7494-9e83-d1f418903d5a", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424"}
+{"time": "2026-12-07T17:36:47.214686+00:00", "event": "chain_start", "run_id": "01a25194-5c6b-7694-a2cb-924278fc93bb", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424", "name": "model", "node": "model", "step": 79}
+{"time": "2026-12-07T17:36:47.220690+00:00", "event": "model_start", "run_id": "01a25194-5c72-72a9-8da3-b77bd7dd0761", "parent_run_id": "01a25194-5c6b-7694-a2cb-924278fc93bb"}
+{"time": "2026-12-07T17:36:48.213058+00:00", "event": "model_end", "run_id": "01a25194-5c72-72a9-8da3-b77bd7dd0761", "parent_run_id": "01a25194-5c6b-7694-a2cb-924278fc93bb"}
+{"time": "2026-12-07T17:36:48.215573+00:00", "event": "chain_end", "run_id": "01a25194-5c6b-7694-a2cb-924278fc93bb", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424"}
+{"time": "2026-12-07T17:36:48.218694+00:00", "event": "chain_start", "run_id": "01a25194-605a-735b-b1e6-aba12d84d720", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424", "name": "tools", "node": "tools", "step": 80}
+{"time": "2026-12-07T17:36:48.219693+00:00", "event": "tool_start", "run_id": "01a25194-605c-7497-ba74-c91eaa7134e9", "parent_run_id": "01a25194-605a-735b-b1e6-aba12d84d720", "name": "cat"}
+{"time": "2026-12-07T17:36:48.222693+00:00", "event": "tool_end", "run_id": "01a25194-605c-7497-ba74-c91eaa7134e9", "parent_run_id": "01a25194-605a-735b-b1e6-aba12d84d720"}
+{"time": "2026-12-07T17:36:48.224197+00:00", "event": "chain_end", "run_id": "01a25194-605a-735b-b1e6-aba12d84d720", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424"}
+{"time": "2026-12-07T17:36:48.230203+00:00", "event": "chain_start", "run_id": "01a25194-6063-7123-8cfe-455f501a0c3e", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424", "name": "model", "node": "model", "step": 81}
+{"time": "2026-12-07T17:36:48.236492+00:00", "event": "model_start", "run_id": "01a25194-6069-74a2-b005-793527231c05", "parent_run_id": "01a25194-6063-7123-8cfe-455f501a0c3e"}
+{"time": "2026-12-07T17:36:49.368169+00:00", "event": "model_end", "run_id": "01a25194-6069-74a2-b005-793527231c05", "parent_run_id": "01a25194-6063-7123-8cfe-455f501a0c3e"}
+{"time": "2026-12-07T17:36:49.371619+00:00", "event": "chain_end", "run_id": "01a25194-6063-7123-8cfe-455f501a0c3e", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424"}
+{"time": "2026-12-07T17:36:49.376507+00:00", "event": "chain_start", "run_id": "01a25194-64df-7476-984b-f13e54ff9129", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424", "name": "tools", "node": "tools", "step": 82}
+{"time": "2026-12-07T17:36:49.378268+00:00", "event": "tool_start", "run_id": "01a25194-64e2-760e-856e-83bf15ee372e", "parent_run_id": "01a25194-64df-7476-984b-f13e54ff9129", "name": "make_excerpt"}
+{"time": "2026-12-07T17:36:49.381668+00:00", "event": "tool_end", "run_id": "01a25194-64e2-760e-856e-83bf15ee372e", "parent_run_id": "01a25194-64df-7476-984b-f13e54ff9129"}
+{"time": "2026-12-07T17:36:49.383264+00:00", "event": "chain_end", "run_id": "01a25194-64df-7476-984b-f13e54ff9129", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424"}
+{"time": "2026-12-07T17:36:49.392297+00:00", "event": "chain_start", "run_id": "01a25194-64ea-738e-bd9b-6768aa74f093", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424", "name": "model", "node": "model", "step": 83}
+{"time": "2026-12-07T17:36:49.399729+00:00", "event": "model_start", "run_id": "01a25194-64f3-731c-abfe-48df82793ba2", "parent_run_id": "01a25194-64ea-738e-bd9b-6768aa74f093"}
+{"time": "2026-12-07T17:36:51.216634+00:00", "event": "model_end", "run_id": "01a25194-64f3-731c-abfe-48df82793ba2", "parent_run_id": "01a25194-64ea-738e-bd9b-6768aa74f093"}
+{"time": "2026-12-07T17:36:51.218638+00:00", "event": "chain_end", "run_id": "01a25194-64ea-738e-bd9b-6768aa74f093", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424"}
+{"time": "2026-12-07T17:36:51.221635+00:00", "event": "chain_start", "run_id": "01a25194-6c15-754e-9a76-f8eec771066c", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424", "name": "tools", "node": "tools", "step": 84}
+{"time": "2026-12-07T17:36:51.223633+00:00", "event": "tool_start", "run_id": "01a25194-6c17-73b9-8f5e-926edd68f21f", "parent_run_id": "01a25194-6c15-754e-9a76-f8eec771066c", "name": "make_excerpt"}
+{"time": "2026-12-07T17:36:51.226147+00:00", "event": "tool_end", "run_id": "01a25194-6c17-73b9-8f5e-926edd68f21f", "parent_run_id": "01a25194-6c15-754e-9a76-f8eec771066c"}
+{"time": "2026-12-07T17:36:51.228152+00:00", "event": "chain_end", "run_id": "01a25194-6c15-754e-9a76-f8eec771066c", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424"}
+{"time": "2026-12-07T17:36:51.236181+00:00", "event": "chain_start", "run_id": "01a25194-6c1f-76ef-b4b4-78e11bc8ccc5", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424", "name": "model", "node": "model", "step": 85}
+{"time": "2026-12-07T17:36:51.242179+00:00", "event": "model_start", "run_id": "01a25194-6c26-77b9-a502-72ecd5420d1d", "parent_run_id": "01a25194-6c1f-76ef-b4b4-78e11bc8ccc5"}
+{"time": "2026-12-07T17:36:53.056042+00:00", "event": "model_end", "run_id": "01a25194-6c26-77b9-a502-72ecd5420d1d", "parent_run_id": "01a25194-6c1f-76ef-b4b4-78e11bc8ccc5"}
+{"time": "2026-12-07T17:36:53.058043+00:00", "event": "chain_end", "run_id": "01a25194-6c1f-76ef-b4b4-78e11bc8ccc5", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424"}
+{"time": "2026-12-07T17:36:53.061042+00:00", "event": "chain_start", "run_id": "01a25194-7344-7670-9e57-2ab44000ca12", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424", "name": "tools", "node": "tools", "step": 86}
+{"time": "2026-12-07T17:36:53.063041+00:00", "event": "tool_start", "run_id": "01a25194-7346-7604-a61d-f0323102db59", "parent_run_id": "01a25194-7344-7670-9e57-2ab44000ca12", "name": "make_excerpt"}
+{"time": "2026-12-07T17:36:53.066064+00:00", "event": "tool_end", "run_id": "01a25194-7346-7604-a61d-f0323102db59", "parent_run_id": "01a25194-7344-7670-9e57-2ab44000ca12"}
+{"time": "2026-12-07T17:36:53.068068+00:00", "event": "chain_end", "run_id": "01a25194-7344-7670-9e57-2ab44000ca12", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424"}
+{"time": "2026-12-07T17:36:53.073068+00:00", "event": "chain_start", "run_id": "01a25194-734d-7510-8158-d7b8d2801eee", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424", "name": "model", "node": "model", "step": 87}
+{"time": "2026-12-07T17:36:53.076577+00:00", "event": "model_start", "run_id": "01a25194-7353-74e7-b5ba-1b271f155413", "parent_run_id": "01a25194-734d-7510-8158-d7b8d2801eee"}
+{"time": "2026-12-07T17:36:54.252406+00:00", "event": "model_end", "run_id": "01a25194-7353-74e7-b5ba-1b271f155413", "parent_run_id": "01a25194-734d-7510-8158-d7b8d2801eee"}
+{"time": "2026-12-07T17:36:54.254918+00:00", "event": "chain_end", "run_id": "01a25194-734d-7510-8158-d7b8d2801eee", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424"}
+{"time": "2026-12-07T17:36:54.257919+00:00", "event": "chain_start", "run_id": "01a25194-77f2-74a6-b9bf-db0888fd20ba", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424", "name": "tools", "node": "tools", "step": 88}
+{"time": "2026-12-07T17:36:54.259919+00:00", "event": "tool_start", "run_id": "01a25194-77f4-769d-850f-9a6796557e9f", "parent_run_id": "01a25194-77f2-74a6-b9bf-db0888fd20ba", "name": "cat"}
+{"time": "2026-12-07T17:36:54.262949+00:00", "event": "tool_end", "run_id": "01a25194-77f4-769d-850f-9a6796557e9f", "parent_run_id": "01a25194-77f2-74a6-b9bf-db0888fd20ba"}
+{"time": "2026-12-07T17:36:54.265482+00:00", "event": "chain_end", "run_id": "01a25194-77f2-74a6-b9bf-db0888fd20ba", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424"}
+{"time": "2026-12-07T17:36:54.275015+00:00", "event": "chain_start", "run_id": "01a25194-77fc-71df-975e-485d5ed621ea", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424", "name": "model", "node": "model", "step": 89}
+{"time": "2026-12-07T17:36:54.283530+00:00", "event": "model_start", "run_id": "01a25194-7808-7307-a753-db3df3254b22", "parent_run_id": "01a25194-77fc-71df-975e-485d5ed621ea"}
+{"time": "2026-12-07T17:36:55.537599+00:00", "event": "model_end", "run_id": "01a25194-7808-7307-a753-db3df3254b22", "parent_run_id": "01a25194-77fc-71df-975e-485d5ed621ea"}
+{"time": "2026-12-07T17:36:55.539604+00:00", "event": "chain_end", "run_id": "01a25194-77fc-71df-975e-485d5ed621ea", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424"}
+{"time": "2026-12-07T17:36:55.543104+00:00", "event": "chain_start", "run_id": "01a25194-7cf6-74ce-b24c-4ad9cafc5687", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424", "name": "tools", "node": "tools", "step": 90}
+{"time": "2026-12-07T17:36:55.544729+00:00", "event": "tool_start", "run_id": "01a25194-7cf8-75db-982d-81aad962fd1d", "parent_run_id": "01a25194-7cf6-74ce-b24c-4ad9cafc5687", "name": "make_excerpt"}
+{"time": "2026-12-07T17:36:55.545740+00:00", "event": "tool_end", "run_id": "01a25194-7cf8-75db-982d-81aad962fd1d", "parent_run_id": "01a25194-7cf6-74ce-b24c-4ad9cafc5687"}
+{"time": "2026-12-07T17:36:55.547735+00:00", "event": "chain_end", "run_id": "01a25194-7cf6-74ce-b24c-4ad9cafc5687", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424"}
+{"time": "2026-12-07T17:36:55.553245+00:00", "event": "chain_start", "run_id": "01a25194-7cfe-742e-a929-f9950ae35877", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424", "name": "model", "node": "model", "step": 91}
+{"time": "2026-12-07T17:36:55.559327+00:00", "event": "model_start", "run_id": "01a25194-7d04-76d0-a6b2-007c11b6db3b", "parent_run_id": "01a25194-7cfe-742e-a929-f9950ae35877"}
+{"time": "2026-12-07T17:36:57.346829+00:00", "event": "model_end", "run_id": "01a25194-7d04-76d0-a6b2-007c11b6db3b", "parent_run_id": "01a25194-7cfe-742e-a929-f9950ae35877"}
+{"time": "2026-12-07T17:36:57.349339+00:00", "event": "chain_end", "run_id": "01a25194-7cfe-742e-a929-f9950ae35877", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424"}
+{"time": "2026-12-07T17:36:57.353337+00:00", "event": "chain_start", "run_id": "01a25194-8408-75bf-9f24-c6e62ec9ab86", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424", "name": "tools", "node": "tools", "step": 92}
+{"time": "2026-12-07T17:36:57.354844+00:00", "event": "tool_start", "run_id": "01a25194-840a-746b-bcd1-3b369aac7cf4", "parent_run_id": "01a25194-8408-75bf-9f24-c6e62ec9ab86", "name": "make_excerpt"}
+{"time": "2026-12-07T17:36:57.358354+00:00", "event": "tool_end", "run_id": "01a25194-840a-746b-bcd1-3b369aac7cf4", "parent_run_id": "01a25194-8408-75bf-9f24-c6e62ec9ab86"}
+{"time": "2026-12-07T17:36:57.359354+00:00", "event": "chain_end", "run_id": "01a25194-8408-75bf-9f24-c6e62ec9ab86", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424"}
+{"time": "2026-12-07T17:36:57.367825+00:00", "event": "chain_start", "run_id": "01a25194-8412-7299-9651-f53b3699d98b", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424", "name": "model", "node": "model", "step": 93}
+{"time": "2026-12-07T17:36:57.374331+00:00", "event": "model_start", "run_id": "01a25194-841a-7335-bb8d-9333612ef895", "parent_run_id": "01a25194-8412-7299-9651-f53b3699d98b"}
+{"time": "2026-12-07T17:36:58.405637+00:00", "event": "model_end", "run_id": "01a25194-841a-7335-bb8d-9333612ef895", "parent_run_id": "01a25194-8412-7299-9651-f53b3699d98b"}
+{"time": "2026-12-07T17:36:58.407142+00:00", "event": "chain_end", "run_id": "01a25194-8412-7299-9651-f53b3699d98b", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424"}
+{"time": "2026-12-07T17:36:58.411653+00:00", "event": "chain_start", "run_id": "01a25194-882a-7539-903c-377f6acab65c", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424", "name": "tools", "node": "tools", "step": 94}
+{"time": "2026-12-07T17:36:58.412658+00:00", "event": "tool_start", "run_id": "01a25194-882d-74d9-b15d-9c0c586ede3f", "parent_run_id": "01a25194-882a-7539-903c-377f6acab65c", "name": "cat"}
+{"time": "2026-12-07T17:36:58.416166+00:00", "event": "tool_end", "run_id": "01a25194-882d-74d9-b15d-9c0c586ede3f", "parent_run_id": "01a25194-882a-7539-903c-377f6acab65c"}
+{"time": "2026-12-07T17:36:58.418165+00:00", "event": "chain_end", "run_id": "01a25194-882a-7539-903c-377f6acab65c", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424"}
+{"time": "2026-12-07T17:36:58.425283+00:00", "event": "chain_start", "run_id": "01a25194-8834-70f0-ab64-85171c197a8d", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424", "name": "model", "node": "model", "step": 95}
+{"time": "2026-12-07T17:36:58.430285+00:00", "event": "model_start", "run_id": "01a25194-883b-7111-ad6b-0ccd46f283f3", "parent_run_id": "01a25194-8834-70f0-ab64-85171c197a8d"}
+{"time": "2026-12-07T17:37:00.094756+00:00", "event": "model_end", "run_id": "01a25194-883b-7111-ad6b-0ccd46f283f3", "parent_run_id": "01a25194-8834-70f0-ab64-85171c197a8d"}
+{"time": "2026-12-07T17:37:00.096265+00:00", "event": "chain_end", "run_id": "01a25194-8834-70f0-ab64-85171c197a8d", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424"}
+{"time": "2026-12-07T17:37:00.100264+00:00", "event": "chain_start", "run_id": "01a25194-8ec4-7665-a529-fc1eff5197ba", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424", "name": "tools", "node": "tools", "step": 96}
+{"time": "2026-12-07T17:37:00.102264+00:00", "event": "tool_start", "run_id": "01a25194-8ec6-756e-bf0c-e951bb899b62", "parent_run_id": "01a25194-8ec4-7665-a529-fc1eff5197ba", "name": "make_excerpt"}
+{"time": "2026-12-07T17:37:00.105778+00:00", "event": "tool_end", "run_id": "01a25194-8ec6-756e-bf0c-e951bb899b62", "parent_run_id": "01a25194-8ec4-7665-a529-fc1eff5197ba"}
+{"time": "2026-12-07T17:37:00.106776+00:00", "event": "chain_end", "run_id": "01a25194-8ec4-7665-a529-fc1eff5197ba", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424"}
+{"time": "2026-12-07T17:37:00.116284+00:00", "event": "chain_start", "run_id": "01a25194-8ecd-751a-9361-164527e120c0", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424", "name": "model", "node": "model", "step": 97}
+{"time": "2026-12-07T17:37:00.122798+00:00", "event": "model_start", "run_id": "01a25194-8ed6-73f7-8d00-47989d872e49", "parent_run_id": "01a25194-8ecd-751a-9361-164527e120c0"}
+{"time": "2026-12-07T17:37:01.874312+00:00", "event": "model_end", "run_id": "01a25194-8ed6-73f7-8d00-47989d872e49", "parent_run_id": "01a25194-8ecd-751a-9361-164527e120c0"}
+{"time": "2026-12-07T17:37:01.875885+00:00", "event": "chain_end", "run_id": "01a25194-8ecd-751a-9361-164527e120c0", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424"}
+{"time": "2026-12-07T17:37:01.878881+00:00", "event": "chain_start", "run_id": "01a25194-95b6-7312-b065-83eed73ff76e", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424", "name": "tools", "node": "tools", "step": 98}
+{"time": "2026-12-07T17:37:01.880881+00:00", "event": "tool_start", "run_id": "01a25194-95b8-7366-9a49-82e27fe8049f", "parent_run_id": "01a25194-95b6-7312-b065-83eed73ff76e", "name": "make_excerpt"}
+{"time": "2026-12-07T17:37:01.883881+00:00", "event": "tool_end", "run_id": "01a25194-95b8-7366-9a49-82e27fe8049f", "parent_run_id": "01a25194-95b6-7312-b065-83eed73ff76e"}
+{"time": "2026-12-07T17:37:01.885385+00:00", "event": "chain_end", "run_id": "01a25194-95b6-7312-b065-83eed73ff76e", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424"}
+{"time": "2026-12-07T17:37:01.890391+00:00", "event": "chain_start", "run_id": "01a25194-95bf-7765-89a3-37db1dcbbd7e", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424", "name": "model", "node": "model", "step": 99}
+{"time": "2026-12-07T17:37:01.894408+00:00", "event": "model_start", "run_id": "01a25194-95c4-7027-8784-53fd4a936837", "parent_run_id": "01a25194-95bf-7765-89a3-37db1dcbbd7e"}
+{"time": "2026-12-07T17:37:04.148374+00:00", "event": "model_end", "run_id": "01a25194-95c4-7027-8784-53fd4a936837", "parent_run_id": "01a25194-95bf-7765-89a3-37db1dcbbd7e"}
+{"time": "2026-12-07T17:37:04.150902+00:00", "event": "chain_end", "run_id": "01a25194-95bf-7765-89a3-37db1dcbbd7e", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424"}
+{"time": "2026-12-07T17:37:04.156412+00:00", "event": "chain_start", "run_id": "01a25194-9e9b-77ac-8451-8da6ea1895a8", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424", "name": "tools", "node": "tools", "step": 100}
+{"time": "2026-12-07T17:37:04.158557+00:00", "event": "tool_start", "run_id": "01a25194-9e9e-75fd-82d9-88b257f9111c", "parent_run_id": "01a25194-9e9b-77ac-8451-8da6ea1895a8", "name": "make_excerpt"}
+{"time": "2026-12-07T17:37:04.161226+00:00", "event": "tool_end", "run_id": "01a25194-9e9e-75fd-82d9-88b257f9111c", "parent_run_id": "01a25194-9e9b-77ac-8451-8da6ea1895a8"}
+{"time": "2026-12-07T17:37:04.162311+00:00", "event": "chain_end", "run_id": "01a25194-9e9b-77ac-8451-8da6ea1895a8", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424"}
+{"time": "2026-12-07T17:37:04.173044+00:00", "event": "chain_start", "run_id": "01a25194-9ea5-74fc-8877-9cdcf9833d7d", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424", "name": "model", "node": "model", "step": 101}
+{"time": "2026-12-07T17:37:04.181119+00:00", "event": "model_start", "run_id": "01a25194-9eb1-7376-ad37-cedf157ac878", "parent_run_id": "01a25194-9ea5-74fc-8877-9cdcf9833d7d"}
+{"time": "2026-12-07T17:37:07.640411+00:00", "event": "model_end", "run_id": "01a25194-9eb1-7376-ad37-cedf157ac878", "parent_run_id": "01a25194-9ea5-74fc-8877-9cdcf9833d7d"}
+{"time": "2026-12-07T17:37:07.643411+00:00", "event": "chain_end", "run_id": "01a25194-9ea5-74fc-8877-9cdcf9833d7d", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424"}
+{"time": "2026-12-07T17:37:07.647582+00:00", "event": "chain_start", "run_id": "01a25194-ac3e-7585-af38-3dfa77363cff", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424", "name": "tools", "node": "tools", "step": 102}
+{"time": "2026-12-07T17:37:07.649870+00:00", "event": "tool_start", "run_id": "01a25194-ac41-758a-84cc-a972ed90300e", "parent_run_id": "01a25194-ac3e-7585-af38-3dfa77363cff", "name": "elastic_upsert_excerpts"}
+{"time": "2026-12-07T17:37:07.656365+00:00", "event": "tool_start", "run_id": "01a25194-ac47-7659-b924-e67199d020e5", "parent_run_id": "01a25194-ac41-758a-84cc-a972ed90300e", "name": "upsert_excerpts"}
+{"time": "2026-12-07T17:37:09.793958+00:00", "event": "tool_end", "run_id": "01a25194-ac47-7659-b924-e67199d020e5", "parent_run_id": "01a25194-ac41-758a-84cc-a972ed90300e"}
+{"time": "2026-12-07T17:37:09.800333+00:00", "event": "tool_end", "run_id": "01a25194-ac41-758a-84cc-a972ed90300e", "parent_run_id": "01a25194-ac3e-7585-af38-3dfa77363cff"}
+{"time": "2026-12-07T17:37:09.801908+00:00", "event": "chain_end", "run_id": "01a25194-ac3e-7585-af38-3dfa77363cff", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424"}
+{"time": "2026-12-07T17:37:09.814265+00:00", "event": "chain_start", "run_id": "01a25194-b4ad-720b-b988-810fa08104f5", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424", "name": "model", "node": "model", "step": 103}
+{"time": "2026-12-07T17:37:09.821857+00:00", "event": "model_start", "run_id": "01a25194-b4b9-73c0-947d-d51d8f7be205", "parent_run_id": "01a25194-b4ad-720b-b988-810fa08104f5"}
+{"time": "2026-12-07T17:37:13.808367+00:00", "event": "model_end", "run_id": "01a25194-b4b9-73c0-947d-d51d8f7be205", "parent_run_id": "01a25194-b4ad-720b-b988-810fa08104f5"}
+{"time": "2026-12-07T17:37:13.809876+00:00", "event": "chain_end", "run_id": "01a25194-b4ad-720b-b988-810fa08104f5", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424"}
+{"time": "2026-12-07T17:37:13.813883+00:00", "event": "chain_start", "run_id": "01a25194-c455-7563-9003-5a40ea0328e2", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424", "name": "tools", "node": "tools", "step": 104}
+{"time": "2026-12-07T17:37:13.816113+00:00", "event": "tool_start", "run_id": "01a25194-c457-73c1-87b5-1d5da2e2ed08", "parent_run_id": "01a25194-c455-7563-9003-5a40ea0328e2", "name": "elastic_upsert_excerpts"}
+{"time": "2026-12-07T17:37:13.827102+00:00", "event": "tool_start", "run_id": "01a25194-c462-7271-bc2b-889cd1636ef2", "parent_run_id": "01a25194-c457-73c1-87b5-1d5da2e2ed08", "name": "upsert_excerpts"}
+{"time": "2026-12-07T17:37:15.524967+00:00", "event": "tool_end", "run_id": "01a25194-c462-7271-bc2b-889cd1636ef2", "parent_run_id": "01a25194-c457-73c1-87b5-1d5da2e2ed08"}
+{"time": "2026-12-07T17:37:15.531349+00:00", "event": "tool_end", "run_id": "01a25194-c457-73c1-87b5-1d5da2e2ed08", "parent_run_id": "01a25194-c455-7563-9003-5a40ea0328e2"}
+{"time": "2026-12-07T17:37:15.532874+00:00", "event": "chain_end", "run_id": "01a25194-c455-7563-9003-5a40ea0328e2", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424"}
+{"time": "2026-12-07T17:37:15.542365+00:00", "event": "chain_start", "run_id": "01a25194-cb10-76fa-8d23-88cf460c47e7", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424", "name": "model", "node": "model", "step": 105}
+{"time": "2026-12-07T17:37:15.550555+00:00", "event": "model_start", "run_id": "01a25194-cb1a-7623-80c2-1ac94081b1e8", "parent_run_id": "01a25194-cb10-76fa-8d23-88cf460c47e7"}
+{"time": "2026-12-07T17:37:21.048806+00:00", "event": "model_end", "run_id": "01a25194-cb1a-7623-80c2-1ac94081b1e8", "parent_run_id": "01a25194-cb10-76fa-8d23-88cf460c47e7"}
+{"time": "2026-12-07T17:37:21.050814+00:00", "event": "chain_end", "run_id": "01a25194-cb10-76fa-8d23-88cf460c47e7", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424"}
+{"time": "2026-12-07T17:37:21.053999+00:00", "event": "chain_start", "run_id": "01a25194-e09d-736d-9423-ff8386fb5d5d", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424", "name": "tools", "node": "tools", "step": 106}
+{"time": "2026-12-07T17:37:21.056087+00:00", "event": "tool_start", "run_id": "01a25194-e09f-747a-a990-6fd580c5c695", "parent_run_id": "01a25194-e09d-736d-9423-ff8386fb5d5d", "name": "elastic_upsert_excerpts"}
+{"time": "2026-12-07T17:37:21.067594+00:00", "event": "tool_start", "run_id": "01a25194-e0ab-741f-aea2-7e641a1fd066", "parent_run_id": "01a25194-e09f-747a-a990-6fd580c5c695", "name": "upsert_excerpts"}
+{"time": "2026-12-07T17:37:23.185035+00:00", "event": "tool_end", "run_id": "01a25194-e0ab-741f-aea2-7e641a1fd066", "parent_run_id": "01a25194-e09f-747a-a990-6fd580c5c695"}
+{"time": "2026-12-07T17:37:23.189042+00:00", "event": "tool_end", "run_id": "01a25194-e09f-747a-a990-6fd580c5c695", "parent_run_id": "01a25194-e09d-736d-9423-ff8386fb5d5d"}
+{"time": "2026-12-07T17:37:23.191041+00:00", "event": "chain_end", "run_id": "01a25194-e09d-736d-9423-ff8386fb5d5d", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424"}
+{"time": "2026-12-07T17:37:23.199549+00:00", "event": "chain_start", "run_id": "01a25194-e8f9-753d-989e-d4746e636f0b", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424", "name": "model", "node": "model", "step": 107}
+{"time": "2026-12-07T17:37:23.205565+00:00", "event": "model_start", "run_id": "01a25194-e903-730f-98b6-6771fb1983ac", "parent_run_id": "01a25194-e8f9-753d-989e-d4746e636f0b"}
+{"time": "2026-12-07T17:37:30.748878+00:00", "event": "model_end", "run_id": "01a25194-e903-730f-98b6-6771fb1983ac", "parent_run_id": "01a25194-e8f9-753d-989e-d4746e636f0b"}
+{"time": "2026-12-07T17:37:30.750879+00:00", "event": "chain_end", "run_id": "01a25194-e8f9-753d-989e-d4746e636f0b", "parent_run_id": "01a25194-58cd-720b-937c-894f2ad1a424"}
+{"time": "2026-12-07T17:37:30.760923+00:00", "event": "chain_end", "run_id": "01a25194-58cd-720b-937c-894f2ad1a424", "parent_run_id": null}
+{"time": "2026-12-07T17:37:30.809096+00:00", "event": "chain_start", "run_id": "01a25195-06b8-70f1-948c-0fd710c27fe4", "parent_run_id": null, "name": "file-organizer", "node": null, "step": null}
+{"time": "2026-12-07T17:37:30.825159+00:00", "event": "chain_start", "run_id": "01a25195-06c0-7068-b6b6-84a15fd4da19", "parent_run_id": "01a25195-06b8-70f1-948c-0fd710c27fe4", "name": "model", "node": "model", "step": 110}
+{"time": "2026-12-07T17:37:30.833828+00:00", "event": "model_start", "run_id": "01a25195-06cd-7104-b2eb-36aefcca51b5", "parent_run_id": "01a25195-06c0-7068-b6b6-84a15fd4da19"}
+{"time": "2026-12-07T17:37:32.320475+00:00", "event": "model_end", "run_id": "01a25195-06cd-7104-b2eb-36aefcca51b5", "parent_run_id": "01a25195-06c0-7068-b6b6-84a15fd4da19"}
+{"time": "2026-12-07T17:37:32.321477+00:00", "event": "chain_end", "run_id": "01a25195-06c0-7068-b6b6-84a15fd4da19", "parent_run_id": "01a25195-06b8-70f1-948c-0fd710c27fe4"}
+{"time": "2026-12-07T17:37:32.324476+00:00", "event": "chain_start", "run_id": "01a25195-0ca4-73ae-b5e1-747e1b0d294c", "parent_run_id": "01a25195-06b8-70f1-948c-0fd710c27fe4", "name": "tools", "node": "tools", "step": 111}
+{"time": "2026-12-07T17:37:32.325980+00:00", "event": "tool_start", "run_id": "01a25195-0ca6-702d-b11f-3e3afe1f4749", "parent_run_id": "01a25195-0ca4-73ae-b5e1-747e1b0d294c", "name": "elastic_search_excerpts"}
+{"time": "2026-12-07T17:37:32.329505+00:00", "event": "tool_start", "run_id": "01a25195-0ca8-7141-90a4-0f30d9fa79bd", "parent_run_id": "01a25195-0ca6-702d-b11f-3e3afe1f4749", "name": "search_excerpts"}
+{"time": "2026-12-07T17:37:33.771219+00:00", "event": "tool_end", "run_id": "01a25195-0ca8-7141-90a4-0f30d9fa79bd", "parent_run_id": "01a25195-0ca6-702d-b11f-3e3afe1f4749"}
+{"time": "2026-12-07T17:37:33.773224+00:00", "event": "tool_end", "run_id": "01a25195-0ca6-702d-b11f-3e3afe1f4749", "parent_run_id": "01a25195-0ca4-73ae-b5e1-747e1b0d294c"}
+{"time": "2026-12-07T17:37:33.775390+00:00", "event": "chain_end", "run_id": "01a25195-0ca4-73ae-b5e1-747e1b0d294c", "parent_run_id": "01a25195-06b8-70f1-948c-0fd710c27fe4"}
+{"time": "2026-12-07T17:37:33.784001+00:00", "event": "chain_start", "run_id": "01a25195-1252-7350-b024-bf80709c6a3e", "parent_run_id": "01a25195-06b8-70f1-948c-0fd710c27fe4", "name": "model", "node": "model", "step": 112}
+{"time": "2026-12-07T17:37:33.790051+00:00", "event": "model_start", "run_id": "01a25195-125b-708a-823c-e3432cc661cb", "parent_run_id": "01a25195-1252-7350-b024-bf80709c6a3e"}
+{"time": "2026-12-07T17:37:35.440632+00:00", "event": "model_end", "run_id": "01a25195-125b-708a-823c-e3432cc661cb", "parent_run_id": "01a25195-1252-7350-b024-bf80709c6a3e"}
+{"time": "2026-12-07T17:37:35.442632+00:00", "event": "chain_end", "run_id": "01a25195-1252-7350-b024-bf80709c6a3e", "parent_run_id": "01a25195-06b8-70f1-948c-0fd710c27fe4"}
+{"time": "2026-12-07T17:37:35.445660+00:00", "event": "chain_start", "run_id": "01a25195-18d5-734d-bf85-3490e09e0462", "parent_run_id": "01a25195-06b8-70f1-948c-0fd710c27fe4", "name": "tools", "node": "tools", "step": 113}
+{"time": "2026-12-07T17:37:35.447665+00:00", "event": "tool_start", "run_id": "01a25195-18d7-7725-8778-5a3bb13e167e", "parent_run_id": "01a25195-18d5-734d-bf85-3490e09e0462", "name": "cat"}
+{"time": "2026-12-07T17:37:35.450665+00:00", "event": "tool_end", "run_id": "01a25195-18d7-7725-8778-5a3bb13e167e", "parent_run_id": "01a25195-18d5-734d-bf85-3490e09e0462"}
+{"time": "2026-12-07T17:37:35.451665+00:00", "event": "chain_end", "run_id": "01a25195-18d5-734d-bf85-3490e09e0462", "parent_run_id": "01a25195-06b8-70f1-948c-0fd710c27fe4"}
+{"time": "2026-12-07T17:37:35.460754+00:00", "event": "chain_start", "run_id": "01a25195-18df-750d-9018-a3e365ca8fb5", "parent_run_id": "01a25195-06b8-70f1-948c-0fd710c27fe4", "name": "model", "node": "model", "step": 114}
+{"time": "2026-12-07T17:37:35.466771+00:00", "event": "model_start", "run_id": "01a25195-18e6-736f-b62e-1d1770e260b2", "parent_run_id": "01a25195-18df-750d-9018-a3e365ca8fb5"}
+{"time": "2026-12-07T17:37:39.570500+00:00", "event": "model_end", "run_id": "01a25195-18e6-736f-b62e-1d1770e260b2", "parent_run_id": "01a25195-18df-750d-9018-a3e365ca8fb5"}
+{"time": "2026-12-07T17:37:39.572639+00:00", "event": "chain_end", "run_id": "01a25195-18df-750d-9018-a3e365ca8fb5", "parent_run_id": "01a25195-06b8-70f1-948c-0fd710c27fe4"}
+{"time": "2026-12-07T17:37:39.582190+00:00", "event": "chain_end", "run_id": "01a25195-06b8-70f1-948c-0fd710c27fe4", "parent_run_id": null}
+{"time": "2026-12-07T17:37:39.617088+00:00", "event": "chain_start", "run_id": "01a25195-2920-75ba-a241-1073141e7e26", "parent_run_id": null, "name": "file-organizer", "node": null, "step": null}
+{"time": "2026-12-07T17:37:39.629225+00:00", "event": "chain_start", "run_id": "01a25195-2927-7385-a555-8533abbc5ff5", "parent_run_id": "01a25195-2920-75ba-a241-1073141e7e26", "name": "model", "node": "model", "step": 117}
+{"time": "2026-12-07T17:37:39.634504+00:00", "event": "model_start", "run_id": "01a25195-292f-72ba-8ca5-14949a6b6899", "parent_run_id": "01a25195-2927-7385-a555-8533abbc5ff5"}
+{"time": "2026-12-07T17:37:42.058769+00:00", "event": "model_end", "run_id": "01a25195-292f-72ba-8ca5-14949a6b6899", "parent_run_id": "01a25195-2927-7385-a555-8533abbc5ff5"}
+{"time": "2026-12-07T17:37:42.062153+00:00", "event": "chain_end", "run_id": "01a25195-2927-7385-a555-8533abbc5ff5", "parent_run_id": "01a25195-2920-75ba-a241-1073141e7e26"}
+{"time": "2026-12-07T17:37:42.064850+00:00", "event": "chain_start", "run_id": "01a25195-32b0-746f-b053-8a57283fdc92", "parent_run_id": "01a25195-2920-75ba-a241-1073141e7e26", "name": "tools", "node": "tools", "step": 118}
+{"time": "2026-12-07T17:37:42.065984+00:00", "event": "tool_start", "run_id": "01a25195-32b2-732d-a6aa-f86cf00e255d", "parent_run_id": "01a25195-32b0-746f-b053-8a57283fdc92", "name": "elastic_upsert_excerpts"}
+{"time": "2026-12-07T17:37:42.071990+00:00", "event": "tool_start", "run_id": "01a25195-32b7-70eb-ab48-236cd671b9ba", "parent_run_id": "01a25195-32b2-732d-a6aa-f86cf00e255d", "name": "upsert_excerpts"}
+{"time": "2026-12-07T17:37:44.390783+00:00", "event": "tool_end", "run_id": "01a25195-32b7-70eb-ab48-236cd671b9ba", "parent_run_id": "01a25195-32b2-732d-a6aa-f86cf00e255d"}
+{"time": "2026-12-07T17:37:44.397290+00:00", "event": "tool_end", "run_id": "01a25195-32b2-732d-a6aa-f86cf00e255d", "parent_run_id": "01a25195-32b0-746f-b053-8a57283fdc92"}
+{"time": "2026-12-07T17:37:44.399289+00:00", "event": "chain_end", "run_id": "01a25195-32b0-746f-b053-8a57283fdc92", "parent_run_id": "01a25195-2920-75ba-a241-1073141e7e26"}
+{"time": "2026-12-07T17:37:44.410080+00:00", "event": "chain_start", "run_id": "01a25195-3bd2-738a-bdb4-bb2d364815cf", "parent_run_id": "01a25195-2920-75ba-a241-1073141e7e26", "name": "model", "node": "model", "step": 119}
+{"time": "2026-12-07T17:37:44.417123+00:00", "event": "model_start", "run_id": "01a25195-3bdd-726e-b837-65b9fe1dd6cb", "parent_run_id": "01a25195-3bd2-738a-bdb4-bb2d364815cf"}
+{"time": "2026-12-07T17:37:46.988540+00:00", "event": "model_end", "run_id": "01a25195-3bdd-726e-b837-65b9fe1dd6cb", "parent_run_id": "01a25195-3bd2-738a-bdb4-bb2d364815cf"}
+{"time": "2026-12-07T17:37:46.990069+00:00", "event": "chain_end", "run_id": "01a25195-3bd2-738a-bdb4-bb2d364815cf", "parent_run_id": "01a25195-2920-75ba-a241-1073141e7e26"}
+{"time": "2026-12-07T17:37:46.993069+00:00", "event": "chain_start", "run_id": "01a25195-45f0-7139-b108-04d5ce6ae059", "parent_run_id": "01a25195-2920-75ba-a241-1073141e7e26", "name": "tools", "node": "tools", "step": 120}
+{"time": "2026-12-07T17:37:46.995582+00:00", "event": "tool_start", "run_id": "01a25195-45f2-7514-97c8-3264dfc51d3e", "parent_run_id": "01a25195-45f0-7139-b108-04d5ce6ae059", "name": "elastic_upsert_excerpts"}
+{"time": "2026-12-07T17:37:46.999624+00:00", "event": "tool_start", "run_id": "01a25195-45f7-72f6-9fab-b3108a33a02a", "parent_run_id": "01a25195-45f2-7514-97c8-3264dfc51d3e", "name": "upsert_excerpts"}
+{"time": "2026-12-07T17:37:49.170855+00:00", "event": "tool_end", "run_id": "01a25195-45f7-72f6-9fab-b3108a33a02a", "parent_run_id": "01a25195-45f2-7514-97c8-3264dfc51d3e"}
+{"time": "2026-12-07T17:37:49.176669+00:00", "event": "tool_end", "run_id": "01a25195-45f2-7514-97c8-3264dfc51d3e", "parent_run_id": "01a25195-45f0-7139-b108-04d5ce6ae059"}
+{"time": "2026-12-07T17:37:49.177757+00:00", "event": "chain_end", "run_id": "01a25195-45f0-7139-b108-04d5ce6ae059", "parent_run_id": "01a25195-2920-75ba-a241-1073141e7e26"}
+{"time": "2026-12-07T17:37:49.188951+00:00", "event": "chain_start", "run_id": "01a25195-4e7c-727c-b131-ae39f7689e71", "parent_run_id": "01a25195-2920-75ba-a241-1073141e7e26", "name": "model", "node": "model", "step": 121}
+{"time": "2026-12-07T17:37:49.194893+00:00", "event": "model_start", "run_id": "01a25195-4e86-7169-a0e4-6b2248e7376f", "parent_run_id": "01a25195-4e7c-727c-b131-ae39f7689e71"}
+{"time": "2026-12-07T17:37:52.577835+00:00", "event": "model_end", "run_id": "01a25195-4e86-7169-a0e4-6b2248e7376f", "parent_run_id": "01a25195-4e7c-727c-b131-ae39f7689e71"}
+{"time": "2026-12-07T17:37:52.579837+00:00", "event": "chain_end", "run_id": "01a25195-4e7c-727c-b131-ae39f7689e71", "parent_run_id": "01a25195-2920-75ba-a241-1073141e7e26"}
+{"time": "2026-12-07T17:37:52.582835+00:00", "event": "chain_start", "run_id": "01a25195-5bc6-7758-bd20-ef17395a1bff", "parent_run_id": "01a25195-2920-75ba-a241-1073141e7e26", "name": "tools", "node": "tools", "step": 122}
+{"time": "2026-12-07T17:37:52.583835+00:00", "event": "tool_start", "run_id": "01a25195-5bc8-70ec-81a5-271700146736", "parent_run_id": "01a25195-5bc6-7758-bd20-ef17395a1bff", "name": "elastic_upsert_excerpts"}
+{"time": "2026-12-07T17:37:52.589343+00:00", "event": "tool_start", "run_id": "01a25195-5bcd-7791-9dfa-f25d0339c0c8", "parent_run_id": "01a25195-5bc8-70ec-81a5-271700146736", "name": "upsert_excerpts"}
+{"time": "2026-12-07T17:37:54.896495+00:00", "event": "tool_end", "run_id": "01a25195-5bcd-7791-9dfa-f25d0339c0c8", "parent_run_id": "01a25195-5bc8-70ec-81a5-271700146736"}
+{"time": "2026-12-07T17:37:54.902110+00:00", "event": "tool_end", "run_id": "01a25195-5bc8-70ec-81a5-271700146736", "parent_run_id": "01a25195-5bc6-7758-bd20-ef17395a1bff"}
+{"time": "2026-12-07T17:37:54.904115+00:00", "event": "chain_end", "run_id": "01a25195-5bc6-7758-bd20-ef17395a1bff", "parent_run_id": "01a25195-2920-75ba-a241-1073141e7e26"}
+{"time": "2026-12-07T17:37:54.913255+00:00", "event": "chain_start", "run_id": "01a25195-64da-7692-919f-ed0e7dcf759d", "parent_run_id": "01a25195-2920-75ba-a241-1073141e7e26", "name": "model", "node": "model", "step": 123}
+{"time": "2026-12-07T17:37:54.917764+00:00", "event": "model_start", "run_id": "01a25195-64e3-715e-97f7-e943b28694a0", "parent_run_id": "01a25195-64da-7692-919f-ed0e7dcf759d"}
+{"time": "2026-12-07T17:37:56.800836+00:00", "event": "model_end", "run_id": "01a25195-64e3-715e-97f7-e943b28694a0", "parent_run_id": "01a25195-64da-7692-919f-ed0e7dcf759d"}
+{"time": "2026-12-07T17:37:56.803340+00:00", "event": "chain_end", "run_id": "01a25195-64da-7692-919f-ed0e7dcf759d", "parent_run_id": "01a25195-2920-75ba-a241-1073141e7e26"}
+{"time": "2026-12-07T17:37:56.810434+00:00", "event": "chain_end", "run_id": "01a25195-2920-75ba-a241-1073141e7e26", "parent_run_id": null}
+{"time": "2026-12-07T17:37:56.859632+00:00", "event": "chain_start", "run_id": "01a25195-6c7b-76e6-b748-06af98460607", "parent_run_id": null, "name": "file-organizer", "node": null, "step": null}
+{"time": "2026-12-07T17:37:56.878401+00:00", "event": "chain_start", "run_id": "01a25195-6c84-73e6-a993-5e109dcd5af6", "parent_run_id": "01a25195-6c7b-76e6-b748-06af98460607", "name": "model", "node": "model", "step": 126}
+{"time": "2026-12-07T17:37:56.886422+00:00", "event": "model_start", "run_id": "01a25195-6c91-75d4-ae13-8f7158a161de", "parent_run_id": "01a25195-6c84-73e6-a993-5e109dcd5af6"}
+{"time": "2026-12-07T17:37:58.139421+00:00", "event": "model_end", "run_id": "01a25195-6c91-75d4-ae13-8f7158a161de", "parent_run_id": "01a25195-6c84-73e6-a993-5e109dcd5af6"}
+{"time": "2026-12-07T17:37:58.141427+00:00", "event": "chain_end", "run_id": "01a25195-6c84-73e6-a993-5e109dcd5af6", "parent_run_id": "01a25195-6c7b-76e6-b748-06af98460607"}
+{"time": "2026-12-07T17:37:58.144426+00:00", "event": "chain_start", "run_id": "01a25195-7180-70f7-bd1a-012f7c0dd2c0", "parent_run_id": "01a25195-6c7b-76e6-b748-06af98460607", "name": "tools", "node": "tools", "step": 127}
+{"time": "2026-12-07T17:37:58.146937+00:00", "event": "tool_start", "run_id": "01a25195-7182-729b-aac8-d7c1bb4f7ffd", "parent_run_id": "01a25195-7180-70f7-bd1a-012f7c0dd2c0", "name": "move"}
+{"time": "2026-12-07T17:37:58.156142+00:00", "event": "tool_end", "run_id": "01a25195-7182-729b-aac8-d7c1bb4f7ffd", "parent_run_id": "01a25195-7180-70f7-bd1a-012f7c0dd2c0"}
+{"time": "2026-12-07T17:37:58.158152+00:00", "event": "chain_end", "run_id": "01a25195-7180-70f7-bd1a-012f7c0dd2c0", "parent_run_id": "01a25195-6c7b-76e6-b748-06af98460607"}
+{"time": "2026-12-07T17:37:58.166654+00:00", "event": "chain_start", "run_id": "01a25195-7190-77fb-9ac8-975b6ab3a2f0", "parent_run_id": "01a25195-6c7b-76e6-b748-06af98460607", "name": "model", "node": "model", "step": 128}
+{"time": "2026-12-07T17:37:58.173169+00:00", "event": "model_start", "run_id": "01a25195-7198-748c-b963-14624b4d7dc1", "parent_run_id": "01a25195-7190-77fb-9ac8-975b6ab3a2f0"}
+{"time": "2026-12-07T17:37:59.809257+00:00", "event": "model_end", "run_id": "01a25195-7198-748c-b963-14624b4d7dc1", "parent_run_id": "01a25195-7190-77fb-9ac8-975b6ab3a2f0"}
+{"time": "2026-12-07T17:37:59.812304+00:00", "event": "chain_end", "run_id": "01a25195-7190-77fb-9ac8-975b6ab3a2f0", "parent_run_id": "01a25195-6c7b-76e6-b748-06af98460607"}
+{"time": "2026-12-07T17:37:59.817033+00:00", "event": "chain_start", "run_id": "01a25195-7808-77e5-a1f6-415937e2dbd0", "parent_run_id": "01a25195-6c7b-76e6-b748-06af98460607", "name": "tools", "node": "tools", "step": 129}
+{"time": "2026-12-07T17:37:59.819668+00:00", "event": "tool_start", "run_id": "01a25195-780b-7490-9bec-8efe079cddfc", "parent_run_id": "01a25195-7808-77e5-a1f6-415937e2dbd0", "name": "elastic_sync_document_path"}
+{"time": "2026-12-07T17:37:59.834998+00:00", "event": "tool_start", "run_id": "01a25195-781a-7404-9a78-e46237cdeb02", "parent_run_id": "01a25195-780b-7490-9bec-8efe079cddfc", "name": "sync_document_path"}
+{"time": "2026-12-07T17:38:01.352447+00:00", "event": "tool_end", "run_id": "01a25195-781a-7404-9a78-e46237cdeb02", "parent_run_id": "01a25195-780b-7490-9bec-8efe079cddfc"}
+{"time": "2026-12-07T17:38:01.359322+00:00", "event": "tool_end", "run_id": "01a25195-780b-7490-9bec-8efe079cddfc", "parent_run_id": "01a25195-7808-77e5-a1f6-415937e2dbd0"}
+{"time": "2026-12-07T17:38:01.360917+00:00", "event": "chain_end", "run_id": "01a25195-7808-77e5-a1f6-415937e2dbd0", "parent_run_id": "01a25195-6c7b-76e6-b748-06af98460607"}
+{"time": "2026-12-07T17:38:01.374401+00:00", "event": "chain_start", "run_id": "01a25195-7e14-75c0-8c33-d143b1732a4a", "parent_run_id": "01a25195-6c7b-76e6-b748-06af98460607", "name": "model", "node": "model", "step": 130}
+{"time": "2026-12-07T17:38:01.381911+00:00", "event": "model_start", "run_id": "01a25195-7e22-77a6-82d3-2b578f9db081", "parent_run_id": "01a25195-7e14-75c0-8c33-d143b1732a4a"}
+{"time": "2026-12-07T17:38:02.701759+00:00", "event": "model_end", "run_id": "01a25195-7e22-77a6-82d3-2b578f9db081", "parent_run_id": "01a25195-7e14-75c0-8c33-d143b1732a4a"}
+{"time": "2026-12-07T17:38:02.703264+00:00", "event": "chain_end", "run_id": "01a25195-7e14-75c0-8c33-d143b1732a4a", "parent_run_id": "01a25195-6c7b-76e6-b748-06af98460607"}
+{"time": "2026-12-07T17:38:02.707307+00:00", "event": "chain_start", "run_id": "01a25195-8352-7007-91ce-0eedcfd89c27", "parent_run_id": "01a25195-6c7b-76e6-b748-06af98460607", "name": "tools", "node": "tools", "step": 131}
+{"time": "2026-12-07T17:38:02.709307+00:00", "event": "tool_start", "run_id": "01a25195-8355-70b8-9cc8-bf68c69fe8a8", "parent_run_id": "01a25195-8352-7007-91ce-0eedcfd89c27", "name": "elastic_search_excerpts"}
+{"time": "2026-12-07T17:38:02.711811+00:00", "event": "tool_start", "run_id": "01a25195-8357-729d-998d-e965cbc5fb6b", "parent_run_id": "01a25195-8355-70b8-9cc8-bf68c69fe8a8", "name": "search_excerpts"}
+{"time": "2026-12-07T17:38:04.104150+00:00", "event": "tool_end", "run_id": "01a25195-8357-729d-998d-e965cbc5fb6b", "parent_run_id": "01a25195-8355-70b8-9cc8-bf68c69fe8a8"}
+{"time": "2026-12-07T17:38:04.107162+00:00", "event": "tool_end", "run_id": "01a25195-8355-70b8-9cc8-bf68c69fe8a8", "parent_run_id": "01a25195-8352-7007-91ce-0eedcfd89c27"}
+{"time": "2026-12-07T17:38:04.108170+00:00", "event": "chain_end", "run_id": "01a25195-8352-7007-91ce-0eedcfd89c27", "parent_run_id": "01a25195-6c7b-76e6-b748-06af98460607"}
+{"time": "2026-12-07T17:38:04.121703+00:00", "event": "chain_start", "run_id": "01a25195-88cf-7619-b024-d2fe303020cf", "parent_run_id": "01a25195-6c7b-76e6-b748-06af98460607", "name": "model", "node": "model", "step": 132}
+{"time": "2026-12-07T17:38:04.126207+00:00", "event": "model_start", "run_id": "01a25195-88dc-74e5-b9ff-1db3c4628860", "parent_run_id": "01a25195-88cf-7619-b024-d2fe303020cf"}
+{"time": "2026-12-07T17:38:05.400766+00:00", "event": "model_end", "run_id": "01a25195-88dc-74e5-b9ff-1db3c4628860", "parent_run_id": "01a25195-88cf-7619-b024-d2fe303020cf"}
+{"time": "2026-12-07T17:38:05.403771+00:00", "event": "chain_end", "run_id": "01a25195-88cf-7619-b024-d2fe303020cf", "parent_run_id": "01a25195-6c7b-76e6-b748-06af98460607"}
+{"time": "2026-12-07T17:38:05.406793+00:00", "event": "chain_start", "run_id": "01a25195-8ddf-73b5-b3f9-52e210827df7", "parent_run_id": "01a25195-6c7b-76e6-b748-06af98460607", "name": "tools", "node": "tools", "step": 133}
+{"time": "2026-12-07T17:38:05.409320+00:00", "event": "tool_start", "run_id": "01a25195-8de1-774b-906b-07460279df8a", "parent_run_id": "01a25195-8ddf-73b5-b3f9-52e210827df7", "name": "cat"}
+{"time": "2026-12-07T17:38:05.412319+00:00", "event": "tool_end", "run_id": "01a25195-8de1-774b-906b-07460279df8a", "parent_run_id": "01a25195-8ddf-73b5-b3f9-52e210827df7"}
+{"time": "2026-12-07T17:38:05.414324+00:00", "event": "chain_end", "run_id": "01a25195-8ddf-73b5-b3f9-52e210827df7", "parent_run_id": "01a25195-6c7b-76e6-b748-06af98460607"}
+{"time": "2026-12-07T17:38:05.426459+00:00", "event": "chain_start", "run_id": "01a25195-8de8-7422-a2f3-81ce2aa85c30", "parent_run_id": "01a25195-6c7b-76e6-b748-06af98460607", "name": "model", "node": "model", "step": 134}
+{"time": "2026-12-07T17:38:05.434488+00:00", "event": "model_start", "run_id": "01a25195-8df5-7251-a168-1416ac617b83", "parent_run_id": "01a25195-8de8-7422-a2f3-81ce2aa85c30"}
+{"time": "2026-12-07T17:38:10.020301+00:00", "event": "model_end", "run_id": "01a25195-8df5-7251-a168-1416ac617b83", "parent_run_id": "01a25195-8de8-7422-a2f3-81ce2aa85c30"}
+{"time": "2026-12-07T17:38:10.023308+00:00", "event": "chain_end", "run_id": "01a25195-8de8-7422-a2f3-81ce2aa85c30", "parent_run_id": "01a25195-6c7b-76e6-b748-06af98460607"}
+{"time": "2026-12-07T17:38:10.037607+00:00", "event": "chain_end", "run_id": "01a25195-6c7b-76e6-b748-06af98460607", "parent_run_id": null}
+{"time": "2026-12-07T17:38:10.099458+00:00", "event": "user_added_files", "run_id": "manual-arrival", "parent_run_id": null, "files": 2}
+{"time": "2026-12-07T17:38:10.100463+00:00", "event": "chain_start", "run_id": "01a25195-a034-73ab-9174-003b201f09bc", "parent_run_id": null, "name": "file-organizer", "node": null, "step": null}
+{"time": "2026-12-07T17:38:10.115487+00:00", "event": "chain_start", "run_id": "01a25195-a03d-70cf-a58e-ca1741a96e92", "parent_run_id": "01a25195-a034-73ab-9174-003b201f09bc", "name": "model", "node": "model", "step": 137}
+{"time": "2026-12-07T17:38:10.122001+00:00", "event": "model_start", "run_id": "01a25195-a045-75f3-84c7-66357972d11a", "parent_run_id": "01a25195-a03d-70cf-a58e-ca1741a96e92"}
+{"time": "2026-12-07T17:38:11.287282+00:00", "event": "model_end", "run_id": "01a25195-a045-75f3-84c7-66357972d11a", "parent_run_id": "01a25195-a03d-70cf-a58e-ca1741a96e92"}
+{"time": "2026-12-07T17:38:11.289388+00:00", "event": "chain_end", "run_id": "01a25195-a03d-70cf-a58e-ca1741a96e92", "parent_run_id": "01a25195-a034-73ab-9174-003b201f09bc"}
+{"time": "2026-12-07T17:38:11.292548+00:00", "event": "chain_start", "run_id": "01a25195-a4dc-72dd-98e5-d71829990fa2", "parent_run_id": "01a25195-a034-73ab-9174-003b201f09bc", "name": "tools", "node": "tools", "step": 138}
+{"time": "2026-12-07T17:38:11.294119+00:00", "event": "tool_start", "run_id": "01a25195-a4dd-737d-8811-029abb63b1a3", "parent_run_id": "01a25195-a4dc-72dd-98e5-d71829990fa2", "name": "ls"}
+{"time": "2026-12-07T17:38:11.298905+00:00", "event": "tool_end", "run_id": "01a25195-a4dd-737d-8811-029abb63b1a3", "parent_run_id": "01a25195-a4dc-72dd-98e5-d71829990fa2"}
+{"time": "2026-12-07T17:38:11.300469+00:00", "event": "chain_end", "run_id": "01a25195-a4dc-72dd-98e5-d71829990fa2", "parent_run_id": "01a25195-a034-73ab-9174-003b201f09bc"}
+{"time": "2026-12-07T17:38:11.313612+00:00", "event": "chain_start", "run_id": "01a25195-a4e8-7745-b797-862c306d3110", "parent_run_id": "01a25195-a034-73ab-9174-003b201f09bc", "name": "model", "node": "model", "step": 139}
+{"time": "2026-12-07T17:38:11.322700+00:00", "event": "model_start", "run_id": "01a25195-a4f5-75f8-84de-6161ce880465", "parent_run_id": "01a25195-a4e8-7745-b797-862c306d3110"}
+{"time": "2026-12-07T17:38:12.309187+00:00", "event": "model_end", "run_id": "01a25195-a4f5-75f8-84de-6161ce880465", "parent_run_id": "01a25195-a4e8-7745-b797-862c306d3110"}
+{"time": "2026-12-07T17:38:12.311184+00:00", "event": "chain_end", "run_id": "01a25195-a4e8-7745-b797-862c306d3110", "parent_run_id": "01a25195-a034-73ab-9174-003b201f09bc"}
+{"time": "2026-12-07T17:38:12.315185+00:00", "event": "chain_start", "run_id": "01a25195-a8da-70c3-b1cd-927c5b23dedc", "parent_run_id": "01a25195-a034-73ab-9174-003b201f09bc", "name": "tools", "node": "tools", "step": 140}
+{"time": "2026-12-07T17:38:12.316695+00:00", "event": "tool_start", "run_id": "01a25195-a8dc-7094-a344-a9bc221ce5f8", "parent_run_id": "01a25195-a8da-70c3-b1cd-927c5b23dedc", "name": "cat"}
+{"time": "2026-12-07T17:38:12.320207+00:00", "event": "tool_end", "run_id": "01a25195-a8dc-7094-a344-a9bc221ce5f8", "parent_run_id": "01a25195-a8da-70c3-b1cd-927c5b23dedc"}
+{"time": "2026-12-07T17:38:12.322208+00:00", "event": "chain_end", "run_id": "01a25195-a8da-70c3-b1cd-927c5b23dedc", "parent_run_id": "01a25195-a034-73ab-9174-003b201f09bc"}
+{"time": "2026-12-07T17:38:12.334712+00:00", "event": "chain_start", "run_id": "01a25195-a8e5-733a-9185-6eadb17c6063", "parent_run_id": "01a25195-a034-73ab-9174-003b201f09bc", "name": "model", "node": "model", "step": 141}
+{"time": "2026-12-07T17:38:12.341734+00:00", "event": "model_start", "run_id": "01a25195-a8f0-7597-81d8-0e949b1efa65", "parent_run_id": "01a25195-a8e5-733a-9185-6eadb17c6063"}
+{"time": "2026-12-07T17:38:13.679303+00:00", "event": "model_end", "run_id": "01a25195-a8f0-7597-81d8-0e949b1efa65", "parent_run_id": "01a25195-a8e5-733a-9185-6eadb17c6063"}
+{"time": "2026-12-07T17:38:13.681287+00:00", "event": "chain_end", "run_id": "01a25195-a8e5-733a-9185-6eadb17c6063", "parent_run_id": "01a25195-a034-73ab-9174-003b201f09bc"}
+{"time": "2026-12-07T17:38:13.685286+00:00", "event": "chain_start", "run_id": "01a25195-ae35-71d3-980a-2632e39aa111", "parent_run_id": "01a25195-a034-73ab-9174-003b201f09bc", "name": "tools", "node": "tools", "step": 142}
+{"time": "2026-12-07T17:38:13.687337+00:00", "event": "tool_start", "run_id": "01a25195-ae37-769c-bd4b-f8a9c370b2cc", "parent_run_id": "01a25195-ae35-71d3-980a-2632e39aa111", "name": "cat"}
+{"time": "2026-12-07T17:38:13.694451+00:00", "event": "tool_end", "run_id": "01a25195-ae37-769c-bd4b-f8a9c370b2cc", "parent_run_id": "01a25195-ae35-71d3-980a-2632e39aa111"}
+{"time": "2026-12-07T17:38:13.695456+00:00", "event": "chain_end", "run_id": "01a25195-ae35-71d3-980a-2632e39aa111", "parent_run_id": "01a25195-a034-73ab-9174-003b201f09bc"}
+{"time": "2026-12-07T17:38:13.706742+00:00", "event": "chain_start", "run_id": "01a25195-ae42-7670-b367-1e1a9fb463fa", "parent_run_id": "01a25195-a034-73ab-9174-003b201f09bc", "name": "model", "node": "model", "step": 143}
+{"time": "2026-12-07T17:38:13.711619+00:00", "event": "model_start", "run_id": "01a25195-ae4c-71f7-b23b-46e752a435b6", "parent_run_id": "01a25195-ae42-7670-b367-1e1a9fb463fa"}
+{"time": "2026-12-07T17:38:14.769949+00:00", "event": "model_end", "run_id": "01a25195-ae4c-71f7-b23b-46e752a435b6", "parent_run_id": "01a25195-ae42-7670-b367-1e1a9fb463fa"}
+{"time": "2026-12-07T17:38:14.772155+00:00", "event": "chain_end", "run_id": "01a25195-ae42-7670-b367-1e1a9fb463fa", "parent_run_id": "01a25195-a034-73ab-9174-003b201f09bc"}
+{"time": "2026-12-07T17:38:14.774806+00:00", "event": "chain_start", "run_id": "01a25195-b276-732a-b6e6-d2ea75db0381", "parent_run_id": "01a25195-a034-73ab-9174-003b201f09bc", "name": "tools", "node": "tools", "step": 144}
+{"time": "2026-12-07T17:38:14.776372+00:00", "event": "tool_start", "run_id": "01a25195-b278-76a6-bce9-e012132d843b", "parent_run_id": "01a25195-b276-732a-b6e6-d2ea75db0381", "name": "move"}
+{"time": "2026-12-07T17:38:14.786601+00:00", "event": "tool_end", "run_id": "01a25195-b278-76a6-bce9-e012132d843b", "parent_run_id": "01a25195-b276-732a-b6e6-d2ea75db0381"}
+{"time": "2026-12-07T17:38:14.788112+00:00", "event": "chain_end", "run_id": "01a25195-b276-732a-b6e6-d2ea75db0381", "parent_run_id": "01a25195-a034-73ab-9174-003b201f09bc"}
+{"time": "2026-12-07T17:38:14.799144+00:00", "event": "chain_start", "run_id": "01a25195-b287-74a7-99ee-a7c5f9b80189", "parent_run_id": "01a25195-a034-73ab-9174-003b201f09bc", "name": "model", "node": "model", "step": 145}
+{"time": "2026-12-07T17:38:14.810780+00:00", "event": "model_start", "run_id": "01a25195-b296-75d1-ab5b-72526b2b89a1", "parent_run_id": "01a25195-b287-74a7-99ee-a7c5f9b80189"}
+{"time": "2026-12-07T17:38:15.958817+00:00", "event": "model_end", "run_id": "01a25195-b296-75d1-ab5b-72526b2b89a1", "parent_run_id": "01a25195-b287-74a7-99ee-a7c5f9b80189"}
+{"time": "2026-12-07T17:38:15.961478+00:00", "event": "chain_end", "run_id": "01a25195-b287-74a7-99ee-a7c5f9b80189", "parent_run_id": "01a25195-a034-73ab-9174-003b201f09bc"}
+{"time": "2026-12-07T17:38:15.965478+00:00", "event": "chain_start", "run_id": "01a25195-b71c-7698-982f-e0b1f91f881d", "parent_run_id": "01a25195-a034-73ab-9174-003b201f09bc", "name": "tools", "node": "tools", "step": 146}
+{"time": "2026-12-07T17:38:15.967624+00:00", "event": "tool_start", "run_id": "01a25195-b71f-76e9-906a-6ef5dff0ed9f", "parent_run_id": "01a25195-b71c-7698-982f-e0b1f91f881d", "name": "move"}
+{"time": "2026-12-07T17:38:15.985265+00:00", "event": "tool_end", "run_id": "01a25195-b71f-76e9-906a-6ef5dff0ed9f", "parent_run_id": "01a25195-b71c-7698-982f-e0b1f91f881d"}
+{"time": "2026-12-07T17:38:15.987392+00:00", "event": "chain_end", "run_id": "01a25195-b71c-7698-982f-e0b1f91f881d", "parent_run_id": "01a25195-a034-73ab-9174-003b201f09bc"}
+{"time": "2026-12-07T17:38:16.001405+00:00", "event": "chain_start", "run_id": "01a25195-b736-7228-b5de-6a1eebd45dbb", "parent_run_id": "01a25195-a034-73ab-9174-003b201f09bc", "name": "model", "node": "model", "step": 147}
+{"time": "2026-12-07T17:38:16.006411+00:00", "event": "model_start", "run_id": "01a25195-b743-72c7-ab61-ed4a1cc0c7e6", "parent_run_id": "01a25195-b736-7228-b5de-6a1eebd45dbb"}
+{"time": "2026-12-07T17:38:17.403501+00:00", "event": "model_end", "run_id": "01a25195-b743-72c7-ab61-ed4a1cc0c7e6", "parent_run_id": "01a25195-b736-7228-b5de-6a1eebd45dbb"}
+{"time": "2026-12-07T17:38:17.405499+00:00", "event": "chain_end", "run_id": "01a25195-b736-7228-b5de-6a1eebd45dbb", "parent_run_id": "01a25195-a034-73ab-9174-003b201f09bc"}
+{"time": "2026-12-07T17:38:17.409767+00:00", "event": "chain_start", "run_id": "01a25195-bcc1-75a7-987e-632dd2d08c3d", "parent_run_id": "01a25195-a034-73ab-9174-003b201f09bc", "name": "tools", "node": "tools", "step": 148}
+{"time": "2026-12-07T17:38:17.411896+00:00", "event": "tool_start", "run_id": "01a25195-bcc3-762b-af4a-2cd0663daec0", "parent_run_id": "01a25195-bcc1-75a7-987e-632dd2d08c3d", "name": "cat"}
+{"time": "2026-12-07T17:38:17.423429+00:00", "event": "tool_end", "run_id": "01a25195-bcc3-762b-af4a-2cd0663daec0", "parent_run_id": "01a25195-bcc1-75a7-987e-632dd2d08c3d"}
+{"time": "2026-12-07T17:38:17.424428+00:00", "event": "chain_end", "run_id": "01a25195-bcc1-75a7-987e-632dd2d08c3d", "parent_run_id": "01a25195-a034-73ab-9174-003b201f09bc"}
+{"time": "2026-12-07T17:38:17.436457+00:00", "event": "chain_start", "run_id": "01a25195-bcd5-7788-9798-d415e1ce0ca4", "parent_run_id": "01a25195-a034-73ab-9174-003b201f09bc", "name": "model", "node": "model", "step": 149}
+{"time": "2026-12-07T17:38:17.444986+00:00", "event": "model_start", "run_id": "01a25195-bcdf-73fd-af68-b79fe394a0cc", "parent_run_id": "01a25195-bcd5-7788-9798-d415e1ce0ca4"}
+{"time": "2026-12-07T17:38:20.566755+00:00", "event": "model_end", "run_id": "01a25195-bcdf-73fd-af68-b79fe394a0cc", "parent_run_id": "01a25195-bcd5-7788-9798-d415e1ce0ca4"}
+{"time": "2026-12-07T17:38:20.568775+00:00", "event": "chain_end", "run_id": "01a25195-bcd5-7788-9798-d415e1ce0ca4", "parent_run_id": "01a25195-a034-73ab-9174-003b201f09bc"}
+{"time": "2026-12-07T17:38:20.578416+00:00", "event": "chain_end", "run_id": "01a25195-a034-73ab-9174-003b201f09bc", "parent_run_id": null}

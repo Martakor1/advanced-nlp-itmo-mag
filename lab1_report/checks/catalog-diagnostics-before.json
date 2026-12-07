@@ -1,0 +1,188 @@
+{
+  "description": "Real interrupted synthetic run before detailed duplicate-ID diagnostics and per-file catalog persistence; this is failure evidence, not the final result.",
+  "session_id": "52990883550a462f9931bde5b763d5cd",
+  "errors": [
+    {
+      "type": "tool",
+      "data": {
+        "content": "{\"ok\": false, \"data\": null, \"error\": {\"code\": \"not_found\", \"message\": \"File or directory does not exist.\"}}",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "cat",
+        "id": "b0b52917-2f25-47ac-84d8-071267873665",
+        "tool_call_id": "call_GDihyC4vAO7lKsAtcg8AtV3K",
+        "artifact": null,
+        "status": "success"
+      }
+    },
+    {
+      "type": "tool",
+      "data": {
+        "content": "{\"ok\": false, \"data\": null, \"error\": {\"code\": \"not_found\", \"message\": \"File or directory does not exist.\"}}",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "cat",
+        "id": "44b1f9d9-e777-4f66-981e-c5be1c23a41c",
+        "tool_call_id": "call_5WlGKlTqp2f3S9kO6jBsIY9M",
+        "artifact": null,
+        "status": "success"
+      }
+    },
+    {
+      "type": "tool",
+      "data": {
+        "content": "{\"ok\": false, \"data\": null, \"error\": {\"code\": \"not_found\", \"message\": \"File or directory does not exist.\"}}",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "cat",
+        "id": "73b890be-4c27-4c60-9fb2-f62aa47f9879",
+        "tool_call_id": "call_BQW8rer07HD0ekZIjfZVBgbN",
+        "artifact": null,
+        "status": "success"
+      }
+    },
+    {
+      "type": "tool",
+      "data": {
+        "content": "{\"ok\": false, \"data\": null, \"error\": {\"code\": \"not_found\", \"message\": \"File or directory does not exist.\"}}",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "cat",
+        "id": "1229ec0e-d42e-4492-aab9-2121cb72be1e",
+        "tool_call_id": "call_EjU5PAvoSVINeCA6jA7IYhOu",
+        "artifact": null,
+        "status": "success"
+      }
+    },
+    {
+      "type": "tool",
+      "data": {
+        "content": "{\"ok\": false, \"data\": null, \"error\": {\"code\": \"not_found\", \"message\": \"File or directory does not exist.\"}}",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "cat",
+        "id": "ad8dc4e4-1fe0-46c0-b685-63db63187401",
+        "tool_call_id": "call_AwxOpXN9ICsffHTtSbOGM5Qo",
+        "artifact": null,
+        "status": "success"
+      }
+    },
+    {
+      "type": "tool",
+      "data": {
+        "content": "{\"ok\": false, \"data\": null, \"error\": {\"code\": \"not_found\", \"message\": \"File or directory does not exist.\"}}",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "cat",
+        "id": "dfecf27e-a9a7-473f-9dd5-ecbe7299c589",
+        "tool_call_id": "call_CCIjVJZsSwFYVxre6GOy5KOU",
+        "artifact": null,
+        "status": "success"
+      }
+    },
+    {
+      "type": "tool",
+      "data": {
+        "content": "{\"ok\": false, \"data\": null, \"error\": {\"code\": \"invalid_catalog\", \"message\": \"9.title: String should have at least 1 character\"}}",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "write",
+        "id": "d1ac6c12-40aa-4bbf-901f-af83bfb5cb00",
+        "tool_call_id": "call_gYsMNchSemMdvYN9h2y5qLET",
+        "artifact": null,
+        "status": "success"
+      }
+    },
+    {
+      "type": "tool",
+      "data": {
+        "content": "{\"ok\": false, \"data\": null, \"error\": {\"code\": \"invalid_catalog\", \"message\": \"Duplicate document IDs or paths\"}}",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "write",
+        "id": "9bf0b49d-b0a0-4449-a8bc-90c58ad3afed",
+        "tool_call_id": "call_PA981e2lRntq9xGjdRfyMjvB",
+        "artifact": null,
+        "status": "success"
+      }
+    },
+    {
+      "type": "tool",
+      "data": {
+        "content": "{\"ok\": false, \"data\": null, \"error\": {\"code\": \"invalid_catalog\", \"message\": \"Duplicate document IDs or paths\"}}",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "write",
+        "id": "2c5d54f8-7f26-406e-94fa-46c93e85020d",
+        "tool_call_id": "call_CxypDBvZb9q6otcKsIgXYVWz",
+        "artifact": null,
+        "status": "success"
+      }
+    },
+    {
+      "type": "tool",
+      "data": {
+        "content": "{\"ok\": false, \"data\": null, \"error\": {\"code\": \"not_found\", \"message\": \"File or directory does not exist.\"}}",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "cat",
+        "id": "7208d7ec-13cd-4634-ba2b-daedbde6ed8e",
+        "tool_call_id": "call_J3xPzm7CllLRIwDDOcCX3sIO",
+        "artifact": null,
+        "status": "success"
+      }
+    },
+    {
+      "type": "tool",
+      "data": {
+        "content": "{\"ok\": false, \"data\": null, \"error\": {\"code\": \"invalid_arguments\", \"message\": \"mode: Field required\"}}",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "write",
+        "id": "fc0168f4-7f15-4853-a7c0-6db08d477404",
+        "tool_call_id": "call_jD9YDabp24uFpXvOyqlPX336",
+        "artifact": null,
+        "status": "error"
+      }
+    },
+    {
+      "type": "tool",
+      "data": {
+        "content": "{\"ok\": false, \"data\": null, \"error\": {\"code\": \"invalid_catalog\", \"message\": \"Duplicate document IDs or paths\"}}",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "write",
+        "id": "2bcbcdb9-146c-45b7-a2f0-3db6d033ccbb",
+        "tool_call_id": "call_6EmaRrAZgAp13VbIQaIsLs2P",
+        "artifact": null,
+        "status": "success"
+      }
+    },
+    {
+      "type": "tool",
+      "data": {
+        "content": "{\"ok\": false, \"data\": null, \"error\": {\"code\": \"invalid_catalog\", \"message\": \"Duplicate document IDs or paths\"}}",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "write",
+        "id": "b1de67ba-9f63-42a9-8b72-2fd93a43d7c6",
+        "tool_call_id": "call_i7yDcvmWbYXKannG0PKV4ILR",
+        "artifact": null,
+        "status": "success"
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+**/.env
+**/.env.*
+**/.venv*
+**/.uv-cache
+**/.pytest*
+**/.ruff_cache
+**/.tmp-*
+**/__pycache__
+**/tests
+workspace
+docs
+.git
+lab1_report

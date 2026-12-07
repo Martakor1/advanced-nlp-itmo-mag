@@ -1,0 +1,37 @@
+{
+  "documents": 14,
+  "indexed_documents": 3,
+  "excerpts": 8,
+  "user_turns": 9,
+  "model_calls": 71,
+  "tool_calls": 62,
+  "tool_results": 62,
+  "tools_by_name": {
+    "ls": 6,
+    "cat": 21,
+    "load_skill": 2,
+    "move": 16,
+    "make_excerpt": 8,
+    "elastic_upsert_excerpts": 6,
+    "elastic_search_excerpts": 2,
+    "elastic_sync_document_path": 1
+  },
+  "catalog_statuses": {
+    "not_indexed": 11,
+    "indexed": 3
+  },
+  "error_observations": [
+    {
+      "code": "not_file",
+      "message": "Expected a regular file, received a directory."
+    }
+  ],
+  "langfuse_observations": 284,
+  "langfuse_root_turns": 9,
+  "session_id": "82080ecc9a1b40aba90bf6dd29058691",
+  "token_usage": {
+    "input_tokens": 1017838,
+    "output_tokens": 3535,
+    "total_tokens": 1021373
+  }
+}

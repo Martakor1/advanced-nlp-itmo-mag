@@ -1,0 +1,31 @@
+{
+  "command": "docker compose build mcp agent",
+  "exit_code": 0,
+  "log_tail": [
+    "#24 16.88  + tenacity==9.2.1",
+    "#24 16.88  + tiktoken==0.14.0",
+    "#24 16.88  + truststore==0.10.5",
+    "#24 16.88  + typing-extensions==4.16.0",
+    "#24 16.88  + typing-inspection==0.4.5",
+    "#24 16.88  + urllib3==2.8.0",
+    "#24 16.88  + uuid-utils==0.20.0",
+    "#24 16.88  + uvicorn==0.55.0",
+    "#24 16.88  + websockets==17.4",
+    "#24 16.88  + wrapt==2.5.2",
+    "#24 16.88  + xxhash==4.1.0",
+    "#24 16.88  + zstandard==0.26.0",
+    "#24 DONE 17.0s",
+    "",
+    "#25 [agent] exporting to image",
+    "#25 exporting layers",
+    "#25 exporting layers 1.3s done",
+    "#25 writing image sha256:f07e7c477dfdeb05561654d8db8f73514220bf707f2af80a54f5c6b3772c58c9 done",
+    "#25 naming to docker.io/library/excerpts-agent done",
+    "#25 DONE 1.3s",
+    "",
+    "#26 [agent] resolving provenance for metadata file",
+    "#26 DONE 0.0s",
+    " agent  Built",
+    " mcp  Built"
+  ]
+}

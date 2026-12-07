@@ -1,0 +1,102 @@
+{
+  "files": [
+    {
+      "phase": "initial",
+      "original_path": "input/ambiguous.md",
+      "fixture_path": "initial/input/ambiguous.md",
+      "bytes": 725,
+      "content_hash": "3aacf54fc29fd6fccecc1f34a54a2ef243820ba23dca7ad221d51d170f3328b7"
+    },
+    {
+      "phase": "initial",
+      "original_path": "input/courses/note.md",
+      "fixture_path": "initial/input/courses/note.md",
+      "bytes": 766,
+      "content_hash": "7a0d158b262b3f50f883f9d6f7512ef2f79eaf4744410d3335474324b1ecef4e"
+    },
+    {
+      "phase": "initial",
+      "original_path": "input/courses/python.txt",
+      "fixture_path": "initial/input/courses/python.txt",
+      "bytes": 827,
+      "content_hash": "f9e72cea660ab1a06f65631c1efbb1f975bde7c40e4934b84f05623f24cdcc94"
+    },
+    {
+      "phase": "initial",
+      "original_path": "input/courses/search.md",
+      "fixture_path": "initial/input/courses/search.md",
+      "bytes": 1041,
+      "content_hash": "5591fa61a4bd9283b6020c539aa2b2e924b30f93f261082ffa0dbd7b11ea5abe"
+    },
+    {
+      "phase": "initial",
+      "original_path": "input/empty.txt",
+      "fixture_path": "initial/input/empty.txt",
+      "bytes": 0,
+      "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "phase": "initial",
+      "original_path": "input/instructions/backups.md",
+      "fixture_path": "initial/input/instructions/backups.md",
+      "bytes": 873,
+      "content_hash": "686e0d558909839ace5472c3f176fe1812f888cea008134b9858eef57bfe627c"
+    },
+    {
+      "phase": "initial",
+      "original_path": "input/instructions/onboarding.txt",
+      "fixture_path": "initial/input/instructions/onboarding.txt",
+      "bytes": 773,
+      "content_hash": "337b6972bf25f02548cb5c26a543ad31afa399402aa2bd47097bccaf64cd068e"
+    },
+    {
+      "phase": "initial",
+      "original_path": "input/projects/note.md",
+      "fixture_path": "initial/input/projects/note.md",
+      "bytes": 739,
+      "content_hash": "b566078d152468bcc1a69eaeff994f78cc513d898d4eae670cabaa509b652d9e"
+    },
+    {
+      "phase": "initial",
+      "original_path": "input/projects/release_plan.txt",
+      "fixture_path": "initial/input/projects/release_plan.txt",
+      "bytes": 807,
+      "content_hash": "b47f351e1786bd5ad770ca5a0962aeb18746abd12cf8c841cf38a18404d08fb0"
+    },
+    {
+      "phase": "initial",
+      "original_path": "input/projects/search_project.md",
+      "fixture_path": "initial/input/projects/search_project.md",
+      "bytes": 982,
+      "content_hash": "8e5eab4035d299b98915f9fdd99214309f9c4791790b2e019a72ff3b207d9dae"
+    },
+    {
+      "phase": "initial",
+      "original_path": "input/recipe.txt",
+      "fixture_path": "initial/input/recipe.txt",
+      "bytes": 784,
+      "content_hash": "7f282750fd3020db83b93c3449fd1def9e11db96b99fd5c24f60f4398ab6770e"
+    },
+    {
+      "phase": "initial",
+      "original_path": "input/team_meeting.md",
+      "fixture_path": "initial/input/team_meeting.md",
+      "bytes": 752,
+      "content_hash": "677501e6de9bb5be4efb17e0769162f27da2b51b90f25c1fa056b93f0e83a1a3"
+    },
+    {
+      "phase": "arrival",
+      "original_path": "input/search_evaluation.md",
+      "fixture_path": "arrivals/search_evaluation.md",
+      "bytes": 750,
+      "content_hash": "de4ea98d600e483bffdda02eab0df3d7cce3700df2a8a324a1c4833c4b27253a"
+    },
+    {
+      "phase": "arrival",
+      "original_path": "input/team_followup.txt",
+      "fixture_path": "arrivals/team_followup.txt",
+      "bytes": 689,
+      "content_hash": "08cee6c2e5a3bd6515107fdf7683d84222514843f232bf611e94351049e1a4d9"
+    }
+  ]
+}

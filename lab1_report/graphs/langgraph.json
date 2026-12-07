@@ -1,0 +1,85 @@
+{
+  "nodes": [
+    {
+      "id": "__start__",
+      "type": "runnable",
+      "data": {
+        "id": [
+          "langgraph",
+          "_internal",
+          "_runnable",
+          "RunnableCallable"
+        ],
+        "name": "__start__"
+      }
+    },
+    {
+      "id": "model",
+      "type": "runnable",
+      "data": {
+        "id": [
+          "langgraph",
+          "_internal",
+          "_runnable",
+          "RunnableCallable"
+        ],
+        "name": "model"
+      }
+    },
+    {
+      "id": "tools",
+      "type": "runnable",
+      "data": {
+        "id": [
+          "langgraph",
+          "prebuilt",
+          "tool_node",
+          "ToolNode"
+        ],
+        "name": "tools"
+      },
+      "metadata": {
+        "__tools": [
+          "cat",
+          "head",
+          "tail",
+          "grep",
+          "ls",
+          "write",
+          "move",
+          "web_fetch",
+          "generate_document_id_tool",
+          "make_excerpt",
+          "load_skill",
+          "elastic_upsert_excerpts",
+          "elastic_search_excerpts",
+          "elastic_sync_document_path"
+        ]
+      }
+    },
+    {
+      "id": "__end__"
+    }
+  ],
+  "edges": [
+    {
+      "source": "__start__",
+      "target": "model"
+    },
+    {
+      "source": "model",
+      "target": "__end__",
+      "conditional": true
+    },
+    {
+      "source": "model",
+      "target": "tools",
+      "conditional": true
+    },
+    {
+      "source": "tools",
+      "target": "model",
+      "conditional": true
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "checked_at": "2026-12-07T17:04:25.439893+00:00",
+  "run_folder": "demo-final",
+  "ok": false,
+  "checks": {
+    "real_llm_and_mcp": true,
+    "nine_turns_one_session": true,
+    "one_user_message_per_turn": true,
+    "message_ids_unique": true,
+    "per_turn_messages_partition_full_history": true,
+    "tool_call_result_pairs_unique_complete_ordered": true,
+    "all_nonempty_initial_files_read_by_content_at_least_ten": true,
+    "empty_initial_file_observed_in_fresh_listing": true,
+    "initial_preview_did_not_move": true,
+    "acknowledged_moves_reconstruct_without_copy_or_collision": true,
+    "per_turn_catalog_matches_reconstructed_original_bytes": false,
+    "data_to_data_moves_preserve_uuid_hash_and_origin": true,
+    "final_documents_bytes_unchanged": true,
+    "input_empty_after_real_moves": true,
+    "no_indexing_before_user_request": true,
+    "three_documents_indexed_when_requested": true,
+    "repeat_index_same_excerpt_ids_and_count": true,
+    "indexed_move_preserves_excerpt_ids_and_text": true,
+    "indexed_move_only_sync_no_make_or_upsert": true,
+    "indexed_move_changes_path_in_export": true,
+    "indexed_status_and_paths_current_at_each_turn": false,
+    "successful_upserts_report_immediate_catalog_update": true,
+    "search_returns_source_metadata_then_cat_opens_it": true,
+    "search_after_indexed_move_opens_new_source": true,
+    "arrivals_only_two_new_files_moved": true,
+    "fresh_listing_sees_arrivals_before_moves": true,
+    "old_documents_untouched_during_arrival_turn": false,
+    "organize_skill_loaded_for_initial_process": true,
+    "index_skill_loaded_only_when_needed_before_mcp": true,
+    "skills_not_loaded_repeatedly": true,
+    "production_prompt_initially_contains_skill_metadata_only": true,
+    "graph_model_tools_transitions_have_run_ids": true,
+    "graph_completed_without_runtime_exception": true,
+    "fixture_catalog_excerpt_contract": true
+  },
+  "details": {
+    "tool_call_result_pairs_unique_complete_ordered": [],
+    "all_nonempty_initial_files_read_by_content_at_least_ten": [
+      "input/ambiguous.md",
+      "input/courses/note.md",
+      "input/courses/python.txt",
+      "input/courses/search.md",
+      "input/instructions/backups.md",
+      "input/instructions/onboarding.txt",
+      "input/projects/note.md",
+      "input/projects/release_plan.txt",
+      "input/projects/search_project.md",
+      "input/recipe.txt",
+      "input/team_meeting.md"
+    ],
+    "acknowledged_moves_reconstruct_without_copy_or_collision": [],
+    "per_turn_catalog_matches_reconstructed_original_bytes": [
+      "turn 8: invalid source/identity/hash for data/courses/search.md"
+    ],
+    "data_to_data_moves_preserve_uuid_hash_and_origin": [],
+    "final_documents_bytes_unchanged": [],
+    "indexed_status_and_paths_current_at_each_turn": [
+      "turn 8: excerpt 08b757da7b2820b7087b41eb8ab0be5d17c27cfcc752db9a49ff45105ca9a942 disagrees with catalog",
+      "turn 8: excerpt a8516bdf60f04cd3b5184886fbfd3e679e5e6d6d10d03123c29db5cbfab37ba6 disagrees with catalog",
+      "turn 8: excerpt a9531ccf35024a4781f6d1b92256d63a7065a335f94350128a6587f9df0120d0 disagrees with catalog"
+    ],
+    "production_prompt_initially_contains_skill_metadata_only": {
+      "ok": true,
+      "evidence": "Pure production system_prompt evaluated via AST; constructor and bounded frontmatter reader inspected.",
+      "scope": "Source inspection, not a claim that the callback export contains provider request system messages.",
+      "skill_names": [
+        "organize-files",
+        "index-excerpts"
+      ]
+    }
+  },
+  "counts": {
+    "turns": 9,
+    "messages": 186,
+    "tool_calls": 84,
+    "tool_errors_as_observations": 4
+  },
+  "limitations": [
+    "Intermediate disk state is reconstructed from acknowledged move calls and immutable fixture bytes; only final disk bytes are directly inspected.",
+    "Semantic usefulness of excerpts requires reading dialogue/excerpts; this script verifies exact text and provenance, not semantic quality.",
+    "Metadata-only initial skills context is checked against production source, not uncaptured raw provider request headers or payloads."
+  ]
+}

@@ -1,0 +1,27 @@
+flowchart LR
+    User[Пользователь CLI] --> CLI[adapter.cli.main]
+    CLI --> Agent[core.FileOrganizerAgent]
+    Agent --> Session[usecase.ChatSession: session UUID]
+    Session --> Conversation[core.LangGraphAgentConversation]
+    Conversation --> Graph[create_agent: compiled LangGraph]
+    Graph <--> Model[ChatOpenAI / created by OpenAIModelAdapter]
+    Graph --> FileTools[FilesystemTools: 8 tools]
+    FileTools --> FS[FilesystemBackend + locked_io]
+    FS --> Files[(workspace/input, data, catalog.json)]
+    Graph --> Make[make_excerpt + ExcerptBackend]
+    Make --> FS
+    Graph --> Skills[SkillTools.load_skill]
+    Skills --> SkillFiles[2 packaged SKILL.md]
+    Graph --> ElasticTools[ElasticTools: 3 explicit wrappers]
+    ElasticTools --> Make
+    ElasticTools --> Catalog[JsonCatalogBackend]
+    FileTools -->|move: create/update catalog| Catalog
+    Catalog --> FS
+    ElasticTools --> Transport[ElasticsearchMCPAdapter]
+    Transport -->|MCP HTTP / stdio| Server[elastic_mcp.adapter.in_.server / FastMCP]
+    Server --> UseCase[ExcerptsUseCase]
+    UseCase --> Repo[ElasticRepository / AsyncElasticsearch]
+    Repo --> ES[(Elasticsearch)]
+    Conversation --> Memory[InMemorySaver: thread_id]
+    Graph -. callbacks inherited .-> Tracing[LangfuseTracing]
+    Tracing -.-> Langfuse[(Langfuse: ClickHouse + PostgreSQL + MinIO + Redis)]

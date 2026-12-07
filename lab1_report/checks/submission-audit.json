@@ -1,0 +1,8 @@
+{
+  "ok": true,
+  "forbidden_paths": [],
+  "known_secret_matches": [],
+  "document_byte_mismatches": [],
+  "scope": "Exact values of configured environment secrets; not a general DLP guarantee.",
+  "checked_at": "2026-12-07T17:43:23.572671+00:00"
+}

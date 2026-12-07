@@ -1,0 +1,49 @@
+digraph Components {
+  rankdir=LR;
+  graph [fontname="Arial",bgcolor="white",nodesep=0.25,ranksep=0.45];
+  node [shape=box,fontname="Arial",fontsize=11,style="rounded,filled",fillcolor="#f3f0ff"];
+  edge [fontname="Arial",fontsize=10,color="#555566"];
+  subgraph cluster_agent {
+    label="file_organizer";
+    color="#b7a3e8";
+    cli [label="CLI"];
+    agent [label="FileOrganizerAgent"];
+    session [label="ChatSession\nthread / session ID"];
+    conv [label="LangGraphAgentConversation\ncreate_agent + InMemorySaver"];
+    llm [label="ChatOpenAI\ncreated by OpenAIModelAdapter"];
+    fs [label="FilesystemTools\nFilesystemBackend"];
+    excerpt [label="make_excerpt\nExcerptBackend"];
+    skills [label="SkillTools\n2 packaged skills"];
+    elastic [label="ElasticTools\nexplicit wrappers"];
+    catalog [label="JsonCatalogBackend"];
+    mcp [label="ElasticsearchMCPAdapter"];
+    tracing [label="LangfuseTracing\ncallback"];
+  }
+  subgraph cluster_server {
+    label="elastic_mcp";
+    color="#a3c8e8";
+    server [label="FastMCP server"];
+    usecase [label="ExcerptsUseCase"];
+    repo [label="ElasticRepository\nAsyncElasticsearch"];
+  }
+  disk [label="workspace/input\nworkspace/data\ncatalog.json",shape=cylinder,fillcolor="#eaf4e5"];
+  es [label="Elasticsearch",shape=cylinder,fillcolor="#eaf4e5"];
+  langfuse [label="Langfuse\nClickHouse / PostgreSQL\nMinIO / Redis",shape=cylinder,fillcolor="#eaf4e5"];
+  cli -> agent -> session -> conv;
+  conv -> llm [dir=both];
+  conv -> fs;
+  conv -> skills;
+  conv -> excerpt;
+  conv -> elastic;
+  excerpt -> fs;
+  fs -> disk;
+  fs -> catalog [label="move: catalog"];
+  elastic -> catalog;
+  catalog -> disk;
+  elastic -> excerpt;
+  elastic -> mcp;
+  mcp -> server [label="MCP / HTTP / stdio"];
+  server -> usecase -> repo -> es;
+  conv -> tracing [style=dashed];
+  tracing -> langfuse [style=dashed];
+}

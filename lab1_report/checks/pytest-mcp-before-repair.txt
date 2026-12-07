@@ -1,0 +1,562 @@
+﻿..........FFFF...F.FFFFF...                                              [100%]
+================================== FAILURES ===================================
+___________ test_id_is_stable_across_moves_but_changes_with_version ___________
+
+    def test_id_is_stable_across_moves_but_changes_with_version():
+        doc = document()
+>       assert records(doc) == records(doc)
+               ^^^^^^^^^^^^
+
+elastic-mcp\tests\test_excerpts.py:58: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+elastic-mcp\tests\test_excerpts.py:21: in records
+    return {e.excerpt_id: e.model_dump(mode="json") for e in request.from_dto(INDEXED_AT)}
+                                                             ^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = UpsertExcerptsRequest(document_id='ebc04127-4e2f-4dbc-8c61-d8677949f67b', current_path='data/courses/a.md', title='Инд...b72f453533a656b2e785f04e66', excerpts=[ExcerptCoreView(start_line=1, end_line=2, text='Индекс\r\nBM25\n', summary='')])
+item = 'from_dto'
+
+    def __getattr__(self, item: str) -> Any:
+        private_attributes = object.__getattribute__(self, '__private_attributes__')
+        if item in private_attributes:
+            attribute = private_attributes[item]
+            if hasattr(attribute, '__get__'):
+                return attribute.__get__(self, type(self))  # type: ignore
+    
+            try:
+                # Note: self.__pydantic_private__ cannot be None if self.__private_attributes__ has items
+                return self.__pydantic_private__[item]  # type: ignore
+            except KeyError as exc:
+                raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}') from exc
+        else:
+            # `__pydantic_extra__` can fail to be set if the model is not yet fully initialized.
+            # See `BaseModel.__repr_args__` for more details
+            try:
+                pydantic_extra = object.__getattribute__(self, '__pydantic_extra__')
+            except AttributeError:
+                pydantic_extra = None
+    
+            if pydantic_extra and item in pydantic_extra:
+                return pydantic_extra[item]
+            else:
+                if hasattr(self.__class__, item):
+                    return super().__getattribute__(item)  # Raises AttributeError if appropriate
+                else:
+                    # this is the current error
+>                   raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}')
+E                   AttributeError: 'UpsertExcerptsRequest' object has no attribute 'from_dto'. Did you mean: 'from_orm'?
+
+.venv\Lib\site-packages\pydantic\main.py:1110: AttributeError
+__________ test_rest_upsert_checks_bulk_then_removes_old_selections ___________
+
+    async def test_rest_upsert_checks_bulk_then_removes_old_selections():
+        requests = []
+    
+        def handle(request):
+            requests.append(request)
+            if request.url.path.endswith("_bulk"):
+                return httpx.Response(
+                    200, json={"errors": False, "items": [{"index": {"status": 200}}]}
+                )
+            if request.method == "PUT":
+                return httpx.Response(200, json={"acknowledged": True})
+            return httpx.Response(200, json={"failures": [], "version_conflicts": 0})
+    
+        repo = repository(handle)
+        doc = document()
+>       first = await repo.upsert(doc.from_dto(INDEXED_AT))
+                                  ^^^^^^^^^^^^
+
+elastic-mcp\tests\test_excerpts.py:89: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = UpsertExcerptsRequest(document_id='025b4c9d-90ad-43d7-8635-6b2425781520', current_path='data/courses/a.md', title='Инд...b72f453533a656b2e785f04e66', excerpts=[ExcerptCoreView(start_line=1, end_line=2, text='Индекс\r\nBM25\n', summary='')])
+item = 'from_dto'
+
+    def __getattr__(self, item: str) -> Any:
+        private_attributes = object.__getattribute__(self, '__private_attributes__')
+        if item in private_attributes:
+            attribute = private_attributes[item]
+            if hasattr(attribute, '__get__'):
+                return attribute.__get__(self, type(self))  # type: ignore
+    
+            try:
+                # Note: self.__pydantic_private__ cannot be None if self.__private_attributes__ has items
+                return self.__pydantic_private__[item]  # type: ignore
+            except KeyError as exc:
+                raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}') from exc
+        else:
+            # `__pydantic_extra__` can fail to be set if the model is not yet fully initialized.
+            # See `BaseModel.__repr_args__` for more details
+            try:
+                pydantic_extra = object.__getattribute__(self, '__pydantic_extra__')
+            except AttributeError:
+                pydantic_extra = None
+    
+            if pydantic_extra and item in pydantic_extra:
+                return pydantic_extra[item]
+            else:
+                if hasattr(self.__class__, item):
+                    return super().__getattribute__(item)  # Raises AttributeError if appropriate
+                else:
+                    # this is the current error
+>                   raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}')
+E                   AttributeError: 'UpsertExcerptsRequest' object has no attribute 'from_dto'. Did you mean: 'from_orm'?
+
+.venv\Lib\site-packages\pydantic\main.py:1110: AttributeError
+_______ test_partial_bulk_failure_is_error_and_never_deletes[response0] _______
+
+response = {'errors': True, 'items': [{'index': {'status': 429}}]}
+
+    @pytest.mark.parametrize(
+        "response",
+        [
+            {"errors": True, "items": [{"index": {"status": 429}}]},
+            {"errors": False, "items": [{"index": {"status": 500}}]},
+        ],
+    )
+    async def test_partial_bulk_failure_is_error_and_never_deletes(response):
+        requests = []
+    
+        def handle(request):
+            requests.append(request)
+            return httpx.Response(200, json=response if request.url.path.endswith("_bulk") else {})
+    
+        repo = repository(handle)
+        with pytest.raises(StorageError):
+>           await repo.upsert(document().from_dto(INDEXED_AT))
+                              ^^^^^^^^^^^^^^^^^^^
+
+elastic-mcp\tests\test_excerpts.py:124: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = UpsertExcerptsRequest(document_id='cd712678-b3cc-4bed-84b0-5289fc2f4616', current_path='data/courses/a.md', title='Инд...b72f453533a656b2e785f04e66', excerpts=[ExcerptCoreView(start_line=1, end_line=2, text='Индекс\r\nBM25\n', summary='')])
+item = 'from_dto'
+
+    def __getattr__(self, item: str) -> Any:
+        private_attributes = object.__getattribute__(self, '__private_attributes__')
+        if item in private_attributes:
+            attribute = private_attributes[item]
+            if hasattr(attribute, '__get__'):
+                return attribute.__get__(self, type(self))  # type: ignore
+    
+            try:
+                # Note: self.__pydantic_private__ cannot be None if self.__private_attributes__ has items
+                return self.__pydantic_private__[item]  # type: ignore
+            except KeyError as exc:
+                raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}') from exc
+        else:
+            # `__pydantic_extra__` can fail to be set if the model is not yet fully initialized.
+            # See `BaseModel.__repr_args__` for more details
+            try:
+                pydantic_extra = object.__getattribute__(self, '__pydantic_extra__')
+            except AttributeError:
+                pydantic_extra = None
+    
+            if pydantic_extra and item in pydantic_extra:
+                return pydantic_extra[item]
+            else:
+                if hasattr(self.__class__, item):
+                    return super().__getattribute__(item)  # Raises AttributeError if appropriate
+                else:
+                    # this is the current error
+>                   raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}')
+E                   AttributeError: 'UpsertExcerptsRequest' object has no attribute 'from_dto'. Did you mean: 'from_orm'?
+
+.venv\Lib\site-packages\pydantic\main.py:1110: AttributeError
+_______ test_partial_bulk_failure_is_error_and_never_deletes[response1] _______
+
+response = {'errors': False, 'items': [{'index': {'status': 500}}]}
+
+    @pytest.mark.parametrize(
+        "response",
+        [
+            {"errors": True, "items": [{"index": {"status": 429}}]},
+            {"errors": False, "items": [{"index": {"status": 500}}]},
+        ],
+    )
+    async def test_partial_bulk_failure_is_error_and_never_deletes(response):
+        requests = []
+    
+        def handle(request):
+            requests.append(request)
+            return httpx.Response(200, json=response if request.url.path.endswith("_bulk") else {})
+    
+        repo = repository(handle)
+        with pytest.raises(StorageError):
+>           await repo.upsert(document().from_dto(INDEXED_AT))
+                              ^^^^^^^^^^^^^^^^^^^
+
+elastic-mcp\tests\test_excerpts.py:124: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = UpsertExcerptsRequest(document_id='637fc20e-39d9-4083-8149-291dc6d0833e', current_path='data/courses/a.md', title='Инд...b72f453533a656b2e785f04e66', excerpts=[ExcerptCoreView(start_line=1, end_line=2, text='Индекс\r\nBM25\n', summary='')])
+item = 'from_dto'
+
+    def __getattr__(self, item: str) -> Any:
+        private_attributes = object.__getattribute__(self, '__private_attributes__')
+        if item in private_attributes:
+            attribute = private_attributes[item]
+            if hasattr(attribute, '__get__'):
+                return attribute.__get__(self, type(self))  # type: ignore
+    
+            try:
+                # Note: self.__pydantic_private__ cannot be None if self.__private_attributes__ has items
+                return self.__pydantic_private__[item]  # type: ignore
+            except KeyError as exc:
+                raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}') from exc
+        else:
+            # `__pydantic_extra__` can fail to be set if the model is not yet fully initialized.
+            # See `BaseModel.__repr_args__` for more details
+            try:
+                pydantic_extra = object.__getattribute__(self, '__pydantic_extra__')
+            except AttributeError:
+                pydantic_extra = None
+    
+            if pydantic_extra and item in pydantic_extra:
+                return pydantic_extra[item]
+            else:
+                if hasattr(self.__class__, item):
+                    return super().__getattribute__(item)  # Raises AttributeError if appropriate
+                else:
+                    # this is the current error
+>                   raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}')
+E                   AttributeError: 'UpsertExcerptsRequest' object has no attribute 'from_dto'. Did you mean: 'from_orm'?
+
+.venv\Lib\site-packages\pydantic\main.py:1110: AttributeError
+_________________ test_search_budget_does_not_cut_exact_text __________________
+
+    async def test_search_budget_does_not_cut_exact_text():
+        doc = document()
+>       source = next(iter(records(doc).values()))
+                           ^^^^^^^^^^^^
+
+elastic-mcp\tests\test_excerpts.py:157: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+elastic-mcp\tests\test_excerpts.py:21: in records
+    return {e.excerpt_id: e.model_dump(mode="json") for e in request.from_dto(INDEXED_AT)}
+                                                             ^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = UpsertExcerptsRequest(document_id='9b55ed43-ab39-4c13-8e40-e3693b8f223c', current_path='data/courses/a.md', title='Инд...b72f453533a656b2e785f04e66', excerpts=[ExcerptCoreView(start_line=1, end_line=2, text='Индекс\r\nBM25\n', summary='')])
+item = 'from_dto'
+
+    def __getattr__(self, item: str) -> Any:
+        private_attributes = object.__getattribute__(self, '__private_attributes__')
+        if item in private_attributes:
+            attribute = private_attributes[item]
+            if hasattr(attribute, '__get__'):
+                return attribute.__get__(self, type(self))  # type: ignore
+    
+            try:
+                # Note: self.__pydantic_private__ cannot be None if self.__private_attributes__ has items
+                return self.__pydantic_private__[item]  # type: ignore
+            except KeyError as exc:
+                raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}') from exc
+        else:
+            # `__pydantic_extra__` can fail to be set if the model is not yet fully initialized.
+            # See `BaseModel.__repr_args__` for more details
+            try:
+                pydantic_extra = object.__getattribute__(self, '__pydantic_extra__')
+            except AttributeError:
+                pydantic_extra = None
+    
+            if pydantic_extra and item in pydantic_extra:
+                return pydantic_extra[item]
+            else:
+                if hasattr(self.__class__, item):
+                    return super().__getattribute__(item)  # Raises AttributeError if appropriate
+                else:
+                    # this is the current error
+>                   raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}')
+E                   AttributeError: 'UpsertExcerptsRequest' object has no attribute 'from_dto'. Did you mean: 'from_orm'?
+
+.venv\Lib\site-packages\pydantic\main.py:1110: AttributeError
+____________ test_mcp_handler_converts_request_to_domain_entities _____________
+
+    async def test_mcp_handler_converts_request_to_domain_entities():
+        received = []
+    
+        class CapturingRepository:
+            async def upsert(self, excerpts):
+                received.extend(excerpts)
+                return {"count": len(excerpts)}
+    
+        request = document()
+        server = create_server(ExcerptsUseCase(CapturingRepository()))
+        await server.call_tool("upsert_excerpts", {"document": request.model_dump()})
+        assert len(received) == 1 and isinstance(received[0], Excerpt)
+        excerpt = received[0]
+        assert excerpt.document_id == request.document_id
+        assert excerpt.text == request.excerpts[0].text
+        assert excerpt.content_hash == request.content_hash
+        assert excerpt.indexed_at.utcoffset().total_seconds() == 0
+>       assert excerpt.excerpt_id in records(request)
+                                     ^^^^^^^^^^^^^^^^
+
+elastic-mcp\tests\test_excerpts.py:211: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+elastic-mcp\tests\test_excerpts.py:21: in records
+    return {e.excerpt_id: e.model_dump(mode="json") for e in request.from_dto(INDEXED_AT)}
+                                                             ^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = UpsertExcerptsRequest(document_id='054d99fe-16a6-4e45-8330-bd23108f3275', current_path='data/courses/a.md', title='Инд...b72f453533a656b2e785f04e66', excerpts=[ExcerptCoreView(start_line=1, end_line=2, text='Индекс\r\nBM25\n', summary='')])
+item = 'from_dto'
+
+    def __getattr__(self, item: str) -> Any:
+        private_attributes = object.__getattribute__(self, '__private_attributes__')
+        if item in private_attributes:
+            attribute = private_attributes[item]
+            if hasattr(attribute, '__get__'):
+                return attribute.__get__(self, type(self))  # type: ignore
+    
+            try:
+                # Note: self.__pydantic_private__ cannot be None if self.__private_attributes__ has items
+                return self.__pydantic_private__[item]  # type: ignore
+            except KeyError as exc:
+                raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}') from exc
+        else:
+            # `__pydantic_extra__` can fail to be set if the model is not yet fully initialized.
+            # See `BaseModel.__repr_args__` for more details
+            try:
+                pydantic_extra = object.__getattribute__(self, '__pydantic_extra__')
+            except AttributeError:
+                pydantic_extra = None
+    
+            if pydantic_extra and item in pydantic_extra:
+                return pydantic_extra[item]
+            else:
+                if hasattr(self.__class__, item):
+                    return super().__getattribute__(item)  # Raises AttributeError if appropriate
+                else:
+                    # this is the current error
+>                   raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}')
+E                   AttributeError: 'UpsertExcerptsRequest' object has no attribute 'from_dto'. Did you mean: 'from_orm'?
+
+.venv\Lib\site-packages\pydantic\main.py:1110: AttributeError
+________ test_invalid_domain_batch_never_reaches_elasticsearch[empty] _________
+
+kind = 'empty'
+
+    @pytest.mark.parametrize("kind", ["empty", "different_document", "different_version", "duplicate"])
+    async def test_invalid_domain_batch_never_reaches_elasticsearch(kind):
+        requests = []
+    
+        def handle(request):
+            requests.append(request)
+            raise AssertionError("Invalid batch reached Elasticsearch")
+    
+        repo = repository(handle)
+>       entities = document().from_dto(INDEXED_AT)
+                   ^^^^^^^^^^^^^^^^^^^
+
+elastic-mcp\tests\test_excerpts.py:223: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = UpsertExcerptsRequest(document_id='9cf90a16-8734-4fe5-8f1b-6fce8bd39b23', current_path='data/courses/a.md', title='Инд...b72f453533a656b2e785f04e66', excerpts=[ExcerptCoreView(start_line=1, end_line=2, text='Индекс\r\nBM25\n', summary='')])
+item = 'from_dto'
+
+    def __getattr__(self, item: str) -> Any:
+        private_attributes = object.__getattribute__(self, '__private_attributes__')
+        if item in private_attributes:
+            attribute = private_attributes[item]
+            if hasattr(attribute, '__get__'):
+                return attribute.__get__(self, type(self))  # type: ignore
+    
+            try:
+                # Note: self.__pydantic_private__ cannot be None if self.__private_attributes__ has items
+                return self.__pydantic_private__[item]  # type: ignore
+            except KeyError as exc:
+                raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}') from exc
+        else:
+            # `__pydantic_extra__` can fail to be set if the model is not yet fully initialized.
+            # See `BaseModel.__repr_args__` for more details
+            try:
+                pydantic_extra = object.__getattribute__(self, '__pydantic_extra__')
+            except AttributeError:
+                pydantic_extra = None
+    
+            if pydantic_extra and item in pydantic_extra:
+                return pydantic_extra[item]
+            else:
+                if hasattr(self.__class__, item):
+                    return super().__getattribute__(item)  # Raises AttributeError if appropriate
+                else:
+                    # this is the current error
+>                   raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}')
+E                   AttributeError: 'UpsertExcerptsRequest' object has no attribute 'from_dto'. Did you mean: 'from_orm'?
+
+.venv\Lib\site-packages\pydantic\main.py:1110: AttributeError
+__ test_invalid_domain_batch_never_reaches_elasticsearch[different_document] __
+
+kind = 'different_document'
+
+    @pytest.mark.parametrize("kind", ["empty", "different_document", "different_version", "duplicate"])
+    async def test_invalid_domain_batch_never_reaches_elasticsearch(kind):
+        requests = []
+    
+        def handle(request):
+            requests.append(request)
+            raise AssertionError("Invalid batch reached Elasticsearch")
+    
+        repo = repository(handle)
+>       entities = document().from_dto(INDEXED_AT)
+                   ^^^^^^^^^^^^^^^^^^^
+
+elastic-mcp\tests\test_excerpts.py:223: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = UpsertExcerptsRequest(document_id='d3089702-fa77-426d-8513-b0debd31904f', current_path='data/courses/a.md', title='Инд...b72f453533a656b2e785f04e66', excerpts=[ExcerptCoreView(start_line=1, end_line=2, text='Индекс\r\nBM25\n', summary='')])
+item = 'from_dto'
+
+    def __getattr__(self, item: str) -> Any:
+        private_attributes = object.__getattribute__(self, '__private_attributes__')
+        if item in private_attributes:
+            attribute = private_attributes[item]
+            if hasattr(attribute, '__get__'):
+                return attribute.__get__(self, type(self))  # type: ignore
+    
+            try:
+                # Note: self.__pydantic_private__ cannot be None if self.__private_attributes__ has items
+                return self.__pydantic_private__[item]  # type: ignore
+            except KeyError as exc:
+                raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}') from exc
+        else:
+            # `__pydantic_extra__` can fail to be set if the model is not yet fully initialized.
+            # See `BaseModel.__repr_args__` for more details
+            try:
+                pydantic_extra = object.__getattribute__(self, '__pydantic_extra__')
+            except AttributeError:
+                pydantic_extra = None
+    
+            if pydantic_extra and item in pydantic_extra:
+                return pydantic_extra[item]
+            else:
+                if hasattr(self.__class__, item):
+                    return super().__getattribute__(item)  # Raises AttributeError if appropriate
+                else:
+                    # this is the current error
+>                   raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}')
+E                   AttributeError: 'UpsertExcerptsRequest' object has no attribute 'from_dto'. Did you mean: 'from_orm'?
+
+.venv\Lib\site-packages\pydantic\main.py:1110: AttributeError
+__ test_invalid_domain_batch_never_reaches_elasticsearch[different_version] ___
+
+kind = 'different_version'
+
+    @pytest.mark.parametrize("kind", ["empty", "different_document", "different_version", "duplicate"])
+    async def test_invalid_domain_batch_never_reaches_elasticsearch(kind):
+        requests = []
+    
+        def handle(request):
+            requests.append(request)
+            raise AssertionError("Invalid batch reached Elasticsearch")
+    
+        repo = repository(handle)
+>       entities = document().from_dto(INDEXED_AT)
+                   ^^^^^^^^^^^^^^^^^^^
+
+elastic-mcp\tests\test_excerpts.py:223: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = UpsertExcerptsRequest(document_id='1e94d094-ba05-4f2b-a25f-b960e90f7972', current_path='data/courses/a.md', title='Инд...b72f453533a656b2e785f04e66', excerpts=[ExcerptCoreView(start_line=1, end_line=2, text='Индекс\r\nBM25\n', summary='')])
+item = 'from_dto'
+
+    def __getattr__(self, item: str) -> Any:
+        private_attributes = object.__getattribute__(self, '__private_attributes__')
+        if item in private_attributes:
+            attribute = private_attributes[item]
+            if hasattr(attribute, '__get__'):
+                return attribute.__get__(self, type(self))  # type: ignore
+    
+            try:
+                # Note: self.__pydantic_private__ cannot be None if self.__private_attributes__ has items
+                return self.__pydantic_private__[item]  # type: ignore
+            except KeyError as exc:
+                raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}') from exc
+        else:
+            # `__pydantic_extra__` can fail to be set if the model is not yet fully initialized.
+            # See `BaseModel.__repr_args__` for more details
+            try:
+                pydantic_extra = object.__getattribute__(self, '__pydantic_extra__')
+            except AttributeError:
+                pydantic_extra = None
+    
+            if pydantic_extra and item in pydantic_extra:
+                return pydantic_extra[item]
+            else:
+                if hasattr(self.__class__, item):
+                    return super().__getattribute__(item)  # Raises AttributeError if appropriate
+                else:
+                    # this is the current error
+>                   raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}')
+E                   AttributeError: 'UpsertExcerptsRequest' object has no attribute 'from_dto'. Did you mean: 'from_orm'?
+
+.venv\Lib\site-packages\pydantic\main.py:1110: AttributeError
+______ test_invalid_domain_batch_never_reaches_elasticsearch[duplicate] _______
+
+kind = 'duplicate'
+
+    @pytest.mark.parametrize("kind", ["empty", "different_document", "different_version", "duplicate"])
+    async def test_invalid_domain_batch_never_reaches_elasticsearch(kind):
+        requests = []
+    
+        def handle(request):
+            requests.append(request)
+            raise AssertionError("Invalid batch reached Elasticsearch")
+    
+        repo = repository(handle)
+>       entities = document().from_dto(INDEXED_AT)
+                   ^^^^^^^^^^^^^^^^^^^
+
+elastic-mcp\tests\test_excerpts.py:223: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = UpsertExcerptsRequest(document_id='9f025eca-7d8d-497d-ae7c-82cefcd46e7b', current_path='data/courses/a.md', title='Инд...b72f453533a656b2e785f04e66', excerpts=[ExcerptCoreView(start_line=1, end_line=2, text='Индекс\r\nBM25\n', summary='')])
+item = 'from_dto'
+
+    def __getattr__(self, item: str) -> Any:
+        private_attributes = object.__getattribute__(self, '__private_attributes__')
+        if item in private_attributes:
+            attribute = private_attributes[item]
+            if hasattr(attribute, '__get__'):
+                return attribute.__get__(self, type(self))  # type: ignore
+    
+            try:
+                # Note: self.__pydantic_private__ cannot be None if self.__private_attributes__ has items
+                return self.__pydantic_private__[item]  # type: ignore
+            except KeyError as exc:
+                raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}') from exc
+        else:
+            # `__pydantic_extra__` can fail to be set if the model is not yet fully initialized.
+            # See `BaseModel.__repr_args__` for more details
+            try:
+                pydantic_extra = object.__getattribute__(self, '__pydantic_extra__')
+            except AttributeError:
+                pydantic_extra = None
+    
+            if pydantic_extra and item in pydantic_extra:
+                return pydantic_extra[item]
+            else:
+                if hasattr(self.__class__, item):
+                    return super().__getattribute__(item)  # Raises AttributeError if appropriate
+                else:
+                    # this is the current error
+>                   raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}')
+E                   AttributeError: 'UpsertExcerptsRequest' object has no attribute 'from_dto'. Did you mean: 'from_orm'?
+
+.venv\Lib\site-packages\pydantic\main.py:1110: AttributeError
+=========================== short test summary info ===========================
+FAILED elastic-mcp\tests\test_excerpts.py::test_id_is_stable_across_moves_but_changes_with_version
+FAILED elastic-mcp\tests\test_excerpts.py::test_rest_upsert_checks_bulk_then_removes_old_selections
+FAILED elastic-mcp\tests\test_excerpts.py::test_partial_bulk_failure_is_error_and_never_deletes[response0]
+FAILED elastic-mcp\tests\test_excerpts.py::test_partial_bulk_failure_is_error_and_never_deletes[response1]
+FAILED elastic-mcp\tests\test_excerpts.py::test_search_budget_does_not_cut_exact_text
+FAILED elastic-mcp\tests\test_excerpts.py::test_mcp_handler_converts_request_to_domain_entities
+FAILED elastic-mcp\tests\test_excerpts.py::test_invalid_domain_batch_never_reaches_elasticsearch[empty]
+FAILED elastic-mcp\tests\test_excerpts.py::test_invalid_domain_batch_never_reaches_elasticsearch[different_document]
+FAILED elastic-mcp\tests\test_excerpts.py::test_invalid_domain_batch_never_reaches_elasticsearch[different_version]
+FAILED elastic-mcp\tests\test_excerpts.py::test_invalid_domain_batch_never_reaches_elasticsearch[duplicate]
+10 failed, 17 passed in 1.70s

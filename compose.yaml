@@ -1,0 +1,212 @@
+name: excerpts
+x-langfuse-environment: &langfuse-environment
+  NEXTAUTH_URL: http://localhost:3000
+  DATABASE_URL: postgresql://langfuse:${LF_POSTGRES_PASSWORD:?Run setup_langfuse.py}@langfuse-postgres:5432/langfuse
+  SALT: ${LF_SALT:?Run setup_langfuse.py}
+  ENCRYPTION_KEY: ${LF_ENCRYPTION_KEY:?Run setup_langfuse.py}
+  TELEMETRY_ENABLED: "false"
+  CLICKHOUSE_MIGRATION_URL: clickhouse://langfuse-clickhouse:9000
+  CLICKHOUSE_URL: http://langfuse-clickhouse:8123
+  CLICKHOUSE_USER: langfuse
+  CLICKHOUSE_PASSWORD: ${LF_CLICKHOUSE_PASSWORD:?Run setup_langfuse.py}
+  CLICKHOUSE_CLUSTER_ENABLED: "false"
+  REDIS_HOST: langfuse-redis
+  REDIS_PORT: "6379"
+  REDIS_AUTH: ${LF_REDIS_PASSWORD:?Run setup_langfuse.py}
+  REDIS_TLS_ENABLED: "false"
+  LANGFUSE_S3_EVENT_UPLOAD_BUCKET: langfuse
+  LANGFUSE_S3_EVENT_UPLOAD_REGION: auto
+  LANGFUSE_S3_EVENT_UPLOAD_ACCESS_KEY_ID: langfuse
+  LANGFUSE_S3_EVENT_UPLOAD_SECRET_ACCESS_KEY: ${LF_MINIO_PASSWORD:?Run setup_langfuse.py}
+  LANGFUSE_S3_EVENT_UPLOAD_ENDPOINT: http://langfuse-minio:9000
+  LANGFUSE_S3_EVENT_UPLOAD_FORCE_PATH_STYLE: "true"
+  LANGFUSE_S3_EVENT_UPLOAD_PREFIX: events/
+  LANGFUSE_S3_MEDIA_UPLOAD_BUCKET: langfuse
+  LANGFUSE_S3_MEDIA_UPLOAD_REGION: auto
+  LANGFUSE_S3_MEDIA_UPLOAD_ACCESS_KEY_ID: langfuse
+  LANGFUSE_S3_MEDIA_UPLOAD_SECRET_ACCESS_KEY: ${LF_MINIO_PASSWORD:?Run setup_langfuse.py}
+  LANGFUSE_S3_MEDIA_UPLOAD_ENDPOINT: http://langfuse-minio:9000
+  LANGFUSE_S3_MEDIA_UPLOAD_FORCE_PATH_STYLE: "true"
+  LANGFUSE_S3_MEDIA_UPLOAD_PREFIX: media/
+services:
+  elasticsearch:
+    image: docker.elastic.co/elasticsearch/elasticsearch:9.2.0
+    environment:
+      discovery.type: single-node
+      xpack.security.enabled: "false"
+      ES_JAVA_OPTS: -Xms512m -Xmx512m
+    ports:
+      - "127.0.0.1:9200:9200"
+    volumes:
+      - elastic-data:/usr/share/elasticsearch/data
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS 'http://localhost:9200/_cluster/health?wait_for_status=yellow&timeout=5s' > /dev/null"]
+      interval: 10s
+      timeout: 7s
+      retries: 30
+      start_period: 30s
+    restart: unless-stopped
+  langfuse-web:
+    image: docker.langfuse.com/langfuse/langfuse:4.94.0
+    environment:
+      <<: *langfuse-environment
+      HOSTNAME: 0.0.0.0
+      NEXTAUTH_SECRET: ${LF_NEXTAUTH_SECRET:?Run setup_langfuse.py}
+      LANGFUSE_S3_MEDIA_UPLOAD_ENDPOINT: http://localhost:9090
+      LANGFUSE_S3_MEDIA_UPLOAD_INTERNAL_ENDPOINT: http://langfuse-minio:9000
+      LANGFUSE_INIT_ORG_ID: lab1-org
+      LANGFUSE_INIT_ORG_NAME: Lab1
+      LANGFUSE_INIT_PROJECT_ID: lab1-file-organizer
+      LANGFUSE_INIT_PROJECT_NAME: file-organizer
+      LANGFUSE_INIT_PROJECT_PUBLIC_KEY: ${LF_PROJECT_PUBLIC_KEY:?Run setup_langfuse.py}
+      LANGFUSE_INIT_PROJECT_SECRET_KEY: ${LF_PROJECT_SECRET_KEY:?Run setup_langfuse.py}
+      LANGFUSE_INIT_USER_EMAIL: ${LF_USER_EMAIL:?Run setup_langfuse.py}
+      LANGFUSE_INIT_USER_NAME: Student
+      LANGFUSE_INIT_USER_PASSWORD: ${LF_USER_PASSWORD:?Run setup_langfuse.py}
+    ports:
+      - "127.0.0.1:3000:3000"
+    depends_on: &langfuse-dependencies
+      langfuse-postgres:
+        condition: service_healthy
+      langfuse-clickhouse:
+        condition: service_healthy
+      langfuse-redis:
+        condition: service_healthy
+      langfuse-minio:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/api/public/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 10s
+      timeout: 5s
+      retries: 30
+      start_period: 90s
+    restart: unless-stopped
+  langfuse-worker:
+    image: docker.langfuse.com/langfuse/langfuse-worker:4.94.0
+    environment: *langfuse-environment
+    depends_on: *langfuse-dependencies
+    restart: unless-stopped
+  langfuse-postgres:
+    image: postgres:17.12-alpine3.24
+    environment:
+      POSTGRES_USER: langfuse
+      POSTGRES_DB: langfuse
+      POSTGRES_PASSWORD: ${LF_POSTGRES_PASSWORD:?Run setup_langfuse.py}
+    volumes:
+      - langfuse-postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "langfuse", "-d", "langfuse"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    restart: unless-stopped
+  langfuse-clickhouse:
+    image: clickhouse/clickhouse-server:26.3.62.3
+    user: "101:101"
+    environment:
+      CLICKHOUSE_DB: default
+      CLICKHOUSE_USER: langfuse
+      CLICKHOUSE_PASSWORD: ${LF_CLICKHOUSE_PASSWORD:?Run setup_langfuse.py}
+    volumes:
+      - langfuse-clickhouse-data:/var/lib/clickhouse
+      - langfuse-clickhouse-logs:/var/log/clickhouse-server
+    ulimits:
+      nofile:
+        soft: 262144
+        hard: 262144
+    healthcheck:
+      test: ["CMD", "wget", "--quiet", "--tries=1", "--spider", "http://127.0.0.1:8123/ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+      start_period: 10s
+    restart: unless-stopped
+  langfuse-redis:
+    image: redis:7.4.12-alpine
+    command: ["redis-server", "--requirepass", "${LF_REDIS_PASSWORD:?Run setup_langfuse.py}", "--maxmemory-policy", "noeviction", "--appendonly", "yes"]
+    environment:
+      REDISCLI_AUTH: ${LF_REDIS_PASSWORD:?Run setup_langfuse.py}
+    volumes:
+      - langfuse-redis-data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    restart: unless-stopped
+  langfuse-minio:
+    image: cgr.dev/chainguard/minio@sha256:b76ffa2ab2e8ce1e2616995370c6c512c8acca40643f3c4240be6b1a67ae504c
+    entrypoint: ["sh", "-c"]
+    command: ['mkdir -p /data/langfuse && exec minio server --address ":9000" --console-address ":9001" /data']
+    environment:
+      MINIO_ROOT_USER: langfuse
+      MINIO_ROOT_PASSWORD: ${LF_MINIO_PASSWORD:?Run setup_langfuse.py}
+    ports:
+      - "127.0.0.1:9090:9000"
+    volumes:
+      - langfuse-minio-data:/data
+    healthcheck:
+      test: ["CMD", "mc", "ready", "local"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+      start_period: 10s
+    restart: unless-stopped
+  mcp:
+    build:
+      context: .
+      dockerfile: elastic-mcp/Dockerfile
+    env_file:
+      - path: ./elastic-mcp/.env
+        required: false
+    environment:
+      ES_URL: http://elasticsearch:9200
+      MCP_HOST: 0.0.0.0
+      NO_PROXY: localhost,127.0.0.1,elasticsearch
+    ports:
+      - "127.0.0.1:8000:8000"
+    depends_on:
+      elasticsearch:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health', timeout=3)"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+    restart: unless-stopped
+  agent:
+    profiles: [cli]
+    build:
+      context: .
+      dockerfile: file_organizer/Dockerfile
+    env_file:
+      - path: ./file_organizer/.env
+        required: false
+    environment:
+      WORKSPACE_ROOT: /workspace
+      MCP_URL: http://mcp:8000/mcp
+      ELASTICSEARCH_ENABLED: "true"
+      LANGFUSE_ENABLED: ${LANGFUSE_ENABLED:-true}
+      LANGFUSE_BASE_URL: http://langfuse-web:3000
+      LANGFUSE_PUBLIC_KEY: ${LF_PROJECT_PUBLIC_KEY:?Run setup_langfuse.py}
+      LANGFUSE_SECRET_KEY: ${LF_PROJECT_SECRET_KEY:?Run setup_langfuse.py}
+      NO_PROXY: localhost,127.0.0.1,mcp,elasticsearch,langfuse-web
+    volumes:
+      - ./workspace:/workspace
+    stdin_open: true
+    tty: true
+    depends_on:
+      mcp:
+        condition: service_healthy
+      langfuse-web:
+        condition: service_healthy
+      langfuse-worker:
+        condition: service_started
+volumes:
+  elastic-data:
+    name: excerpts_elastic-data
+  langfuse-postgres-data:
+  langfuse-clickhouse-data:
+  langfuse-clickhouse-logs:
+  langfuse-redis-data:
+  langfuse-minio-data:
