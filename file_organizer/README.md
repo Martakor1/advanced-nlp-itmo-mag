@@ -90,6 +90,8 @@ flowchart LR
   model -->|итоговый ответ| finish([END])
 ```
 
+![Схема компонентов](../lab1_report/graphs/components.svg)
+
 Фактическая схема, экспортированная через `graph.get_graph().draw_mermaid()`,
 и разбор сохранённых трасс приведены в [материалах сдачи](../lab1_report/README.md).
 Вызовы tools и переходы выполняет LangGraph, цикл чтения консольного ввода
