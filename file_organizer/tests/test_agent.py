@@ -16,7 +16,6 @@ from pydantic import Field, PrivateAttr
 
 from file_organizer.adapter.tool.filesystem_backend.filesystem_backend import FilesystemBackend
 from file_organizer.adapter.tool.filesystem_tools import FilesystemTools
-from file_organizer.adapter.tool.web_fetcher_tool import WebFetcherTool
 from file_organizer.core.conversation_error import ConversationError
 from file_organizer.core.lang_graph_agent_conversation import LangGraphAgentConversation
 from file_organizer.usecase.chat import ChatSession
@@ -108,7 +107,7 @@ async def test_real_graph_moves_bytes_remembers_turn_and_sees_new_files(tmp_path
             AIMessage(content="В input появился meeting.txt."),
         ]
     )
-    toolkit = FilesystemTools(files, WebFetcherTool())
+    toolkit = FilesystemTools(files)
     conversation = LangGraphAgentConversation(model, toolkit.tools, elastic_enabled=False)
     session = ChatSession(conversation)
     session_id = session.session_id
@@ -162,7 +161,7 @@ async def test_turn_timeout_resets_memory_without_repeating_completed_move(tmp_p
         ],
         delays=[0, 1, 0],
     )
-    toolkit = FilesystemTools(files, WebFetcherTool())
+    toolkit = FilesystemTools(files)
     conversation = LangGraphAgentConversation(
         model,
         toolkit.tools,
@@ -197,7 +196,7 @@ async def test_recursion_limit_stops_tool_loop_and_resets_failed_session(tmp_pat
         responses=[call("ls", {"path": "input"}, "loop-list")],
         repeat_last=True,
     )
-    toolkit = FilesystemTools(files, WebFetcherTool())
+    toolkit = FilesystemTools(files)
     conversation = LangGraphAgentConversation(
         model, toolkit.tools, elastic_enabled=False, recursion_limit=4
     )
@@ -228,7 +227,7 @@ async def test_recursion_limit_stops_tool_loop_and_resets_failed_session(tmp_pat
 
 async def test_rebinding_tools_keeps_history_and_thread(tmp_path: Path):
     model = ScriptedChatModel(responses=[AIMessage(content="Первый"), AIMessage(content="Второй")])
-    toolkit = FilesystemTools(workspace(tmp_path), WebFetcherTool())
+    toolkit = FilesystemTools(workspace(tmp_path))
     conversation = LangGraphAgentConversation(model, toolkit.tools, elastic_enabled=False)
     session = ChatSession(conversation)
     thread = session.session_id

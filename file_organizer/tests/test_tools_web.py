@@ -28,14 +28,13 @@ def local_tools(tmp_path):
     (tmp_path / "input").mkdir()
     (tmp_path / "input" / "notes.md").write_text("First\nSecond\n", encoding="utf-8")
     files = FilesystemBackend(tmp_path)
-    web = WebFetcherTool(
-        transport=httpx.MockTransport(lambda request: httpx.Response(200, text="Page"))
-    )
-    return FilesystemTools(files, web)
+    return FilesystemTools(files)
 
 
 def test_exactly_eight_described_typed_tools(local_tools):
-    assert {tool.name for tool in local_tools.tools} == {
+    web = WebFetcherTool()
+    tools = [*local_tools.tools, web.tool]
+    assert {tool.name for tool in tools} == {
         "cat",
         "head",
         "tail",
@@ -45,7 +44,7 @@ def test_exactly_eight_described_typed_tools(local_tools):
         "move",
         "web_fetch",
     }
-    for tool in local_tools.tools:
+    for tool in tools:
         assert tool.description
         schema = tool.tool_call_schema.model_json_schema()
         assert schema["properties"]
@@ -53,7 +52,7 @@ def test_exactly_eight_described_typed_tools(local_tools):
         assert not {"backend", "files", "web", "max_output_chars"} & schema["properties"].keys()
         assert "self" not in schema["properties"]
         assert inspect.ismethod(tool.func)
-        assert tool.func.__self__ is local_tools
+        assert tool.func.__self__ is (web if tool.name == "web_fetch" else local_tools)
         assert tool.description.startswith(inspect.getdoc(tool.func).split("\n\n")[0])
         assert all(field.get("description") for field in schema["properties"].values())
 
@@ -63,8 +62,8 @@ def test_bound_tools_keep_different_workspaces_isolated(tmp_path):
     second_backend = FilesystemBackend(tmp_path / "second")
     first_backend.write_text("note.txt", "first collection", "overwrite")
     second_backend.write_text("note.txt", "second collection", "overwrite")
-    first = FilesystemTools(first_backend, WebFetcherTool())
-    second = FilesystemTools(second_backend, WebFetcherTool())
+    first = FilesystemTools(first_backend)
+    second = FilesystemTools(second_backend)
     assert invoke_tool(first, "cat", path="note.txt")["data"]["text"] == "first collection"
     assert invoke_tool(second, "cat", path="note.txt")["data"]["text"] == "second collection"
     assert invoke_tool(first, "cat", path="note.txt")["data"]["text"] == "first collection"
@@ -151,29 +150,27 @@ def test_web_redirect_text_and_metadata():
     "max_bytes, max_output_chars, expected_length",
     [(8, 50, 8), (50, 7, 7)],
 )
-def test_web_output_is_bounded(tmp_path, max_bytes, max_output_chars, expected_length):
+def test_web_output_is_bounded(max_bytes, max_output_chars, expected_length):
     fetcher = WebFetcherTool(
         max_bytes=max_bytes,
+        max_output_chars=max_output_chars,
         transport=httpx.MockTransport(lambda request: httpx.Response(200, text="x" * 100)),
     )
-    toolkit = FilesystemTools(
-        FilesystemBackend(tmp_path), fetcher, max_output_chars=max_output_chars
-    )
-    result = invoke_tool(toolkit, "web_fetch", url="https://example.test/page")
+    result = fetcher.tool.invoke({"url": "https://example.test/page"})
     assert result["ok"] is True
     assert len(result["data"]["text"]) == expected_length
     assert result["data"]["truncated"] is True
 
 
-def test_fetcher_keeps_http_body_and_tool_limits_unicode_output(tmp_path):
+def test_fetcher_keeps_http_body_and_tool_limits_unicode_output():
     text = "Я" * 13_000
     fetcher = WebFetcherTool(
+        max_output_chars=7,
         transport=httpx.MockTransport(lambda request: httpx.Response(200, text=text))
     )
     raw = fetcher.fetch("https://example.test/page")
     assert raw.data["text"] == text and not raw.data["truncated"]
-    toolkit = FilesystemTools(FilesystemBackend(tmp_path), fetcher, max_output_chars=7)
-    result = invoke_tool(toolkit, "web_fetch", url="https://example.test/page")
+    result = fetcher.tool.invoke({"url": "https://example.test/page"})
     assert result["data"]["text"] == "Я" * 7
     assert result["data"]["truncated"]
     assert result["data"]["status"] == 200

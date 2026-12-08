@@ -135,7 +135,7 @@ src/file_organizer/
         excerpt_backend.py # ExcerptBackend: точные строки и проверка версии файла
         excerpt_input.py # типизированный вход выбранной выдержки
         upsert_excerpts_document.py # типизированный вход document для записи
-      filesystem_tools.py # FilesystemTools: восемь методов, зарегистрированных как tools
+      filesystem_tools.py # FilesystemTools: семь файловых tools
       elastic_tools.py # ElasticTools: три явные обёртки над MCP
       skill_tools.py # SkillTools: каталог метаданных и загрузка полного SKILL.md
       web_fetcher_tool.py # WebFetcherTool: ограниченное HTTP-чтение
@@ -150,25 +150,23 @@ src/file_organizer/
 `core/file_organizer_agent.py` владеет конкретными адаптерами и инициализирует их.
 `ChatSession` управляет историей через `LangGraphAgentConversation`.
 Файловые/HTTP tools используют `FilesystemBackend` и `WebFetcherTool` напрямую.
-Папка `port` пока содержит только маркер пакета: отдельные интерфейсы портов
-в текущей версии не используются.
 `FilesystemBackend` возвращает исходный текст, метаданные и результаты I/O,
 а при ошибке поднимает `FilesystemError`. Он проверяет пути и symlink, размер файла,
 защищает оригиналы и выполняет запись/перемещение под общей блокировкой.
 В нём нет методов cat/head/tail/grep/ls и формирования `ToolResult`.
 В `FilesystemTools` публичные методы экземпляра `cat`, `head`, `tail`, `grep`,
-`ls`, `write`, `move`, `web_fetch` используют backend, HTTP-адаптер и лимиты из `self`.
+`ls`, `write` и `move` используют файловый backend и лимиты из `self`.
 Конструктор один раз регистрирует связанные методы через `tool(self.cat, parse_docstring=True)`
 и аналогичные вызовы для остальных методов.
 Docstring функции становится описанием инструмента, аннотации — схемой аргументов.
-Вспомогательные методы `_observe`, `_text_result`, `_iter_files`
-и `_handle_validation_error` находятся в том же классе и не предоставляются модели.
+Вспомогательные методы `_observe`, `_text_result` и `_iter_files`
+находятся в том же классе и не предоставляются модели.
 Лимиты выдачи передаются в tools,
 лимит размера файла — в backend. Блокировка группирует вызовы одного инструмента;
 она не откатывает уже выполненные изменения.
-`WebFetcherTool` отвечает за HTTP: URL, статус, перенаправления, MIME, таймаут
-и максимальный размер тела в байтах. Общую обрезку текста для LLM выполняет
-`FilesystemTools.web_fetch` через `MAX_OUTPUT_CHARS`; у fetcher отдельного символьного лимита нет.
+`WebFetcherTool` регистрирует `web_fetch` и обрабатывает HTTP-запрос.
+`WEB_MAX_BYTES` ограничивает размер тела ответа в байтах, а `MAX_OUTPUT_CHARS`
+ограничивает длину текста, возвращаемого модели.
 LLM-провайдер и Elasticsearch изолированы в адаптерах; управление агентом находится в `core`.
 
 `FileOrganizerAgent` хранит `file_system_backend`, `catalog_backend`, `toolkit`, `web`, `elastic`,
@@ -272,11 +270,11 @@ async def main():
 MCP-tools невозможно обнаружить заранее без обращения к серверу.
 Состояние файлов при этом читается заново при каждом вызове `ls`.
 
-Каждый файловый/HTTP инструмент связан со своим экземпляром `FilesystemTools`.
+Файловые инструменты связаны с экземпляром `FilesystemTools`, а `web_fetch` — с `WebFetcherTool`.
 `self` и backend не входят в схему LLM; разные экземпляры работают с разными workspace
 без глобальных переменных. Для `.invoke()`/`.ainvoke()` достаточно передать обычные
 аргументы, например `{"path": "input/note.md", "n": 2}` для head.
-Список `toolkit.tools` хранит инструменты, созданные напрямую через `tool(...)`.
+`toolkit.tools` и `web.tool` хранят инструменты, созданные напрямую через `tool(...)`.
 Схемы выводит LangChain; дополнительная генерация Pydantic-моделей не используется.
 Ошибки типов и отсутствующие обязательные аргументы возвращаются как наблюдения.
 Лишние поля обрабатываются по умолчанию LangChain (игнорируются).
@@ -332,7 +330,7 @@ MCP-tools невозможно обнаружить заранее без обр
 локальный Langfuse 4.94.0 и его хранилища. Для подготовки выполните из `lab1`:
 
 ```powershell
-uv run --frozen python scripts/setup_langfuse.py
+uv run --frozen python scripts/setup_langfuse_env_files.py
 docker compose up -d --build --wait --wait-timeout 300
 ```
 

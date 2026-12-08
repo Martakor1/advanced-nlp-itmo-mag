@@ -9,7 +9,6 @@ from tool_helpers import invoke_tool
 
 from file_organizer.adapter.tool.filesystem_backend.filesystem_backend import FilesystemBackend
 from file_organizer.adapter.tool.filesystem_tools import FilesystemTools
-from file_organizer.adapter.tool.web_fetcher_tool import WebFetcherTool
 from file_organizer.core.filesystem_error import FilesystemError
 from file_organizer.core.tool_result import ToolResult
 
@@ -65,7 +64,7 @@ def put(fs: FilesystemBackend, path: str, text: str) -> Path:
 
 
 def invoke(fs: FilesystemBackend, name: str, **arguments):
-    return invoke_tool(FilesystemTools(fs, WebFetcherTool()), name, **arguments)
+    return invoke_tool(FilesystemTools(fs), name, **arguments)
 
 
 def test_result_contract():
@@ -136,9 +135,7 @@ def test_fresh_stable_single_level_ls(fs):
     entries = invoke(fs, "ls", path="input")["data"]["entries"]
     assert [entry["name"] for entry in entries] == ["a", "B.txt", "z.txt"]
     assert entries[1]["size"] == 2
-    bounded = invoke_tool(
-        FilesystemTools(fs, WebFetcherTool(), max_list_entries=1), "ls", path="input"
-    )
+    bounded = invoke_tool(FilesystemTools(fs, max_list_entries=1), "ls", path="input")
     assert len(bounded["data"]["entries"]) == 1 and bounded["data"]["truncated"]
 
 
@@ -171,9 +168,9 @@ def test_grep_skips_invalid_utf8_and_large_files_in_folders(fs):
 def test_output_and_input_limits(fs):
     put(fs, "input/note.md", "needle\nneedle\n")
     assert fs.read_text("input/note.md") == "needle\nneedle\n"
-    assert invoke_tool(
-        FilesystemTools(fs, WebFetcherTool(), max_output_chars=8), "cat", path="input/note.md"
-    )["data"] == {
+    assert invoke_tool(FilesystemTools(fs, max_output_chars=8), "cat", path="input/note.md")[
+        "data"
+    ] == {
         "path": "input/note.md",
         "text": "needle\nn",
         "truncated": True,
@@ -181,7 +178,7 @@ def test_output_and_input_limits(fs):
         "line_count": 2,
     }
     grep = invoke_tool(
-        FilesystemTools(fs, WebFetcherTool(), max_output_chars=8),
+        FilesystemTools(fs, max_output_chars=8),
         "grep",
         pattern="needle",
         path="input/note.md",

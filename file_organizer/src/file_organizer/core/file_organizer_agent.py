@@ -140,11 +140,11 @@ class FileOrganizerAgent:
         self.web = WebFetcherTool(
             timeout_seconds=self.settings.web_timeout_seconds,
             max_bytes=self.settings.web_max_bytes,
+            max_output_chars=self.settings.max_output_chars,
         )
         self.catalog_backend = JsonCatalogBackend(self.file_system_backend)
         self.toolkit = FilesystemTools(
             self.file_system_backend,
-            self.web,
             max_output_chars=self.settings.max_output_chars,
             max_list_entries=self.settings.max_list_entries,
             catalog_backend=self.catalog_backend,
@@ -156,6 +156,7 @@ class FileOrganizerAgent:
         make_excerpt_tool.handle_validation_error = ElasticTools.handle_tool_validation_error
         self.local_tools = [
             *self.toolkit.tools,
+            self.web.tool,
             tool(self.generate_document_id_tool),
             make_excerpt_tool,
             *self.skill_toolkit.tools,

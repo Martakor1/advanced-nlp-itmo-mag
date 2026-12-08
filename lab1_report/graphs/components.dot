@@ -12,6 +12,7 @@ digraph Components {
     conv [label="LangGraphAgentConversation\ncreate_agent + InMemorySaver"];
     llm [label="ChatOpenAI\ncreated by OpenAIModelAdapter"];
     fs [label="FilesystemTools\nFilesystemBackend"];
+    web [label="WebFetcherTool\nweb_fetch"];
     excerpt [label="make_excerpt\nExcerptBackend"];
     skills [label="SkillTools\n2 packaged skills"];
     elastic [label="ElasticTools\nexplicit wrappers"];
@@ -32,6 +33,7 @@ digraph Components {
   cli -> agent -> session -> conv;
   conv -> llm [dir=both];
   conv -> fs;
+  conv -> web;
   conv -> skills;
   conv -> excerpt;
   conv -> elastic;

@@ -1,13 +1,17 @@
-"""HTTP transport with byte/time limits; tool output formatting lives in FilesystemTools."""
+"""Standalone LangChain tool for bounded HTTP reads."""
 
 from __future__ import annotations
 
 import time
 from dataclasses import replace
+from typing import Annotated, Any
 from urllib.parse import urlsplit
 
 import httpx
+from langchain.tools import tool
+from pydantic import Field
 
+from file_organizer.adapter.tool.validation_error import handle_pydantic_validation_error
 from file_organizer.core.tool_result import ToolResult
 
 
@@ -17,13 +21,35 @@ class WebFetcherTool:
         timeout_seconds: float = 15,
         max_bytes: int = 65_536,
         *,
+        max_output_chars: int = 12_000,
         transport: httpx.BaseTransport | None = None,
     ) -> None:
         if timeout_seconds <= 0 or max_bytes <= 0:
             raise ValueError("HTTP timeout and output limits must be positive.")
+        if type(max_output_chars) is not int or max_output_chars <= 0:
+            raise ValueError("Tool output limit must be a positive integer.")
         self.timeout_seconds = timeout_seconds
         self.max_bytes = max_bytes
+        self._max_output_chars = max_output_chars
         self._transport = transport
+        self.tool = tool(self.web_fetch, parse_docstring=True)
+        self.tool.handle_validation_error = handle_pydantic_validation_error
+
+    def web_fetch(
+        self, url: Annotated[str, Field(strict=True, min_length=1, max_length=8192)]
+    ) -> dict[str, Any]:
+        """Fetch a known text/HTML URL with timeout and size limits; return URLs, status and text.
+
+        Args:
+            url: Absolute HTTP(S) page URL without embedded credentials.
+        """
+        observation = self.fetch(url).to_dict()
+        data = observation["data"]
+        if data is not None and isinstance(data.get("text"), str):
+            text = data["text"]
+            data["text"] = text[: self._max_output_chars]
+            data["truncated"] = data.get("truncated", False) or len(text) > self._max_output_chars
+        return observation
 
     @staticmethod
     def _invalid_url(url: str) -> str | None:

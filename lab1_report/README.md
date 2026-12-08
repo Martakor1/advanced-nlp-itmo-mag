@@ -45,6 +45,8 @@ Skill организации загружен перед переносами в
 Все команды выполняются из `lab1` после установки зависимостей по основному README.
 Для полной демонстрации нужны работающий Elasticsearch и ключ LLM в `.env` агента.
 Langfuse включается настройками агента; текущий прогон использует локальный сервер.
+При первом запуске подготовьте файлы `.env` на хосте командой
+`uv run --frozen python scripts/setup_langfuse_env_files.py` перед запуском Compose.
 
 ```powershell
 docker compose up -d --build --wait --wait-timeout 300

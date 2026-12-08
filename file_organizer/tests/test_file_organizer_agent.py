@@ -50,7 +50,7 @@ async def test_disabled_agent_never_connects_to_mcp(tmp_path, monkeypatch):
     assert len(agent.tools) == 11
     assert agent.file_system_backend is not None and agent.web is not None
     assert agent.toolkit is not None
-    assert agent.local_tools[:-3] == agent.toolkit.tools
+    assert agent.local_tools[:-3] == [*agent.toolkit.tools, agent.web.tool]
     assert agent.elastic is None and agent.conversation is None
 
 

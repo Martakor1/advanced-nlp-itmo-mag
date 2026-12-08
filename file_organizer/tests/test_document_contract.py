@@ -4,12 +4,11 @@ from uuid import uuid4
 
 from file_organizer.adapter.tool.filesystem_backend.filesystem_backend import FilesystemBackend
 from file_organizer.adapter.tool.filesystem_tools import FilesystemTools
-from file_organizer.adapter.tool.web_fetcher_tool import WebFetcherTool
 from file_organizer.core.document import Document
 
 
 def test_empty_document_catalog_record_and_rejected_legacy_shape(tmp_path):
-    tool = FilesystemTools(FilesystemBackend(tmp_path), WebFetcherTool())
+    tool = FilesystemTools(FilesystemBackend(tmp_path))
     document = Document(
         document_id=str(uuid4()),
         original_path="input/empty.txt",
@@ -36,7 +35,7 @@ def test_empty_document_catalog_record_and_rejected_legacy_shape(tmp_path):
 
 
 def test_catalog_replacement_cannot_drop_existing_document_records(tmp_path):
-    tool = FilesystemTools(FilesystemBackend(tmp_path), WebFetcherTool())
+    tool = FilesystemTools(FilesystemBackend(tmp_path))
     first = Document(
         document_id=str(uuid4()),
         original_path="input/first.md",

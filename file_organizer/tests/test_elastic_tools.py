@@ -9,7 +9,6 @@ from file_organizer.adapter.tool.elastic_backend.elastic_mcp import Elasticsearc
 from file_organizer.adapter.tool.elastic_tools import ElasticTools
 from file_organizer.adapter.tool.filesystem_backend.filesystem_backend import FilesystemBackend
 from file_organizer.adapter.tool.filesystem_tools import FilesystemTools
-from file_organizer.adapter.tool.web_fetcher_tool import WebFetcherTool
 from file_organizer.core.filesystem_error import FilesystemError
 
 
@@ -193,7 +192,7 @@ async def indexed_move(setup):
     before = read_catalog(toolkit)
     source = (toolkit._files.root / document["current_path"]).read_bytes()
     new_path = "data/relocated/a.txt"
-    files = FilesystemTools(toolkit._files, WebFetcherTool())
+    files = FilesystemTools(toolkit._files)
     moved = files.move(document["current_path"], new_path)
     assert moved["ok"]
     assert not (toolkit._files.root / document["current_path"]).exists()

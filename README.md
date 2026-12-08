@@ -28,7 +28,7 @@ uv sync --frozen --link-mode copy
 # Только если файлов ещё нет — не заменяйте существующие секреты:
 Copy-Item file_organizer/.env.example file_organizer/.env
 Copy-Item elastic-mcp/.env.example elastic-mcp/.env
-uv run --frozen python scripts/setup_langfuse.py
+uv run --frozen python scripts/setup_langfuse_env_files.py
 ```
 
 В `file_organizer/.env` задайте `OPENAI_API_KEY`. По умолчанию используется
@@ -159,9 +159,10 @@ flowchart LR
 
 ## Инструменты и skills
 
-Восемь обязательных tools реализованы в `FilesystemTools`: `cat`, `head`, `tail`,
-`grep`, `ls`, `write`, `move`, `web_fetch`. Backend разрешает пути/symlink и проверяет
-принадлежность workspace. Выход за её пределы запрещён, shell модели не выдаётся.
+`FilesystemTools` предоставляет `cat`, `head`, `tail`, `grep`, `ls`, `write` и `move`.
+Восьмой инструмент, `web_fetch`, регистрирует `WebFetcherTool`. Файловый backend
+разрешает пути и symlink и проверяет принадлежность workspace. Выход за её пределы
+запрещён, shell модели не выдаётся.
 `move` перемещает файл, создаёт родителей, отклоняет конфликт и сохраняет байты.
 В приложении ему передан `JsonCatalogBackend`: инструмент сам создаёт/обновляет
 запись каталога и возвращает `document` и `catalog_updated=true`.
@@ -275,7 +276,7 @@ Elasticsearch зависит от настройки `action.auto_create_index` 
 Langfuse подключён одним callback к графу, дочерние model/tools наследуют его;
 session_id передаётся в metadata. Локальный UI: <http://localhost:3000>.
 Логин и пароль — `LF_USER_EMAIL`, `LF_USER_PASSWORD` в корневом `.env`.
-`setup_langfuse.py` сохраняет существующие непустые секреты. Повторно генерировать
+`setup_langfuse_env_files.py` сохраняет существующие непустые секреты. Повторно генерировать
 ключи для уже созданных томов не требуется. Трассы могут содержать тексты документов.
 Исторические метаданные экспортированы отдельно от UI. Состояние основного
 учебного прогона и доступные артефакты перечислены в README отчёта.

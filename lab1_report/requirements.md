@@ -34,7 +34,8 @@
 
 ## 03. Контракты восьми инструментов
 
-Код tools: [filesystem_tools.py](../file_organizer/src/file_organizer/adapter/tool/filesystem_tools.py).
+Код tools: [filesystem_tools.py](../file_organizer/src/file_organizer/adapter/tool/filesystem_tools.py)
+и [web_fetcher_tool.py](../file_organizer/src/file_organizer/adapter/tool/web_fetcher_tool.py).
 Безопасный I/O: [filesystem_backend.py](../file_organizer/src/file_organizer/adapter/tool/filesystem_backend/filesystem_backend.py).
 Схемы входов и описания экспортированы в [tool_catalog.json](graphs/tool_catalog.json).
 

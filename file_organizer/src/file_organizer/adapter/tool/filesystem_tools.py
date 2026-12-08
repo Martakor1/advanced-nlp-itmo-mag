@@ -9,11 +9,10 @@ from typing import Annotated, Any, Literal
 from langchain.tools import tool
 from langchain_core.tools import BaseTool
 from pydantic import Field, TypeAdapter, ValidationError
-from pydantic.v1 import ValidationError as ValidationErrorV1
 
 from file_organizer.adapter.tool.filesystem_backend.filesystem_backend import FilesystemBackend
 from file_organizer.adapter.tool.filesystem_backend.json_catalog_backend import JsonCatalogBackend
-from file_organizer.adapter.tool.web_fetcher_tool import WebFetcherTool
+from file_organizer.adapter.tool.validation_error import handle_pydantic_validation_error
 from file_organizer.core.document import Document
 from file_organizer.core.filesystem_error import FilesystemError
 from file_organizer.core.tool_result import ToolResult
@@ -28,12 +27,10 @@ class FilesystemTools:
     type _Matches = Annotated[int, Field(strict=True, gt=0, le=200)]
     type _Recursive = Annotated[bool, Field(strict=True)]
     type _Content = Annotated[str, Field(strict=True)]
-    type _Url = Annotated[str, Field(strict=True, min_length=1, max_length=8192)]
 
     def __init__(
         self,
         backend: FilesystemBackend,
-        web: WebFetcherTool,
         *,
         max_output_chars: int = 12_000,
         max_list_entries: int = 200,
@@ -43,7 +40,6 @@ class FilesystemTools:
             if type(value) is not int or value <= 0:
                 raise ValueError("Tool output limits must be positive integers.")
         self._backend = backend
-        self._web = web
         self._max_output_chars = max_output_chars
         self._max_list_entries = max_list_entries
         self._catalog = catalog_backend
@@ -57,11 +53,10 @@ class FilesystemTools:
                 self.ls,
                 self.write,
                 self.move,
-                self.web_fetch,
             )
         ]
         for registered_tool in self.tools:
-            registered_tool.handle_validation_error = self._handle_validation_error
+            registered_tool.handle_validation_error = handle_pydantic_validation_error
 
     def cat(self, path: _Path) -> dict[str, Any]:
         """Read UTF-8 text with its hash, total line_count and a truncation flag.
@@ -329,20 +324,6 @@ class FilesystemTools:
 
         return self._observe(operation)
 
-    def web_fetch(self, url: _Url) -> dict[str, Any]:
-        """Fetch a known text/HTML URL with timeout and size limits; return URLs, status and text.
-
-        Args:
-            url: Absolute HTTP(S) page URL without embedded credentials.
-        """
-        observation = self._web.fetch(url).to_dict()
-        data = observation["data"]
-        if data is not None and isinstance(data.get("text"), str):
-            text = data["text"]
-            data["text"] = text[: self._max_output_chars]
-            data["truncated"] = data.get("truncated", False) or len(text) > self._max_output_chars
-        return observation
-
     def _observe(self, operation: Callable[[], ToolResult]) -> dict[str, Any]:
         try:
             with self._backend.locked_io():
@@ -369,16 +350,3 @@ class FilesystemTools:
                 yield child
             elif recursive and entry["type"] == "directory":
                 yield from self._iter_files(child, recursive=True)
-
-    def _handle_validation_error(self, error: ValidationError | ValidationErrorV1) -> str:
-        errors = (
-            error.errors(include_input=False, include_url=False)
-            if isinstance(error, ValidationError)
-            else error.errors()
-        )
-        details = "; ".join(
-            f"{'.'.join(str(part) for part in item['loc'])}: {item['msg']}" for item in errors
-        )
-        return json.dumps(
-            ToolResult.failure("invalid_arguments", details).to_dict(), ensure_ascii=False
-        )
